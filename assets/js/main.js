@@ -997,9 +997,14 @@ async function start() {
       console.error('Vehicle model failed to load', name, error);
     }
   };
+  // On a phone-sized screen the vehicles are drawn small, and on a slow or metered connection the
+  // full models (about 2 MB together) cost more than they show: both keep the small models.
+  const link = navigator.connection;
+  const smallOnly = matchMedia('(max-width: 899px)').matches || link?.saveData === true || /(^|-)[23]g$/.test(link?.effectiveType ?? '');
   (async () => {
     await adopt('mercedes-c-class-dusuk', [mercedes, cars.mercedes]);
     await adopt('vw-golf7-dusuk', [vw, cars.vw]);
+    if (smallOnly) return;
     await adopt('volvo-xc60', [volvo]);
     await adopt('mercedes-c-class', [mercedes, cars.mercedes]);
     await adopt('vw-golf7', [vw, cars.vw]);
@@ -1008,7 +1013,7 @@ async function start() {
   // within a few screens of it.
   const loadTruck = async () => {
     await adopt('volvo-n88-truck-dusuk', [truck]);
-    await adopt('volvo-n88-truck', [truck]);
+    if (!smallOnly) await adopt('volvo-n88-truck', [truck]);
   };
   const truckZone = [truckPage, finale].filter(Boolean);
   if ('IntersectionObserver' in window && truckZone.length) {
