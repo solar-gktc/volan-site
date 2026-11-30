@@ -21,7 +21,7 @@ header.banner.s-hero { min-height: 0; } /* menu.css gives .menu ~ .banner a min-
 .s-hero .print__img { position: absolute; inset: 0; overflow: hidden; background: var(--navy-deep); }
 .s-hero .print__img picture { display: block; height: 100%; }
 .s-hero .print__img picture img { width: 100%; height: 100%; object-fit: cover; }
-.s-hero [data-print="1"] picture img { object-position: 50% 100%; }
+.s-hero [data-print="1"] picture img { object-position: 13% 40%; }
 .s-hero [data-print="2"] picture img { object-position: 50% 30%; }
 
 /* The pull: the new print comes down over the old one, as a sheet pulled off the press,
