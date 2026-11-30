@@ -137,6 +137,9 @@ function start() {
   };
 
   if (params.has('nogl')) { canvas.remove(); stillMode(); return; }
+  // A metered or slow connection: the still drawing is the page; the models (about 2.5 MB) are not fetched.
+  const link = navigator.connection;
+  if (link?.saveData === true || /(^|-)[23]g$/.test(link?.effectiveType ?? '')) { canvas.remove(); stillMode(); return; }
   root.classList.add('is-booting');
   const bootStart = performance.now();
   // A very slow connection: stop waiting and show the drawing as a still.

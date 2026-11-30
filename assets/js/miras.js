@@ -101,7 +101,7 @@ if (board && typeof board.showModal === 'function') {
   for (const btn of document.querySelectorAll('[data-buyut]')) {
     btn.addEventListener('click', () => {
       const src = btn.querySelector('img');
-      img.src = src.currentSrc || src.src;
+      img.src = src.src; // the full-size file, not the small copy srcset picked for the thumbnail
       img.alt = src.alt;
       opener = btn;
       board.showModal();
