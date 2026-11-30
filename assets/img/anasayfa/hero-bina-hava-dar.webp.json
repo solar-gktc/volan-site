@@ -1,4 +1,4 @@
 {
-  "prompt": "Origin: client-supplied edited photo media/ek/VOLAN1.png (1637x961), upscaled 4x with RealESRGAN_x4plus (local ComfyUI). All sign lettering (VOLAN oval, Since 1954, OTO KUAFOR, MEKANIK 1, MEKANIK2, KAPORTA/BOYA) was pasted back from a plain Lanczos resize of the original so the upscaler does not alter the text. Cropped (window x=230, y=150, w=1180, h=590 in source px), resized to 1600x800, WebP q80.",
+  "prompt": "Origin: client-supplied edited photo media/ek/VOLAN1.png (1637x961), upscaled 4x with RealESRGAN_x4plus (local ComfyUI). The face of the oval VOLAN sign was replaced with the real sign from client photo media/kasim-cekim/0Y7B1565.JPG (affine fit to the sign's ellipse, colours mapped to the hero's white and blue), because the lettering in the supplied file was garbled. Other sign lettering (Since 1954, OTO KUAFOR, MEKANIK 1, MEKANIK2, KAPORTA/BOYA) comes from a plain Lanczos resize of the supplied file. Cropped (window x=230, y=150, w=1180, h=590 in source px), resized to 1600x800, WebP q80.",
   "createdAt": "2026-11-30T00:00:00.000Z"
 }
