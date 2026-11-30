@@ -1,4 +1,4 @@
 {
-  "prompt": "Origin: client-supplied edited photo media/ek/VOLAN1.png (1637x961), upscaled 4x with RealESRGAN_x4plus (local ComfyUI), then cropped (window x=348, y=110, w=760, h=760 in source px) and resized to 1080x1080, WebP q80.",
+  "prompt": "Origin: client-supplied edited photo media/ek/VOLAN1.png (1637x961), upscaled 4x with RealESRGAN_x4plus (local ComfyUI). All sign lettering (VOLAN oval, Since 1954, OTO KUAFOR, MEKANIK 1, MEKANIK2, KAPORTA/BOYA) was pasted back from a plain Lanczos resize of the original so the upscaler does not alter the text. Cropped (window x=348, y=110, w=760, h=760 in source px), resized to 1080x1080, WebP q80.",
   "createdAt": "2026-11-30T00:00:00.000Z"
 }
