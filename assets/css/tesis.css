@@ -190,6 +190,16 @@
 /* ---------- The live scene ---------- */
 
 .tour.is-live { height: 290svh; margin-top: calc(-1 * var(--menu-h)); }
+/* Until tesis.js takes over, the photo already sits where the live scene will hold it (full
+   screen, under the menu), so nothing jumps when the scene starts. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .tour:not(.is-live) { margin-top: calc(-1 * var(--menu-h)); }
+  .js .tour:not(.is-live) .tour__photo { height: 100svh; }
+  .js .tour:not(.is-live) .tour__cover { top: 100svh; }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
+  .js .tour:not(.is-live) .tour__address { top: calc(100svh - 40px); }
+}
 .tour.is-live.is-still { margin-top: 0; }
 .tour.is-live .tour__frame {
   position: sticky;
