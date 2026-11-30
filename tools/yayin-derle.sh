@@ -37,6 +37,16 @@ for sayfa in "$CIKTI"/*.html; do
   mv "$sayfa.yeni" "$sayfa"
 done
 
+# 3b. Yayın adresi. Sayfalardaki kanonik adresler, paylaşım etiketleri, site haritası ve robots.txt
+# https://volan.com.tr yazar. Site başka bir adreste yayınlanıyorsa (YAYIN_ADRESI) çıktıda o adres yazılır:
+#   YAYIN_ADRESI=https://volanauto.com tools/yayin-derle.sh
+ASIL_ADRES=https://volan.com.tr
+if [ -n "${YAYIN_ADRESI:-}" ] && [ "$YAYIN_ADRESI" != "$ASIL_ADRES" ]; then
+  for dosya in "$CIKTI"/*.html "$CIKTI"/sitemap.xml "$CIKTI"/robots.txt; do
+    [ -f "$dosya" ] && sed -i "s#$ASIL_ADRES#${YAYIN_ADRESI%/}#g" "$dosya"
+  done
+fi
+
 # 4. Denetim.
 HATA=0
 if grep -rl 'yorum\.js\|script\.google\.com/macros' "$CIKTI" >/dev/null 2>&1; then
@@ -72,13 +82,14 @@ if [ -n "$ONCEKI" ] && [ "$(git rev-parse "$ONCEKI^{tree}")" = "$AGAC" ]; then
   echo "Değişiklik yok: $DAL zaten $(git rev-parse --short "$KAYNAK_COMMIT") ile aynı çıktıda."
   exit 0
 fi
-MESAJ="Yayın çıktısı: $(git rev-parse --short "$KAYNAK_COMMIT") ($(git log -1 --format=%s "$KAYNAK_COMMIT"))
+MESAJ="Yayın çıktısı: $(git rev-parse --short "$KAYNAK_COMMIT") ($(git log -1 --format=%s "$KAYNAK_COMMIT")), adres ${YAYIN_ADRESI:-https://volan.com.tr}
 
 tools/yayin-derle.sh ile üretildi; elle düzenlenmez. Kaynak: $KAYNAK_COMMIT"
 YENI=$(git commit-tree "$AGAC" ${ONCEKI:+-p "$ONCEKI"} -m "$MESAJ")
 git update-ref "refs/heads/$DAL" "$YENI"
 echo "$DAL yazıldı: $(git rev-parse --short "$YENI")"
 echo "  kaynak:  $(git rev-parse --short "$KAYNAK_COMMIT")"
+echo "  adres:   ${YAYIN_ADRESI:-$ASIL_ADRES}"
 echo "  sayfa:   $(ls "$CIKTI"/*.html | wc -l)"
 echo "  dosya:   $(find "$CIKTI" -type f | wc -l), $(du -sh "$CIKTI" | cut -f1)"
 echo "Göndermek için: git push origin $DAL"
