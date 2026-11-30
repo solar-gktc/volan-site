@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /.impeccable/
 
-Sitemap: https://volan.com.tr/sitemap.xml
+Sitemap: https://volanauto.com/sitemap.xml
