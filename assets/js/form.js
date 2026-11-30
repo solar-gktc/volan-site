@@ -9,7 +9,7 @@
   const kutu = document.querySelector('[data-form]');
   const form = kutu?.querySelector('form');
   if (!kutu || !form) return;
-  const CANLI = /(^|\.)volan\.com\.tr$/i.test(location.hostname);
+  const CANLI = /(^|\.)(volan\.com\.tr|volanauto\.com)$/i.test(location.hostname);
   const dugme = form.querySelector('[type="submit"]');
   const durum = form.querySelector('.basvuru__durum');
   const tamam = kutu.querySelector('.basvuru__tamam');

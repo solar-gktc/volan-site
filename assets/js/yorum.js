@@ -9,7 +9,7 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
 
 (() => {
   // A review tool for the people building the site: it never runs on the live domain.
-  if (/(^|\.)volan\.com\.tr$/i.test(location.hostname)) return;
+  if (/(^|\.)(volan\.com\.tr|volanauto\.com)$/i.test(location.hostname)) return;
   // Comments belong to a page: file name plus query (yakinda.html?s=haberler is its own page).
   const PAGE = (location.pathname.split('/').pop() || 'index.html') + location.search;
 

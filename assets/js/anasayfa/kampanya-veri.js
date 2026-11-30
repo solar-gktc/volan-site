@@ -6,7 +6,7 @@
 //   - Cevap yok (sunucu kapalı, adres yok) → canlı sitede kaldırılır; önizlemede örnekler kalır.
 // hero.js, kampanya.js ve sahne-baslat.js başlamadan önce `hazir`ı bekler; en çok BEKLE ms sürer.
 const BEKLE = 1200;
-const CANLI = /(^|\.)volan\.com\.tr$/i.test(location.hostname);
+const CANLI = /(^|\.)(volan\.com\.tr|volanauto\.com)$/i.test(location.hostname);
 const WHATSAPP = '905337653378';
 // Hazır görsel takımları (parça fotoğrafı + çizgi maskesi). Panelden görsel yüklenmişse (gorselAdresi) o kullanılır.
 const GORSEL = { jant: 'kampanya-jant-volvo', aku: 'kampanya-aku', 'fren-seti': 'kampanya-fren-seti' };
