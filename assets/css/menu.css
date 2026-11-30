@@ -409,9 +409,15 @@
   margin: 0;
   padding: 0 4px 0 0;
   list-style: none;
+  /* Out of the flow: the seal's own box stays the size of the seal, whatever the labels measure. */
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 16px);
+  width: max-content;
 }
 .fab__slot { transition: opacity 160ms var(--ease-out), transform 200ms var(--ease-out), visibility 0s 200ms; }
-.fab.is-ready .fab__slot { visibility: hidden; opacity: 0; transform: translateY(14px) scale(0.94); }
+/* Closed from the first paint, so the seal does not change size when menu.js starts. */
+.fab .fab__slot { visibility: hidden; opacity: 0; transform: translateY(14px) scale(0.94); }
 .fab.is-open .fab__slot {
   visibility: visible;
   opacity: 1;
@@ -485,7 +491,11 @@
 .fab__toggle:hover { background: var(--navy-deep); transform: translateY(-1px); }
 .fab__toggle:active { transform: translateY(1px) scale(0.97); }
 .fab__toggle:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
-.fab:not(.is-ready) .fab__toggle { display: none; }
+/* Without script the three links simply stand open and there is no seal to press. */
+@media (scripting: none) {
+  .fab .fab__slot { visibility: visible; opacity: 1; transform: none; }
+  .fab .fab__toggle { display: none; }
+}
 
 .fab__icon {
   grid-area: 1 / 1;

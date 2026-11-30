@@ -82,21 +82,13 @@
 .kutular__ayrac { padding-bottom: 0.15em; }
 .kutular__birim { padding: 0 0 0.12em 6px; color: var(--navy); font-size: 0.8em; }
 
-/* Three plates, left to right: the old Volvo workshop, today's building, a Volvo in the bay. */
-/* The team drawing stands in the middle of the image column; nine photos are scattered around
-   it: three down each side and three along the bottom, over the drawing's faded edges. */
+/* The team drawing stands in the middle of the image column; photos are scattered around it as a
+   collage: two staggered columns down each side and a row along the bottom, over the drawing's
+   faded edges. Each plate carries its own place and tilt (--x, --y, --r) in the markup. */
 .giris__gorsel { padding: 3% 0 15%; }
-.giris__gorsel > .plate { position: absolute; z-index: 3; padding: 7px; }
-.plate--arsiv { top: 0; left: -3%; width: 22%; transform: rotate(-3deg); }
-.plate--usta-ikili { top: 29%; left: -6%; width: 21%; transform: rotate(2deg); }
-.plate--zimpara { top: 54%; left: -1%; width: 15%; transform: rotate(-2.2deg); }
-.plate--xc90 { top: 2%; right: -4%; width: 21%; transform: rotate(2.4deg); }
-.plate--usta-gulen { top: 30%; right: -7%; width: 21%; transform: rotate(-2deg); }
-.plate--bina { top: 57%; right: -4%; width: 21%; transform: rotate(1.6deg); }
-.plate--bina img { aspect-ratio: 4 / 3; object-fit: cover; }
-.plate--bekleme { bottom: -1%; left: 13%; width: 21%; transform: rotate(1.5deg); }
-.plate--motor-basi { bottom: -4%; left: 39%; width: 22%; z-index: 4; transform: rotate(-1.2deg); }
-.plate--cay { bottom: 0; right: 12%; width: 21%; transform: rotate(2deg); }
+.giris__gorsel > .plate { position: absolute; z-index: 3; left: var(--x); top: var(--y); width: 15.5%; padding: 5px; transform: rotate(var(--r)); }
+.giris__gorsel > .plate:nth-of-type(even) { z-index: 4; }
+.giris__gorsel > .plate img { aspect-ratio: 4 / 3; object-fit: cover; }
 
 /* The team in pencil, revealed by ink drops (murekkep.js). */
 .murekkep { position: relative; z-index: 2; width: 74%; margin: 0 auto; }
@@ -198,31 +190,6 @@
 .kolaj__kucuk:nth-child(2) { transform: rotate(-1.6deg); }
 .kolaj__kucuk:nth-child(3) { transform: rotate(0.9deg) translateY(6px); }
 .kolaj__kucuk:nth-child(4) { transform: rotate(-0.7deg); }
-
-/* Certificates sit under the photo: slots where the documents will be tipped in. */
-.belgeler-blok p { margin-top: 6px; color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
-.belgeler { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
-.belge {
-  margin: 0;
-  padding: 6px;
-  background: var(--paper);
-  box-shadow: 0 1px 1px rgba(43, 42, 41, 0.1), 0 10px 22px -10px rgba(43, 42, 41, 0.38);
-}
-.belge:nth-child(odd) { transform: rotate(-1deg); }
-.belge:nth-child(even) { transform: rotate(1deg) translateY(8px); }
-.belge__alan {
-  display: grid;
-  place-content: center;
-  gap: 8px;
-  aspect-ratio: 210 / 297;
-  padding: 6px;
-  border: 1.5px dashed var(--rule-strong);
-  color: var(--ink-soft);
-  text-align: center;
-  font: 400 0.75rem/1.35 var(--font-typed);
-}
-.belge__alan svg { justify-self: center; width: 24px; height: 24px; fill: none; stroke: var(--navy); stroke-width: 1.4; opacity: 0.6; }
-.belge figcaption { padding: 6px 1px 0; color: var(--navy); font: 600 0.6875rem/1.3 var(--font-label); letter-spacing: 0.08em; text-transform: uppercase; }
 
 /* Story: 1954 and today in one frame. */
 .hikaye { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 32px; align-items: center; margin-top: 48px; }
@@ -353,14 +320,11 @@ html:not(.press) .seal--kapak { opacity: 0.95; transform: scale(1) rotate(-14deg
   .giris h1 { font-size: 2.5rem; }
   .kunye { gap: 0 20px; }
   .kunye__isaret { font-size: 1rem; }
-  .giris__gorsel { padding: 0 0 24%; }
   .murekkep { width: 100%; }
-  .plate--arsiv { left: 0; width: 26%; }
-  .plate--xc90 { right: 0; width: 25%; }
-  .plate--usta-ikili, .plate--zimpara, .plate--usta-gulen, .plate--bina { display: none; }
-  .plate--bekleme { left: 0; width: 31%; }
-  .plate--motor-basi { left: 34%; width: 32%; }
-  .plate--cay { right: 0; width: 31%; }
+  .giris__gorsel { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 0 0 24px; }
+  .murekkep { grid-column: 1 / -1; order: -1; }
+  .giris__gorsel > .plate { position: static; width: auto; }
+  .giris__gorsel > .plate:nth-of-type(n+13) { display: none; }
 
   .bolum { padding-top: 96px; }
   .page-hakkimizda h2 { font-size: 1.75rem; line-height: 32px; }
