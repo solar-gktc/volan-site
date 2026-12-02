@@ -4,14 +4,17 @@
    the brand picked and, under it, the three-step quote form, ticked as the car comes down to the
    stage and finished, with the stamp, as it gets onto it (data-stamp="approach|near|stop"). */
 .s-marka { padding-bottom: 120px; }
-.s-marka .entry__inner { width: min(1640px, 100% - 2 * clamp(40px, 4.2vw, 96px)); grid-template-columns: minmax(0, 5fr) minmax(0, 3.6fr) minmax(0, 4.2fr); column-gap: clamp(32px, 3vw, 56px); grid-template-rows: 1fr auto auto 1fr; row-gap: 0; align-items: start; }
+.s-marka .entry__inner { width: min(1640px, 100% - 2 * clamp(40px, 4.2vw, 96px)); grid-template-columns: minmax(0, 4.5fr) minmax(0, 3.5fr) minmax(0, 4.8fr); column-gap: clamp(32px, 3vw, 56px); grid-template-rows: 1fr auto auto 1fr; row-gap: 0; align-items: start; }
 /* The side column is the tallest and sets the height. The heading and drawing sit in the two
    middle rows, between equal spare rows, so their middle falls on the same line as the side
    column's and the stage's. */
-.s-marka .side { grid-column: 3; grid-row: 1 / -1; display: grid; gap: 36px; align-content: start; }
+/* --marka-k, --marka-kh and --marka-sheet are set by marka.js so that both columns fit the screen
+   while the car stands on the stage: the side column and (only on short screens) the heading
+   are scaled down, the drawing is made smaller. */
+.s-marka .side { grid-column: 3; grid-row: 1 / -1; zoom: var(--marka-k, 1); display: grid; gap: 36px; align-content: start; }
 
 /* Engine drawing on a navy blueprint sheet; swaps with the brand picker. */
-.s-marka .sheet { grid-column: 1; grid-row: 3; width: min(100%, 600px); align-self: start; margin: 0; transform: rotate(-1.4deg); }
+.s-marka .sheet { grid-column: 1; grid-row: 3; width: min(100%, var(--marka-sheet, 600px)); align-self: start; margin: 0; transform: rotate(-1.4deg); }
 .s-marka .sheet__ground { position: relative; display: grid; place-items: center; aspect-ratio: 5 / 4; padding: 28px 28px 44px; background-color: var(--navy);
   background-image: repeating-linear-gradient(to right, rgba(205, 181, 133, 0.12) 0 1px, transparent 1px 32px), repeating-linear-gradient(to bottom, rgba(205, 181, 133, 0.12) 0 1px, transparent 1px 32px); }
 .s-marka .sheet__ground::before { content: ""; position: absolute; inset: 10px; border: 1px solid rgba(205, 181, 133, 0.55); pointer-events: none; }
@@ -22,7 +25,7 @@
 .s-marka .sheet__block b { border-right: 1px solid rgba(205, 181, 133, 0.55); font: 600 0.75rem/1 var(--font-label); letter-spacing: 0.16em; text-transform: uppercase; }
 
 /* Heading and brand picker */
-.s-marka .head { grid-column: 1; grid-row: 2; padding-bottom: 36px; }
+.s-marka .head { grid-column: 1; grid-row: 2; padding-bottom: 36px; zoom: var(--marka-kh, 1); }
 .s-marka .head h2 { color: var(--navy); font-size: clamp(2.375rem, 2.7vw, 2.875rem); line-height: 1.14; letter-spacing: -0.012em; text-wrap: balance; }
 .s-marka .head p { margin-top: 16px; max-width: 40ch; font-size: 1.1875rem; }
 .s-marka .brands { display: flex; flex-wrap: wrap; gap: 10px 12px; min-width: 0; margin: 20px 0 0; padding: 0; border: 0; }
@@ -79,17 +82,31 @@
 .s-marka .form .stamp__ink { font-size: 1rem; }
 .s-marka .form .stamp { transition-delay: 320ms; }
 
+/* Short wide screens (laptops): more of the width goes to the side column, and the form is set
+   tighter, so the section still fits the screen while the car stands on the stage. */
+@media (min-width: 900px) and (max-height: 820px) {
+  .s-marka .entry__inner { grid-template-columns: minmax(0, 4.1fr) minmax(0, 3.1fr) minmax(0, 5.6fr); }
+  .s-marka .side { gap: 24px; }
+  .s-marka .head { padding-bottom: 24px; }
+  .s-marka .form { padding: 16px 22px 22px; }
+  .s-marka .form h3 { margin-top: 12px; }
+  .s-marka .steps { margin-top: 10px; }
+  .s-marka .step { padding: 8px 0 9px; }
+  .s-marka .sign { margin-top: 4px; padding-top: 26px; }
+  .s-marka .sign .x { top: 2px; }
+}
+
 @media (max-width: 899px) {
   .s-marka { padding-bottom: 128px; }
   .s-marka .entry__inner { width: min(var(--measure), 100% - 2 * var(--gutter)); grid-template-columns: minmax(0, 1fr); grid-template-rows: none; column-gap: 32px; row-gap: 48px; }
-  .s-marka .side { display: contents; }
+  .s-marka .side { display: contents; zoom: 1; }
   .s-marka .notes { padding-top: 0; border-top: 0; }
   .s-marka .head h2 { text-wrap: wrap; }
   .s-marka .head p { font-size: inherit; }
   .s-marka .note h3 { font-size: 1.5rem; line-height: 32px; }
   .s-marka .sheet, .s-marka .head, .s-marka .notes, .s-marka .form { grid-column: 1; grid-row: auto; }
   .s-marka .head, .s-marka .notes { padding-left: 52px; }
-  .s-marka .head { order: 1; padding-bottom: 0; }
+  .s-marka .head { order: 1; padding-bottom: 0; zoom: 1; }
   .s-marka .head h2 { font-size: 1.75rem; line-height: 32px; }
   .s-marka .notes { order: 2; margin-top: 0; }
   .s-marka .sheet { order: 3; width: 76%; margin: 0 0 0 auto; }
