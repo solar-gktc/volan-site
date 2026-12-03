@@ -5,6 +5,7 @@
 //   - Cevap geldi, kampanya yok     → slayt ve bölüm sayfadan kaldırılır.
 //   - Cevap yok (sunucu kapalı, adres yok) → canlı sitede kaldırılır; önizlemede örnekler kalır.
 // hero.js, kampanya.js ve sahne-baslat.js başlamadan önce `hazir`ı bekler; en çok BEKLE ms sürer.
+const t = (s) => window.VOLAN_DIL?.m?.[s] ?? s; // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 const BEKLE = 1200;
 const CANLI = /(^|\.)(volan\.com\.tr|volanauto\.com)$/i.test(location.hostname);
 const WHATSAPP = '905337653378';
@@ -108,7 +109,7 @@ function bolum(liste) {
     const sartlar = p.querySelector('.terms');
     if (sartlar) {
       const satir = (ad, deger) => (deger ? [Object.assign(document.createElement('dt'), { textContent: ad }), Object.assign(document.createElement('dd'), { textContent: deger })] : []);
-      sartlar.replaceChildren(...satir('Kapsam', k.kapsam), ...satir('Nasıl işliyor?', k.nasilIsliyor));
+      sartlar.replaceChildren(...satir(t('Kapsam'), k.kapsam), ...satir(t('Nasıl işliyor?'), k.nasilIsliyor));
       if (!sartlar.children.length) sartlar.remove();
     }
     const randevu = p.querySelector('.stamp-btn--primary');
@@ -130,11 +131,11 @@ function bolum(liste) {
       return p;
     }
     if (cizgi) {
-      const maske = `url(assets/img/anasayfa/${dosya}-cizgi.webp)`;
+      const maske = `url(${new URL(`../../img/anasayfa/${dosya}-cizgi.webp`, import.meta.url).href})`;
       cizgi.style.setProperty('-webkit-mask-image', maske);
       cizgi.style.setProperty('mask-image', maske);
     }
-    if (parca) parca.src = `assets/img/anasayfa/${dosya}.webp`;
+    if (parca) parca.src = new URL(`../../img/anasayfa/${dosya}.webp`, import.meta.url).href;
     return p;
   });
   const dugmeler = liste.map((k, i) => {

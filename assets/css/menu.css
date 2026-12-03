@@ -247,6 +247,54 @@
   .menu__action-label { display: none; }
 }
 
+/* ---------- Language: a small card hung from the bar, like the contents cards ---------- */
+
+.menu__dil { position: relative; flex: none; align-self: center; }
+.menu__dil > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  color: var(--stock);
+  font: 600 0.8125rem/1 var(--font-label);
+  letter-spacing: 0.14em;
+  list-style: none;
+  cursor: pointer;
+  transition: border-color 180ms var(--ease-out), color 180ms var(--ease-out);
+}
+.menu__dil > summary::-webkit-details-marker { display: none; }
+.menu__dil > summary svg:first-child { width: 16px; height: 16px; fill: none; stroke: var(--gold-ink); stroke-width: 1.5; }
+.menu__dil > summary .menu__chev { width: 10px; height: 7px; fill: none; stroke: currentColor; stroke-width: 1.6; transition: transform 180ms var(--ease-out); }
+.menu__dil[open] > summary .menu__chev { transform: rotate(180deg); }
+.menu__dil > summary:hover,
+.menu__dil[open] > summary { border-color: var(--foil-soft); color: var(--gold-ink); }
+.menu__dil > summary:focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
+.menu__dil > ul {
+  position: absolute;
+  top: calc(100% + (var(--menu-h) - 40px - var(--menu-foil)) / 2 + var(--menu-foil));
+  right: 0;
+  min-width: 168px;
+  margin: 0;
+  padding: 8px 18px 10px;
+  list-style: none;
+  background: var(--paper);
+  border: 1px solid var(--rule-strong);
+  border-top: 0;
+  box-shadow: 0 1px 1px rgba(43, 42, 41, 0.1), 0 10px 22px -10px rgba(43, 42, 41, 0.38);
+}
+.menu__dil > ul a {
+  display: block;
+  padding: 7px 0;
+  color: var(--ink);
+  font: 400 1rem/1.4 var(--font-text);
+  text-decoration: none;
+}
+.menu__dil > ul a:hover { color: var(--navy); text-decoration: underline; text-decoration-color: var(--rule-strong); }
+.menu__dil > ul a[aria-current] { color: var(--navy); font-weight: 600; }
+.menu__diller { display: none; }
+
 .menu__toggle { display: none; }
 
 /* ---------- The pages under the menu ---------- */
@@ -359,6 +407,20 @@
     box-shadow: none;
   }
   .menu__label { white-space: normal; }
+  /* The language choice moves into the contents page. */
+  .menu__dil { display: none; }
+  .menu__diller { display: block; margin-top: 28px; }
+  .menu__diller p {
+    margin: 0 0 8px;
+    color: var(--navy);
+    font: 600 0.8125rem/1 var(--font-label);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .menu__diller ul { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; padding: 0; list-style: none; }
+  .menu__diller a { display: inline-block; padding: 10px 0; color: var(--ink); font: 400 1rem/1.4 var(--font-text); text-decoration: none; }
+  .menu__diller a[aria-current] { color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 5px; }
+
   .menu__contact { display: block; margin-top: 32px; }
   .menu__contact .stamps { margin-top: 0; }
   .menu__contact .stamp-btn { color: var(--navy); }

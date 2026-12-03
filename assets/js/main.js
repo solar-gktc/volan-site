@@ -974,7 +974,7 @@ async function start() {
   // The small Volvo comes first and is shown on its own; the other small models follow, then
   // the full models replace them one at a time. A vehicle keeps what it has if a file fails.
   try {
-    volvo = new Vehicle(await buildVehicle(await loadGltf('assets/models/volvo-xc60-dusuk.glb')), { dissolvable: true });
+    volvo = new Vehicle(await buildVehicle(await loadGltf(new URL('../models/volvo-xc60-dusuk.glb', import.meta.url).href)), { dissolvable: true });
   } catch (error) {
     console.error('Volvo model failed to load', error);
     return;
@@ -990,7 +990,7 @@ async function start() {
 
   const adopt = async (name, vehicles) => {
     try {
-      const gltf = await loadGltf(`assets/models/${name}.glb`);
+      const gltf = await loadGltf(new URL(`../models/${name}.glb`, import.meta.url).href);
       for (const v of vehicles) await v.adopt(await buildVehicle(gltf));
       wake();
     } catch (error) {

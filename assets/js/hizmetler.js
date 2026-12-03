@@ -4,6 +4,7 @@
 // The photo washes in like a print in the developer tray: from the VOLAN sign outward, darkest
 // tones first, with a ragged noise edge. If the script is late or images fail, the CSS fallback
 // in hizmetler.css fades the drawing and stamps the doors on its own.
+window.VOLAN_T = window.VOLAN_T || ((s) => window.VOLAN_DIL?.m?.[s] ?? s); // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 (() => {
   const facade = document.querySelector('[data-facade]');
   if (!facade || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -180,8 +181,8 @@
     const q = (current + 1) % n;
     prevName.textContent = shortNames[p];
     nextName.textContent = shortNames[q];
-    prevBtn.setAttribute('aria-label', `Önceki hizmet: ${names[p]}`);
-    nextBtn.setAttribute('aria-label', `Sonraki hizmet: ${names[q]}`);
+    prevBtn.setAttribute('aria-label', VOLAN_T('Önceki hizmet: {ad}').replace('{ad}', names[p]));
+    nextBtn.setAttribute('aria-label', VOLAN_T('Sonraki hizmet: {ad}').replace('{ad}', names[q]));
     history.replaceState(null, '', `#${articles[current].id}`);
   }
 

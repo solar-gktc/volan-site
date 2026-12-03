@@ -1,0 +1,851 @@
+#3bad5dfd
+en: Professional full service, I was satisfied. The customer service, too, was exactly what you would expect of a proper workshop
+sv: Professionell helhetsservice, jag blev nöjd. Även kundbemötandet var precis som det ska vara på en riktig verkstad
+de: Professioneller Rundum-Service, ich war zufrieden. Auch der Kundenservice war genau so, wie es sich für eine richtige Werkstatt gehört
+fr: Service complet et professionnel, j’ai été satisfait. Et un accueil client tout à fait digne d’un vrai garage
+#248f5dc8 =
+#a3673fd9
+en: Many thanks to Mr Kenan and the mechanics for their attention and their approach. At a place we went to after nothing more than a phone call found online, we were treated just as we would be by mechanics we had known closely for years.
+sv: Stort tack till Kenan och mekanikerna för deras engagemang och bemötande. På ett ställe dit vi kom efter bara ett telefonsamtal via internet blev vi bemötta precis som av mekaniker vi känt i många år.
+de: Vielen Dank an Herrn Kenan und die Meister für ihre Aufmerksamkeit und ihre Art. An einem Ort, zu dem wir nur nach einem Telefonat über das Internet gekommen sind, wurden wir genauso behandelt wie von Meistern, die wir seit Jahren gut kennen.
+fr: Un grand merci à M. Kenan et aux mécaniciens pour leur attention et leur approche. Dans un lieu où nous sommes allés après un simple appel trouvé sur Internet, nous avons été reçus comme par des mécaniciens que nous connaîtrions depuis des années.
+#ff58a27a =
+#b9964f05
+en: My car had a gearbox fault and would not run. I asked at a few places and of a few people. They acted, so to speak, in “steer well clear” mode and would not go near the repair.
+sv: Min bil hade växellådsfel och gick inte att köra. Jag frågade på några ställen och några personer. De betedde sig, så att säga, enligt principen ”håll dig undan” och ville inte ta sig an reparationen.
+de: Mein Auto hatte einen Getriebeschaden und lief nicht. Ich habe an einigen Stellen und bei einigen Leuten nachgefragt. Sie verhielten sich sozusagen nach dem Motto „bloß die Finger davon“ und wollten die Reparatur nicht anfassen.
+fr: Ma voiture avait une panne de boîte de vitesses et ne roulait plus. J’ai demandé à plusieurs endroits et à plusieurs personnes. Ils ont réagi, pour ainsi dire, en mode « surtout pas » et n’ont pas voulu s’approcher de la réparation.
+#449e0674 =
+#3b3ee77c
+en: This is as much of the text as was published on volan.com.tr.
+sv: Så här mycket av texten publicerades på volan.com.tr.
+de: So weit wurde der Text auf volan.com.tr veröffentlicht.
+fr: Le texte a été publié jusqu’ici sur volan.com.tr.
+#77d464c5
+en: An independent workshop with the knowledge, experience and facilities of an authorised one. One of the owners, Mr Salim, is the former owner of the first authorised Volvo service in Turkey and of the Ankara authorised Volvo service on İstanbul Yolu. A very clean independent workshop working to authorised-service standards.
+sv: En fristående verkstad med en auktoriserad verkstads kunskap, erfarenhet och anläggning. En av ägarna, Salim, är tidigare ägare till Turkiets första auktoriserade Volvoverkstad och till den auktoriserade Volvoverkstaden i Ankara vid İstanbul Yolu. En mycket ren fristående verkstad som arbetar enligt märkesverkstadsstandard.
+de: Eine freie Werkstatt mit dem Wissen, der Erfahrung und der Ausstattung einer Vertragswerkstatt. Einer der Inhaber, Herr Salim, ist der frühere Inhaber der ersten Volvo-Vertragswerkstatt der Türkei und der Volvo-Vertragswerkstatt Ankara an der İstanbul Yolu. Eine sehr saubere freie Werkstatt, die nach Vertragswerkstatt-Standard arbeitet.
+fr: Un garage indépendant qui a le savoir, l’expérience et les installations d’un réparateur agréé. L’un des propriétaires, M. Salim, est l’ancien propriétaire du premier service agréé Volvo de Turquie et du service agréé Volvo d’Ankara, sur İstanbul Yolu. Un garage indépendant très propre, qui travaille au standard d’un agréé.
+#f8d07e77 =
+#563f3409
+en: This is the customer’s own statement, not a claim made by Volan.
+sv: Detta är kundens egen formulering, inte ett påstående från Volan.
+de: Dies ist die eigene Aussage des Kunden, keine Erklärung von Volan.
+fr: Il s’agit des propos du client, non d’une déclaration de Volan.
+#5ef7276f
+en: Customer review · translated from Turkish
+sv: Kundomdöme · översatt från turkiska
+de: Kundenbewertung · aus dem Türkischen übersetzt
+fr: Avis client · traduit du turc
+#657bf5d2
+en: I got in touch with them for my car’s winter service. A friend of mine had been very pleased. They collected the car from my door. At every step of the checks that followed, my approval was sought, which I liked very much.
+sv: Jag kontaktade dem för vinterservice av min bil. En vän till mig hade varit mycket nöjd. De hämtade bilen utanför min dörr. I varje steg av kontrollerna efteråt bad de om mitt godkännande, vilket jag uppskattade mycket.
+de: Ich habe mich wegen der Winterwartung meines Autos an sie gewandt. Ein Freund von mir war sehr zufrieden gewesen. Sie haben das Auto vor meiner Haustür abgeholt. Bei jedem Schritt der anschließenden Kontrollen wurde meine Zustimmung eingeholt, das hat mir sehr gefallen.
+fr: Je les ai contactés pour l’entretien d’hiver de ma voiture. Un ami en avait été très satisfait. Ils sont venus la chercher devant ma porte. À chaque étape des contrôles qui ont suivi, mon accord a été demandé, ce qui m’a beaucoup plu.
+#45ddb7d0 =
+#1f21c728
+en: Endless thanks to Mr Kenan, a wonderful person I had the chance to meet when I brought in my newly bought S60 for a service, and to the whole Volan team. I have never seen such service, such kindness and courtesy at any workshop. Thank you very much for everything.
+sv: Oändligt tack till Kenan, en fantastisk människa som jag fick tillfälle att lära känna när jag lämnade in min nyköpta S60 på service, och till hela Volan-teamet. Sådan service, sådan vänlighet och artighet har jag inte sett på någon verkstad. Stort tack för allt.
+de: Unendlichen Dank an Herrn Kenan, einen wunderbaren Menschen, den ich kennenlernen durfte, als ich meinen neu gekauften S60 zur Wartung brachte, und an das gesamte Volan-Team. Solchen Service, solche Freundlichkeit und Höflichkeit habe ich in keiner Werkstatt erlebt. Vielen Dank für alles.
+fr: Mille mercis à M. Kenan, une personne formidable que j’ai eu l’occasion de rencontrer en amenant à l’entretien ma S60 tout juste achetée, et à toute l’équipe Volan. Je n’ai vu un tel service, une telle gentillesse et une telle courtoisie dans aucun garage. Merci beaucoup pour tout.
+#7884011a =
+#4549ab6b
+en: All the reviews were published on volan.com.tr; here they are translated from the Turkish originals. Those labelled “Google review” appear on that site under the heading “Google Yorumları”; those labelled “Customer review” appear only on its Reviews page. Dates are publication dates.
+sv: Alla omdömen har publicerats på volan.com.tr; här är de översatta från de turkiska originalen. De som är märkta ”Google-omdöme” finns på den webbplatsen under rubriken ”Google Yorumları”, och de som är märkta ”Kundomdöme” finns bara på dess omdömessida. Datumen avser publiceringsdatum.
+de: Alle Bewertungen wurden auf volan.com.tr veröffentlicht; hier sind sie aus den türkischen Originalen übersetzt. Die mit „Google-Bewertung“ gekennzeichneten stehen dort unter der Überschrift „Google Yorumları“, die mit „Kundenbewertung“ gekennzeichneten nur auf der dortigen Bewertungsseite. Die Daten sind Veröffentlichungsdaten.
+fr: Tous les avis ont été publiés sur volan.com.tr ; ils sont ici traduits des originaux turcs. Ceux portant la mention « Avis Google » figurent sur ce site sous le titre « Google Yorumları » ; ceux portant la mention « Avis client » ne figurent que sur sa page d’avis. Les dates sont celles de publication.
+#f4625209
+en: The next slip is yours
+sv: Nästa kvitto är ditt
+de: Der nächste Beleg gehört Ihnen
+fr: Le prochain ticket est le vôtre
+#1c2bb6d1
+en: If you have brought your car to us, share your experience on Google or WhatsApp. Good or bad, we read it.
+sv: Om du har lämnat din bil hos oss, dela din erfarenhet på Google eller via WhatsApp. Bra eller dålig, vi läser den.
+de: Wenn Sie Ihr Fahrzeug zu uns gebracht haben, schreiben Sie Ihre Erfahrung auf Google oder per WhatsApp. Ob gut oder schlecht, wir lesen sie.
+fr: Si vous nous avez confié votre voiture, partagez votre expérience sur Google ou par WhatsApp. Bonne ou mauvaise, nous la lirons.
+#3122bcdf
+en: Share your experience
+sv: Dela din erfarenhet
+de: Teilen Sie Ihre Erfahrung
+fr: Partagez votre expérience
+#dfc2eba9
+en: Write on Google
+sv: Skriv på Google
+de: Auf Google schreiben
+fr: Écrire sur Google
+#8751d985
+en: Write on WhatsApp
+sv: Skriv på WhatsApp
+de: Per WhatsApp schreiben
+fr: Écrire sur WhatsApp
+#1db1476c
+en: Stamp here
+sv: Plats för stämpel
+de: Platz für Stempel
+fr: Emplacement du cachet
+#85046124
+en: Gallery: Archive, Building and Workshop Photos · Volan Otomotiv
+sv: Galleri: bilder från arkivet, byggnaden och verkstaden · Volan Otomotiv
+de: Galerie: Fotos aus Archiv, Gebäude und Werkstatt · Volan Otomotiv
+fr: Galerie : photos d’archives, du bâtiment et de l’atelier · Volan Otomotiv
+#02a01998
+en: 12 undated prints from the Volan Otomotiv archive, 9 photos of its building in Şaşmaz, Ankara, and 40 shots taken in the workshop in November 2026.
+sv: 12 odaterade kopior ur Volan Otomotivs arkiv, 9 bilder av byggnaden i Şaşmaz, Ankara, och 40 bilder tagna i verkstaden i november 2026.
+de: 12 undatierte Abzüge aus dem Archiv von Volan Otomotiv, 9 Fotos des Gebäudes in Şaşmaz, Ankara, und 40 Aufnahmen aus der Werkstatt vom November 2026.
+fr: 12 tirages non datés des archives de Volan Otomotiv, 9 photos du bâtiment de Şaşmaz, à Ankara, et 40 clichés pris à l’atelier en novembre 2026.
+#74ae7f94
+en: Twelve prints from our archive, nine photos of our building and forty shots taken in the workshop in November 2026.
+sv: Tolv kopior ur vårt arkiv, nio bilder av vår byggnad och fyrtio bilder tagna i verkstaden i november 2026.
+de: Zwölf Abzüge aus unserem Archiv, neun Fotos unseres Gebäudes und vierzig Aufnahmen aus der Werkstatt vom November 2026.
+fr: Douze tirages de nos archives, neuf photos de notre bâtiment et quarante clichés pris à l’atelier en novembre 2026.
+#3be3280f
+en: Sections of the album
+sv: Albumets delar
+de: Abschnitte des Albums
+fr: Sections de l’album
+#fe6b2876
+en: Archive
+sv: Arkiv
+de: Archiv
+fr: Archives
+#60426f9f
+en: 01–12 · undated
+sv: 01–12 · odaterade
+de: 01–12 · undatiert
+fr: 01–12 · sans date
+#7986e193
+en: 22–61 · November 2026
+sv: 22–61 · november 2026
+de: 22–61 · November 2026
+fr: 22–61 · novembre 2026
+#5e25991f
+en: Browse the album
+sv: Bläddra i albumet
+de: Im Album blättern
+fr: Parcourir l’album
+#8dcdb94f
+en: Previous plate
+sv: Föregående plansch
+de: Vorherige Tafel
+fr: Planche précédente
+#873aed9a
+en: Next plate
+sv: Nästa plansch
+de: Nächste Tafel
+fr: Planche suivante
+#6cfc6341
+en: Fold-out album: 61 photos. Scroll sideways; the arrow keys move plate by plate.
+sv: Utvikbart album: 61 bilder. Scrolla i sidled; med piltangenterna bläddrar du plansch för plansch.
+de: Leporello-Album: 61 Fotos. Seitlich scrollen; mit den Pfeiltasten geht es Tafel für Tafel weiter.
+fr: Album dépliant : 61 photos. Faites défiler latéralement ; les flèches du clavier avancent planche par planche.
+#1f856a98
+en: Plate
+sv: Plansch
+de: Tafel
+fr: Planche
+#08437479
+en: The stone-walled workshop; one person at the pillar drill, two people behind. Black and white.
+sv: Verkstaden med stenväggar; en person vid pelarborrmaskinen, två personer i bakgrunden. Svartvit.
+de: Die Werkstatt mit Steinwänden; eine Person an der Säulenbohrmaschine, dahinter zwei Personen. Schwarz-weiß.
+fr: L’atelier aux murs de pierre ; une personne à la perceuse à colonne, deux personnes à l’arrière. Noir et blanc.
+#ea262e16
+en: Group portrait of eight people in front of the wall hung with spanners. Black and white.
+sv: Gruppbild av åtta personer framför väggen med upphängda nycklar. Svartvit.
+de: Gruppenbild von acht Personen vor der Wand mit aufgehängten Schraubenschlüsseln. Schwarz-weiß.
+fr: Portrait de groupe de huit personnes devant le mur où sont suspendues les clés. Noir et blanc.
+#770a65d4
+en: Eight people outdoors in front of a vehicle; one in a suit. Black and white.
+sv: Åtta personer utomhus framför ett fordon; en av dem i kostym. Svartvit.
+de: Acht Personen im Freien vor einem Fahrzeug; eine im Anzug. Schwarz-weiß.
+fr: Huit personnes en plein air devant un véhicule ; l’une en costume. Noir et blanc.
+#6eaa7efd
+en: An engine block on the ground in front of a lorry, and four people. Black and white.
+sv: Ett motorblock på marken framför en lastbil och fyra personer. Svartvit.
+de: Ein Motorblock am Boden vor einem Lkw und vier Personen. Schwarz-weiß.
+fr: Un bloc-moteur posé au sol devant un camion, et quatre personnes. Noir et blanc.
+#ad42632b
+en: A child standing on the step of a tractor unit with “VOLVO” on its door; a second tractor unit behind. Sepia.
+sv: Ett barn står på fotsteget till en dragbil med ”VOLVO” på dörren; i bakgrunden en andra dragbil. Sepia.
+de: Ein Kind steht auf der Trittstufe einer Sattelzugmaschine mit der Aufschrift „VOLVO“ an der Tür; dahinter eine zweite Zugmaschine. Sepia.
+fr: Un enfant debout sur le marchepied d’un tracteur routier marqué « VOLVO » sur la portière ; un second tracteur à l’arrière. Sépia.
+#732cca18
+en: A white Volvo car and two people in front of a row of green lorries. Faded colour print.
+sv: En vit Volvo personbil och två personer framför en rad gröna lastbilar. Blekt färgkopia.
+de: Ein weißer Volvo-Pkw und zwei Personen vor einer Reihe grüner Lkw. Verblasster Farbabzug.
+fr: Une voiture Volvo blanche et deux personnes devant une rangée de camions verts. Tirage couleur passé.
+#468ae8ac
+en: The workshop front with its “ANADOLU · VOLVO Yetkili” sign, a tractor unit in front and a man in an overcoat. Sepia.
+sv: Verkstadsfasaden med skylten ”ANADOLU · VOLVO Yetkili”, en dragbil framför och en man i överrock. Sepia.
+de: Die Werkstattfassade mit dem Schild „ANADOLU · VOLVO Yetkili“, davor eine Sattelzugmaschine und ein Mann im Mantel. Sepia.
+fr: La façade de l’atelier à l’enseigne « ANADOLU · VOLVO Yetkili », devant elle un tracteur routier et un homme en manteau. Sépia.
+#22938f57
+en: Studio portrait: a man with a moustache in a checked jacket and tie.
+sv: Ateljéporträtt: en man med mustasch i rutig kavaj och slips.
+de: Studioporträt: ein Mann mit Schnurrbart in kariertem Sakko und Krawatte.
+fr: Portrait en studio : un homme moustachu en veste à carreaux et cravate.
+#b3eb87f3
+en: Studio portrait: a man with a moustache in a dark suit; “13” in the corner.
+sv: Ateljéporträtt: en man med mustasch i mörk kostym; ”13” i hörnet.
+de: Studioporträt: ein Mann mit Schnurrbart im dunklen Anzug; in der Ecke „13“.
+fr: Portrait en studio : un homme moustachu en costume sombre ; « 13 » dans le coin.
+#f1b7d3ae
+en: The service front with its blue “VOLVO” sign; the sign reads “Ömer Küçükyılmaz ve Ort.”; cars parked in front.
+sv: Verkstadsfasaden med blå ”VOLVO”-skylt; på skylten står ”Ömer Küçükyılmaz ve Ort.”; parkerade bilar framför.
+de: Die Werkstattfassade mit blauem „VOLVO“-Schild; auf dem Schild steht „Ömer Küçükyılmaz ve Ort.“; davor geparkte Autos.
+fr: La façade de l’atelier à l’enseigne bleue « VOLVO » ; on y lit « Ömer Küçükyılmaz ve Ort. » ; des voitures garées devant.
+#02c4b924
+en: Engines in a row in an indoor hall, with a technician in blue overalls and another person beside them.
+sv: Motorer på rad i en hall, bredvid dem en tekniker i blå overall och en person till.
+de: Motoren in einer Reihe in einer Halle, daneben ein Techniker im blauen Overall und eine weitere Person.
+fr: Des moteurs alignés dans une salle, avec à côté un technicien en combinaison bleue et une autre personne.
+#e1df8b0c
+en: A car on the lift, Volvo posters on the wall, technicians in blue overalls.
+sv: En bil på lyften, Volvo-affischer på väggen, tekniker i blå overaller.
+de: Ein Auto auf der Hebebühne, Volvo-Poster an der Wand, Techniker in blauen Overalls.
+fr: Une voiture sur le pont, des affiches Volvo au mur, des techniciens en combinaison bleue.
+#7a60a6b8
+en: The Volan building: the oval “VOLAN Premium Car Service” sign, the words “Since 1954”, two dark Volvos in front.
+sv: Volan-byggnaden: den ovala skylten ”VOLAN Premium Car Service”, texten ”Since 1954”, två mörka Volvo framför.
+de: Das Volan-Gebäude: das ovale Schild „VOLAN Premium Car Service“, der Schriftzug „Since 1954“, davor zwei dunkle Volvo.
+fr: Le bâtiment Volan : l’enseigne ovale « VOLAN Premium Car Service », l’inscription « Since 1954 », deux Volvo sombres devant.
+#11ded936
+en: The green path and planters leading to the entrance door; “Since 1954” above the door.
+sv: Den gröna gången och krukorna fram till entrédörren; ovanför dörren ”Since 1954”.
+de: Der grüne Weg und die Pflanzkübel zur Eingangstür; über der Tür „Since 1954“.
+fr: L’allée verte et les jardinières menant à la porte d’entrée ; « Since 1954 » au-dessus de la porte.
+#d7477fbb
+en: The entrance door and, to its left, the workshop door marked “MEKANİK 1”.
+sv: Entrédörren och till vänster verkstadsporten med texten ”MEKANİK 1”.
+de: Die Eingangstür und links davon das Werkstatttor mit der Aufschrift „MEKANİK 1“.
+fr: La porte d’entrée et, à sa gauche, la porte d’atelier marquée « MEKANİK 1 ».
+#b4636051
+en: The entrance and the “MEKANİK 1” door, close framing.
+sv: Entrén och porten ”MEKANİK 1”, närmare utsnitt.
+de: Der Eingang und das Tor „MEKANİK 1“, enger Bildausschnitt.
+fr: L’entrée et la porte « MEKANİK 1 », cadrage serré.
+#5edbd97a
+en: The oval “VOLAN” sign in close-up; “Since 1954” beneath it.
+sv: Den ovala ”VOLAN”-skylten i närbild; under den ”Since 1954”.
+de: Das ovale „VOLAN“-Schild in Nahaufnahme; darunter „Since 1954“.
+fr: L’enseigne ovale « VOLAN » en gros plan ; en dessous, « Since 1954 ».
+#05058687
+en: The building front from the side: the sign, the entrance and the “MEKANİK 1” door.
+sv: Byggnadens fasad från sidan: skylten, entrén och porten ”MEKANİK 1”.
+de: Die Gebäudefassade von der Seite: Schild, Eingang und das Tor „MEKANİK 1“.
+fr: La façade vue de côté : l’enseigne, l’entrée et la porte « MEKANİK 1 ».
+#8b0d44a3
+en: The “MEKANİK 1” door, the entrance and the planters in front.
+sv: Porten ”MEKANİK 1”, entrén och krukorna framför.
+de: Das Tor „MEKANİK 1“, der Eingang und die Pflanzkübel davor.
+fr: La porte « MEKANİK 1 », l’entrée et les jardinières devant.
+#2653ced9
+en: A black Volvo XC90 in the foreground, the building front and sign behind.
+sv: En svart Volvo XC90 i förgrunden, byggnadens fasad och skylten i bakgrunden.
+de: Im Vordergrund ein schwarzer Volvo XC90, dahinter Fassade und Schild.
+fr: Au premier plan une Volvo XC90 noire, à l’arrière la façade et l’enseigne.
+#0815a1ea
+en: Wide view of the entrance: the green path, planters and the “MEKANİK 2” sign on the right.
+sv: Vidvinkel mot entrén: den gröna gången, krukor och skylten ”MEKANİK 2” till höger.
+de: Weitwinkelansicht des Eingangs: grüner Weg, Pflanzkübel, rechts das Schild „MEKANİK 2“.
+fr: Vue large de l’entrée : l’allée verte, les jardinières et, à droite, le panneau « MEKANİK 2 ».
+#81734ea3
+en: November 2026
+sv: November 2026
+de: November 2026
+fr: Novembre 2026
+#e2ad2b78
+en: List of plates
+sv: Planschförteckning
+de: Tafelverzeichnis
+fr: Liste des planches
+#e34fcf69
+en: Choose a row to enlarge.
+sv: Välj en rad för att förstora.
+de: Zum Vergrößern eine Zeile auswählen.
+fr: Choisissez une ligne pour agrandir.
+#dbafeeac
+en: Archive <1>01–12 · undated prints</1>
+sv: Arkiv <1>01–12 · odaterade kopior</1>
+de: Archiv <1>01–12 · undatierte Abzüge</1>
+fr: Archives <1>01–12 · tirages non datés</1>
+#b55d06b2
+en: Bench and drill in the workshop
+sv: Arbetsbänk och borrmaskin i verkstaden
+de: Werkbank und Bohrmaschine in der Werkstatt
+fr: Établi et perceuse dans l’atelier
+#4b22b06a
+en: The team in front of the spanner wall
+sv: Teamet framför nyckelväggen
+de: Das Team vor der Schlüsselwand
+fr: L’équipe devant le mur de clés
+#8158ddd5
+en: Group portrait outdoors
+sv: Gruppbild utomhus
+de: Gruppenbild im Freien
+fr: Portrait de groupe en plein air
+#abcd9d0f
+en: Dismantled engine in front of a lorry
+sv: Demonterad motor framför en lastbil
+de: Ausgebauter Motor vor einem Lkw
+fr: Moteur démonté devant un camion
+#ca2196d9
+en: Volvo tractor unit and a child
+sv: Volvo-dragbil och ett barn
+de: Volvo-Sattelzugmaschine und ein Kind
+fr: Tracteur routier Volvo et un enfant
+#0a9aec20
+en: Row of lorries and a white Volvo
+sv: Lastbilar på rad och en vit Volvo
+de: Lkw-Reihe und ein weißer Volvo
+fr: Rangée de camions et Volvo blanche
+#fdd13a4c
+en: The “Anadolu · Volvo Yetkili” front
+sv: Fasaden ”Anadolu · Volvo Yetkili”
+de: Die Fassade „Anadolu · Volvo Yetkili“
+fr: La façade « Anadolu · Volvo Yetkili »
+#bdbb89ac
+en: Studio portrait, checked jacket
+sv: Ateljéporträtt, rutig kavaj
+de: Studioporträt, kariertes Sakko
+fr: Portrait en studio, veste à carreaux
+#547640c0
+en: Studio portrait, dark suit
+sv: Ateljéporträtt, mörk kostym
+de: Studioporträt, dunkler Anzug
+fr: Portrait en studio, costume sombre
+#7e57272c
+en: The front with the blue Volvo sign
+sv: Fasaden med blå Volvo-skylt
+de: Fassade mit blauem Volvo-Schild
+fr: La façade à l’enseigne Volvo bleue
+#5e1514a8
+en: Engine hall
+sv: Motorhallen
+de: Motorenhalle
+fr: Salle des moteurs
+#4c417c3d
+en: Car on the lift
+sv: Bil på lyften
+de: Auto auf der Hebebühne
+fr: Voiture sur le pont
+#a2971332
+en: Today <1>13–21 · 04.10.2026</1>
+sv: I dag <1>13–21 · 04.10.2026</1>
+de: Heute <1>13–21 · 04.10.2026</1>
+fr: Aujourd’hui <1>13–21 · 04.10.2026</1>
+#b44ef8bd
+en: Building front and sign
+sv: Byggnadens fasad och skylt
+de: Gebäudefassade und Schild
+fr: Façade du bâtiment et enseigne
+#1deb5599
+en: Entrance and green path
+sv: Entré och grön gång
+de: Eingang und grüner Weg
+fr: Entrée et allée verte
+#2a1e0369
+en: Entrance and Mechanical 1
+sv: Entré och mekanik 1
+de: Eingang und Mechanik 1
+fr: Entrée et Mécanique 1
+#ee50f42d
+en: Entrance and Mechanical 1, close
+sv: Entré och mekanik 1, nära
+de: Eingang und Mechanik 1, nah
+fr: Entrée et Mécanique 1, de près
+#065bcd40
+en: The sign, close-up
+sv: Skylten, närbild
+de: Schild, Nahaufnahme
+fr: L’enseigne, gros plan
+#fcc3cf3b
+en: The front, from the side
+sv: Fasaden, från sidan
+de: Fassade, von der Seite
+fr: La façade, de côté
+#5cba9cf3
+en: Mechanical 1 and planters
+sv: Mekanik 1 och krukor
+de: Mechanik 1 und Pflanzkübel
+fr: Mécanique 1 et jardinières
+#1b363e68
+en: Volvo XC90 in the foreground
+sv: Volvo XC90 i förgrunden
+de: Volvo XC90 im Vordergrund
+fr: Volvo XC90 au premier plan
+#be7d0be7
+en: Wide view of the entrance
+sv: Vidvinkel mot entrén
+de: Eingang im Weitwinkel
+fr: Vue large de l’entrée
+#b1126fdf
+en: Workshop <1>22–61 · November 2026</1>
+sv: Verkstad <1>22–61 · november 2026</1>
+de: Werkstatt <1>22–61 · November 2026</1>
+fr: Atelier <1>22–61 · novembre 2026</1>
+#047b6245
+en: The building, from above
+sv: Byggnaden, uppifrån
+de: Gebäude, von oben
+fr: Le bâtiment, vu d’en haut
+#a0ad83da
+en: Building front
+sv: Byggnadens fasad
+de: Gebäudefassade
+fr: Façade du bâtiment
+#7a268c19
+en: Façade sign
+sv: Fasadskylten
+de: Fassadenschild
+fr: Enseigne de façade
+#179d6d65
+en: The team, in front of the entrance
+sv: Teamet, framför entrén
+de: Das Team vor dem Eingang
+fr: L’équipe, devant l’entrée
+#91f3043c
+en: Two people in front of a portrait
+sv: Två personer framför ett porträtt
+de: Zwei Personen vor einem Porträt
+fr: Deux personnes devant un portrait
+#4b980b43
+en: Mechanical workshop and lifts
+sv: Mekanikverkstad och lyftar
+de: Mechanikwerkstatt und Hebebühnen
+fr: Atelier mécanique et ponts
+#28421a27
+en: Tool board and bench
+sv: Verktygstavla och arbetsbänk
+de: Werkzeugwand und Werkbank
+fr: Panneau à outils et établi
+#67d128fe
+en: Two Volvo XC90s beneath the sign
+sv: Två Volvo XC90 under skylten
+de: Zwei Volvo XC90 unter dem Schild
+fr: Deux Volvo XC90 sous l’enseigne
+#56d51f7f
+en: Two technicians at an engine
+sv: Två mekaniker vid en motor
+de: Zwei Mechaniker am Motor
+fr: Deux mécaniciens autour d’un moteur
+#bb447acf
+en: Inspecting the engine bay
+sv: Kontroll i motorrummet
+de: Prüfung im Motorraum
+fr: Inspection du compartiment moteur
+#87cb5493
+en: Two technicians under a car on the lift
+sv: Två mekaniker under en bil på lyften
+de: Zwei Mechaniker unter einem Fahrzeug auf der Hebebühne
+fr: Deux mécaniciens sous une voiture sur le pont
+#74ca0f08
+en: The team at the engine
+sv: Teamet vid motorn
+de: Das Team am Motor
+fr: L’équipe autour du moteur
+#13ffa431
+en: Three technicians under the car
+sv: Tre mekaniker under bilen
+de: Drei Mechaniker unter dem Fahrzeug
+fr: Trois mécaniciens sous la voiture
+#980d9931
+en: Underside check by torchlight
+sv: Kontroll av underredet med ficklampa
+de: Unterbodenkontrolle mit der Taschenlampe
+fr: Contrôle du dessous à la lampe
+#216b40e4
+en: Diagnostic device
+sv: Diagnosinstrument
+de: Diagnosegerät
+fr: Appareil de diagnostic
+#a258414a
+en: Taking a reading
+sv: Mätning med instrument
+de: Messung mit dem Gerät
+fr: Mesure à l’appareil
+#716125e1
+en: Electronic component, close up
+sv: Elektronikkomponent, i närbild
+de: Elektronikbauteil, Nahaufnahme
+fr: Composant électronique, gros plan
+#5018ea52
+en: Service sheet
+sv: Serviceprotokoll
+de: Wartungsprotokoll
+fr: Fiche d’entretien
+#30da873c
+en: Volvo XC90, bonnet open
+sv: Volvo XC90, öppen motorhuv
+de: Volvo XC90, Motorhaube geöffnet
+fr: Volvo XC90, capot ouvert
+#52b42c45
+en: Volvo XC90 in front of the lift
+sv: Volvo XC90 framför lyften
+de: Volvo XC90 vor der Hebebühne
+fr: Volvo XC90 devant le pont
+#b3899d14
+en: Under a car on the lift
+sv: Under en bil på lyften
+de: Unter einem Fahrzeug auf der Hebebühne
+fr: Sous une voiture sur le pont
+#f8fea2d9
+en: Volvo XC90 with its headlights on
+sv: Volvo XC90 med tända strålkastare
+de: Volvo XC90 mit eingeschalteten Scheinwerfern
+fr: Volvo XC90, phares allumés
+#7ae57f55
+en: Body repair
+sv: Plåtreparation
+de: Karosserieinstandsetzung
+fr: Réparation de carrosserie
+#cf2463aa
+en: Sanding
+sv: Slipning
+de: Schleifen
+fr: Ponçage
+#6cec4fd0
+en: Spray gun
+sv: Sprutpistol
+de: Spritzpistole
+fr: Pistolet à peinture
+#6a7141a1
+en: Paint booth
+sv: Lackbox
+de: Lackierkabine
+fr: Cabine de peinture
+#0e560b6d
+en: White car in front of the sign
+sv: Vit bil framför skylten
+de: Weißes Auto vor dem Schild
+fr: Voiture blanche devant l’enseigne
+#15350fb9
+en: Timing chain and sprocket
+sv: Kamkedja och kedjehjul
+de: Steuerkette und Kettenrad
+fr: Chaîne de distribution et pignon
+#b1d260c5
+en: Polishing machine
+sv: Polermaskin
+de: Poliermaschine
+fr: Polisseuse
+#e5dafdc1
+en: Engine bay cleaning
+sv: Rengöring av motorrummet
+de: Motorraumreinigung
+fr: Nettoyage du compartiment moteur
+#4e8a8d2a
+en: Protection film
+sv: Skyddsfilm
+de: Schutzfolie
+fr: Film de protection
+#973572a4
+en: Two Volvo XC90s at the entrance
+sv: Två Volvo XC90 vid entrén
+de: Zwei Volvo XC90 am Eingang
+fr: Deux Volvo XC90 à l’entrée
+#b0e90747
+en: Burgundy Volvo C70
+sv: Vinröd Volvo C70
+de: Bordeauxroter Volvo C70
+fr: Volvo C70 bordeaux
+#8fdb7912
+en: Volvo C70 and its owner
+sv: Volvo C70 och dess ägare
+de: Volvo C70 und sein Besitzer
+fr: Volvo C70 et son propriétaire
+#6e892d35
+en: Volvo C70, close up
+sv: Volvo C70, i närbild
+de: Volvo C70, Nahaufnahme
+fr: Volvo C70, gros plan
+#4d208053
+en: Pool table
+sv: Biljardbord
+de: Billardtisch
+fr: Billard
+#e0bffe14
+en: Upper-floor corridor
+sv: Korridor på övre plan
+de: Flur im Obergeschoss
+fr: Couloir du niveau supérieur
+#ed090a0d
+en: Previous photo
+sv: Föregående bild
+de: Vorheriges Foto
+fr: Photo précédente
+#34aa225d
+en: Next photo
+sv: Nästa bild
+de: Nächstes Foto
+fr: Photo suivante
+#5a0664d9
+en: Plate 01 / 61
+sv: Plansch 01 / 61
+de: Tafel 01 / 61
+fr: Planche 01 / 61
+#c07928bf
+en: Vision and Mission | Volan Otomotiv Ankara
+sv: Vision och mission | Volan Otomotiv Ankara
+de: Vision und Mission | Volan Otomotiv Ankara
+fr: Vision et mission | Volan Otomotiv Ankara
+#88209fec
+en: The vision and mission of Volan Otomotiv: a reliable, high-quality and economical independent service for Volvo, Mercedes-Benz and Volkswagen cars in Ankara since 1954.
+sv: Volan Otomotivs vision och mission: pålitlig, prisvärd fristående service av hög kvalitet för Volvo, Mercedes-Benz och Volkswagen i Ankara sedan 1954.
+de: Vision und Mission von Volan Otomotiv: seit 1954 in Ankara ein zuverlässiger, hochwertiger und wirtschaftlicher freier Service für Volvo, Mercedes-Benz und Volkswagen.
+fr: La vision et la mission de Volan Otomotiv : depuis 1954 à Ankara, un service indépendant fiable, de qualité et économique pour les Volvo, Mercedes-Benz et Volkswagen.
+#9afbc280
+en: Our vision and mission
+sv: Vår vision och mission
+de: Unsere Vision und Mission
+fr: Notre vision et notre mission
+#bdb73914
+en: We have been providing car service in Ankara since 1954. Here you can find what guides our work every day and where we want to get to.
+sv: Vi har arbetat med bilservice i Ankara sedan 1954. Här kan du läsa vad som styr vårt arbete varje dag och vart vi vill nå.
+de: Seit 1954 bieten wir in Ankara Kfz-Service an. Hier erfahren Sie, woran wir uns jeden Tag orientieren und wohin wir wollen.
+fr: Nous assurons l’entretien automobile à Ankara depuis 1954. Vous trouverez ici ce qui guide notre travail au quotidien et le cap que nous nous fixons.
+#eb3c1aee
+en: Our mission
+sv: Vår mission
+de: Unsere Mission
+fr: Notre mission
+#383a4c3a
+en: To combine more than 70 years of experience with modern technology and offer our customers reliable, high-quality and economical car service solutions.
+sv: Att förena över 70 års erfarenhet med modern teknik och erbjuda våra kunder pålitliga, prisvärda servicelösningar av hög kvalitet.
+de: Unsere über 70-jährige Erfahrung mit moderner Technik zu verbinden und unseren Kunden zuverlässige, hochwertige und wirtschaftliche Kfz-Servicelösungen zu bieten.
+fr: Allier plus de 70 ans d’expérience à la technologie moderne pour offrir à nos clients des solutions d’entretien automobile fiables, de qualité et économiques.
+#72b60db9
+en: To treat every car as something entrusted to us, and to keep customer satisfaction at the highest level with fast, accurate solutions.
+sv: Att se varje bil som ett förtroende vi har fått, och att hålla kundnöjdheten på högsta nivå med snabba och riktiga lösningar.
+de: Jedes Fahrzeug als anvertrautes Gut zu betrachten und mit schnellen, richtigen Lösungen die Kundenzufriedenheit auf höchstem Niveau zu halten.
+fr: Considérer chaque voiture comme un bien qui nous est confié et maintenir la satisfaction du client au plus haut niveau grâce à des solutions rapides et justes.
+#5473be35
+en: To support our team’s continuous training and development and always keep our service standards at their highest.
+sv: Att stödja teamets fortlöpande utbildning och utveckling och alltid hålla våra servicestandarder på högsta nivå.
+de: Die kontinuierliche Schulung und Entwicklung unseres Teams zu fördern und unsere Servicestandards stets auf höchstem Niveau zu halten.
+fr: Soutenir la formation et le développement continus de notre équipe afin de maintenir en permanence nos standards de service au plus haut.
+#ddeb2429
+en: Our vision
+sv: Vår vision
+de: Unsere Vision
+fr: Notre vision
+#e6cdc994
+en: To be an innovative, sustainable brand that is held up as an example in independent car service in Turkey and internationally, and that grows on its customers’ trust.
+sv: Att vara ett innovativt och hållbart varumärke som ses som ett föredöme inom fristående bilservice, i Turkiet och internationellt, och som växer genom kundernas förtroende.
+de: Eine innovative und nachhaltige Marke zu sein, die in der Türkei und international im Bereich freier Kfz-Serviceleistungen als Vorbild gilt und durch das Vertrauen ihrer Kunden wächst.
+fr: Être une marque innovante et durable, citée en exemple dans le domaine de l’entretien automobile indépendant, en Turquie comme à l’international, et qui grandit grâce à la confiance de ses clients.
+#7263a329
+en: To adapt to the car technologies of the future and strengthen our leading position in the trade with an approach to service that makes a difference in a digital world too.
+sv: Att anpassa oss till framtidens fordonsteknik och stärka vår ledande ställning i branschen med en syn på service som gör skillnad även i en digital värld.
+de: Uns an die Fahrzeugtechnologien der Zukunft anzupassen und mit einem Serviceverständnis, das auch in der digitalen Welt den Unterschied macht, unsere führende Stellung in der Branche zu stärken.
+fr: Nous adapter aux technologies automobiles de demain et renforcer notre position de pionnier du secteur par une conception du service qui fait aussi la différence dans un monde numérique.
+#f4170882
+en: Related pages
+sv: Relaterade sidor
+de: Verwandte Seiten
+fr: Pages associées
+#987d6e90
+en: Sustainability
+sv: Hållbarhet
+de: Nachhaltigkeit
+fr: Développement durable
+#092cbe89
+en: Brand-specific service
+sv: Märkesspecifik service
+de: Markenspezifischer Service
+fr: Service par marque
+#b86c02e7
+en: Our Values | Volan Otomotiv Ankara
+sv: Våra värderingar | Volan Otomotiv Ankara
+de: Unsere Werte | Volan Otomotiv Ankara
+fr: Nos valeurs | Volan Otomotiv Ankara
+#2b09ef58
+en: The values of Volan Otomotiv: reliability, continuity and consistency, expertise, communication and loyalty. An independent service on the same course in Ankara since 1954.
+sv: Volan Otomotivs värderingar: pålitlighet, kontinuitet och stabilitet, kompetens, kommunikation och lojalitet. Fristående verkstad med samma linje i Ankara sedan 1954.
+de: Die Werte von Volan Otomotiv: Zuverlässigkeit, Kontinuität und Beständigkeit, Fachkompetenz, Kommunikation und Treue. Seit 1954 in Ankara eine freie Werkstatt auf derselben Linie.
+fr: Les valeurs de Volan Otomotiv : fiabilité, continuité et constance, expertise, communication et fidélité. Un garage indépendant fidèle à la même ligne à Ankara depuis 1954.
+#ece0bb9d
+en: We have worked on the same course in Ankara since 1954. These are the five values that guide every job in our workshop.
+sv: Vi har arbetat efter samma linje i Ankara sedan 1954. Här är de fem värderingar som styr varje jobb i vår verkstad.
+de: Seit 1954 arbeiten wir in Ankara auf derselben Linie. Diese fünf Werte bestimmen jede Arbeit in unserer Werkstatt.
+fr: Nous travaillons selon la même ligne à Ankara depuis 1954. Voici les cinq valeurs qui guident chaque intervention dans notre atelier.
+#988ef04e
+en: Our five values
+sv: Våra fem värderingar
+de: Unsere fünf Werte
+fr: Nos cinq valeurs
+#82ecc823
+en: Reliability
+sv: Pålitlighet
+de: Zuverlässigkeit
+fr: Fiabilité
+#0e449c70
+en: We treat our customer’s car as our own and act with honesty and transparency in every job.
+sv: Vi ser kundens bil som vår egen och agerar ärligt och öppet i varje jobb.
+de: Wir behandeln das Fahrzeug unserer Kunden wie unser eigenes und handeln bei jeder Arbeit ehrlich und transparent.
+fr: Nous considérons la voiture de notre client comme la nôtre et agissons avec honnêteté et transparence dans chaque intervention.
+#f8610ed0
+en: Continuity and consistency
+sv: Kontinuitet och stabilitet
+de: Kontinuität und Beständigkeit
+fr: Continuité et constance
+#a68dd164
+en: We have kept to the same course since 1954, continuing our service without giving way to time or circumstance.
+sv: Vi har hållit samma linje sedan 1954 och fortsätter vår verksamhet utan att ge vika för tid och omständigheter.
+de: Seit 1954 gehen wir denselben Weg und führen unseren Service fort, ohne uns von Zeit und Umständen unterkriegen zu lassen.
+fr: Nous suivons la même ligne depuis 1954 et poursuivons notre service sans céder au temps ni aux circonstances.
+#915b5620
+en: Expertise
+sv: Kompetens
+de: Fachkompetenz
+fr: Expertise
+#ee75fc79
+en: With a technical team in which each member is skilled in their own field, we deliver top-level solutions for every make and model we serve.
+sv: Med ett tekniskt team där var och en är kunnig inom sitt område tar vi fram lösningar på hög nivå för varje märke och modell vi arbetar med.
+de: Mit unserem technischen Team, in dem jeder auf seinem Gebiet versiert ist, erarbeiten wir für jede von uns betreute Marke und jedes Modell Lösungen auf hohem Niveau.
+fr: Avec une équipe technique dont chaque membre est compétent dans son domaine, nous apportons des solutions de haut niveau pour chaque marque et chaque modèle que nous prenons en charge.
+#f8a06af4
+en: We communicate openly, clearly and respectfully with every customer. We listen to you, understand what you expect and find a solution.
+sv: Vi kommunicerar öppet, tydligt och respektfullt med varje kund. Vi lyssnar på dig, förstår dina förväntningar och hittar en lösning.
+de: Wir kommunizieren mit jedem Kunden offen, klar und respektvoll. Wir hören Ihnen zu, verstehen Ihre Erwartung und finden eine Lösung.
+fr: Nous communiquons de façon ouverte, claire et respectueuse avec chaque client. Nous vous écoutons, comprenons vos attentes et trouvons une solution.
+#84831364
+en: Loyalty
+sv: Lojalitet
+de: Treue
+fr: Fidélité
+#4b93ce65
+en: What brings first-time customers back to us for many years is our commitment and dedication to our work.
+sv: Det som får kunder som kommer första gången att återvända till oss i många år är vårt engagemang och vår hängivenhet i arbetet.
+de: Dass Kunden, die zum ersten Mal kommen, uns über viele Jahre treu bleiben, verdanken wir unserer Verbundenheit mit unserer Arbeit und unserem Einsatz.
+fr: Ce qui fait revenir chez nous pendant de longues années les clients venus une première fois, c’est notre attachement à notre métier et notre dévouement.
+#a544a7fc
+en: Vision and Mission
+sv: Vision och mission
+de: Vision und Mission
+fr: Vision et mission
+#4dc643fd
+en: Our Quality Policy | Volan Otomotiv Ankara
+sv: Vår kvalitetspolicy | Volan Otomotiv Ankara
+de: Unsere Qualitätspolitik | Volan Otomotiv Ankara
+fr: Notre politique qualité | Volan Otomotiv Ankara
+#b80e7642
+en: Volan Otomotiv’s quality policy: service to international standards, continuous improvement, a trained technical team and an individual service plan for every car.
+sv: Volan Otomotivs kvalitetspolicy: service enligt internationella standarder, ständig förbättring, ett utbildat tekniskt team och en individuell serviceplan för varje bil.
+de: Die Qualitätspolitik von Volan Otomotiv: Service nach internationalen Standards, kontinuierliche Verbesserung, geschultes technisches Team und ein individueller Serviceplan für jedes Fahrzeug.
+fr: La politique qualité de Volan Otomotiv : un service conforme aux normes internationales, l’amélioration continue, une équipe technique formée et un plan d’entretien propre à chaque véhicule.
+#8527bcf7
+en: Our quality policy
+sv: Vår kvalitetspolicy
+de: Unsere Qualitätspolitik
+fr: Notre politique qualité
+#2937fee7
+en: In our independent workshop in Ankara, we keep to the same four principles in every service we provide for Volvo, Mercedes-Benz and Volkswagen cars.
+sv: I vår fristående verkstad i Ankara håller vi fast vid samma fyra principer i allt arbete vi utför på Volvo, Mercedes-Benz och Volkswagen.
+de: In unserer freien Werkstatt in Ankara halten wir uns bei jeder Leistung für Volvo, Mercedes-Benz und Volkswagen an dieselben vier Grundsätze.
+fr: Dans notre garage indépendant d’Ankara, nous restons fidèles aux quatre mêmes principes pour chaque prestation réalisée sur les Volvo, Mercedes-Benz et Volkswagen.
+#2aecb493
+en: Our quality principles
+sv: Våra kvalitetsprinciper
+de: Unsere Qualitätsgrundsätze
+fr: Nos principes de qualité
+#41ab2cf4
+en: We provide all our services in line with international standards and in a spirit of continuous improvement.
+sv: Vi utför alla våra tjänster enligt internationella standarder och med ständig förbättring som ledstjärna.
+de: Wir erbringen alle unsere Leistungen nach internationalen Standards und im Sinne kontinuierlicher Verbesserung.
+fr: Nous assurons toutes nos prestations conformément aux normes internationales et dans une démarche d’amélioration continue.
+#8e1095bd
+en: We see customer satisfaction not as a target but as a habit.
+sv: Vi ser kundnöjdhet inte som ett mål utan som en vana.
+de: Kundenzufriedenheit ist für uns kein Ziel, sondern eine Gewohnheit.
+fr: Pour nous, la satisfaction du client n’est pas un objectif mais une habitude.
+#ab6c3b71
+en: We make quality sustainable by developing our staff’s technical skills through regular training.
+sv: Vi gör kvaliteten hållbar genom att utveckla medarbetarnas tekniska kompetens med regelbunden utbildning.
+de: Wir machen Qualität dauerhaft, indem wir die technische Kompetenz unserer Mitarbeiter durch regelmäßige Schulungen weiterentwickeln.
+fr: Nous inscrivons la qualité dans la durée en développant les compétences techniques de nos collaborateurs par des formations régulières.
+#73cb3522
+en: We draw up an individual service plan for each car and follow up before and after the work with discipline.
+sv: Vi tar fram en individuell serviceplan för varje bil och följer upp före och efter arbetet med disciplin.
+de: Wir erstellen für jedes Fahrzeug einen individuellen Serviceplan und begleiten die Arbeiten davor und danach diszipliniert.
+fr: Nous établissons un plan d’entretien propre à chaque véhicule et assurons avec rigueur le suivi avant et après l’intervention.
+#386faff5
+en: Our Approach to Sustainability | Volan Otomotiv Ankara
+sv: Vår syn på hållbarhet | Volan Otomotiv Ankara
+de: Unser Nachhaltigkeitsansatz | Volan Otomotiv Ankara
+fr: Notre démarche durable | Volan Otomotiv Ankara
+#75d34103
+en: Volan Otomotiv’s approach to sustainability: energy-efficient systems, environmentally responsible waste management and a workshop that reduces its use of resources.
+sv: Volan Otomotivs syn på hållbarhet: energieffektiva system, miljömedveten avfallshantering och en verkstad som minskar sin resursförbrukning.
+de: Der Nachhaltigkeitsansatz von Volan Otomotiv: energieeffiziente Systeme, umweltbewusstes Abfallmanagement und ein Betrieb, der seinen Ressourcenverbrauch senkt.
+fr: La démarche durable de Volan Otomotiv : des systèmes à haute efficacité énergétique, une gestion des déchets respectueuse de l’environnement et un atelier qui réduit sa consommation de ressources.
+#8bc69a45
+en: Our approach to sustainability
+sv: Vår syn på hållbarhet
+de: Unser Nachhaltigkeitsansatz
+fr: Notre démarche durable
+#0fa20917
+en: In running our workshop we carry a responsibility towards nature as much as towards our work.
+sv: När vi driver vår verkstad tar vi ansvar för naturen lika mycket som för vårt arbete.
+de: Beim Betrieb unserer Werkstatt tragen wir Verantwortung gegenüber der Natur ebenso wie gegenüber unserer Arbeit.
+fr: Dans la conduite de notre atelier, nous portons une responsabilité envers la nature autant qu’envers notre métier.
+#37f592b2
+en: Our sustainability principles
+sv: Våra hållbarhetsprinciper
+de: Unsere Nachhaltigkeitsgrundsätze
+fr: Nos principes de durabilité
+#b0e4b4f5
+en: We use energy-efficient systems and manage waste with environmentally responsible methods.
+sv: Vi använder energieffektiva system och hanterar avfall med miljömedvetna metoder.
+de: Wir setzen energieeffiziente Systeme ein und betreiben Abfallmanagement mit umweltbewussten Verfahren.
+fr: Nous utilisons des systèmes à haute efficacité énergétique et gérons les déchets avec des méthodes respectueuses de l’environnement.
+#242e07da
+en: By keeping our use of resources to a minimum, we aim to reduce both running costs and environmental impact.
+sv: Genom att hålla resursförbrukningen så låg som möjligt vill vi minska både driftskostnaderna och miljöpåverkan.
+de: Indem wir den Ressourcenverbrauch so gering wie möglich halten, wollen wir sowohl die Betriebskosten als auch die Umweltbelastung senken.
+fr: En limitant au minimum notre consommation de ressources, nous visons à réduire à la fois nos coûts d’exploitation et notre impact environnemental.
+#c4821365
+en: We are responsible towards nature as much as in our work: leaving a clean footprint for the future matters to us.
+sv: Vi tar ansvar för naturen lika mycket som i vårt arbete: det är viktigt för oss att lämna ett rent avtryck till framtiden.
+de: Wir tragen Verantwortung gegenüber der Natur ebenso wie in unserer Arbeit: Es ist uns wichtig, der Zukunft eine saubere Spur zu hinterlassen.
+fr: Nous sommes responsables envers la nature autant que dans notre métier : laisser une trace propre aux générations futures nous tient à cœur.
+#746a91ad
+en: Independent Volvo, Mercedes-Benz and Volkswagen Specialist | Volan Otomotiv Ankara
+sv: Specialistverkstad för Volvo, Mercedes-Benz och Volkswagen | Volan Otomotiv Ankara
+de: Freie Fachwerkstatt für Volvo, Mercedes-Benz und Volkswagen | Volan Otomotiv Ankara
+fr: Spécialiste indépendant Volvo, Mercedes-Benz et Volkswagen | Volan Otomotiv Ankara
+#4555d163
+en: Volan Otomotiv’s brand-specific service principle: independent service for Volvo, Mercedes-Benz and Volkswagen cars in line with manufacturer procedures, by a team that knows the make.
+sv: Volan Otomotivs princip om märkesspecifik service: fristående service för Volvo, Mercedes-Benz och Volkswagen enligt tillverkarnas föreskrifter, av ett team som kan märket.
+de: Der Grundsatz des markenspezifischen Service bei Volan Otomotiv: freier Service für Volvo, Mercedes-Benz und Volkswagen nach Herstellervorgaben, durch ein Team, das die Marke kennt.
+fr: Le principe de service par marque de Volan Otomotiv : un service indépendant pour les Volvo, Mercedes-Benz et Volkswagen, conforme aux procédures des constructeurs, par une équipe qui connaît la marque.
+#fc5cc561
+en: Our principle of brand-specific service
+sv: Vår princip om märkesspecifik service
+de: Unser Grundsatz des markenspezifischen Service
+fr: Notre principe de service par marque
+#47c9f454
+en: In Ankara we serve Volvo, Mercedes-Benz and Volkswagen cars with a team that knows each make closely.
+sv: I Ankara tar vi hand om Volvo, Mercedes-Benz och Volkswagen med ett team som kan varje märke på djupet.
+de: In Ankara betreuen wir Fahrzeuge von Volvo, Mercedes-Benz und Volkswagen mit einem Team, das jede Marke genau kennt.
+fr: À Ankara, nous prenons en charge les Volvo, Mercedes-Benz et Volkswagen avec une équipe qui connaît chaque marque de près.
+#f7ecb091
+en: Our principles of brand-specific service
+sv: Våra principer för märkesspecifik service
+de: Unsere Grundsätze des markenspezifischen Service
+fr: Nos principes de service par marque
+#1537f278
+en: We serve premium-segment cars such as Volvo, Mercedes-Benz and Volkswagen with dedicated knowledge, equipment and training.
+sv: Vi tar hand om bilar i premiumsegmentet, som Volvo, Mercedes-Benz och Volkswagen, med särskild kunskap, utrustning och utbildning.
+de: Fahrzeuge des Premiumsegments wie Volvo, Mercedes-Benz und Volkswagen betreuen wir mit eigens darauf ausgerichtetem Wissen, eigener Ausstattung und Schulung.
+fr: Nous prenons en charge les véhicules du segment premium tels que Volvo, Mercedes-Benz et Volkswagen avec des connaissances, des équipements et une formation spécifiques.
+#d472396c
+en: We carry out technical work in line with each make’s service procedures and the manufacturer’s recommendations.
+sv: Vi utför det tekniska arbetet enligt varje märkes serviceföreskrifter och tillverkarens rekommendationer.
+de: Wir führen die technischen Arbeiten nach den Servicevorgaben jeder Marke und den Empfehlungen des Herstellers aus.
+fr: Nous réalisons les interventions techniques conformément aux procédures de service de chaque marque et aux recommandations du constructeur.
+#0c45cf64
+en: We know each make’s characteristic recurring problems and needs in advance, and offer a solution before the problem grows.
+sv: Vi känner i förväg till de typiska återkommande problemen och behoven hos varje märke och erbjuder en lösning innan problemet växer.
+de: Wir kennen die markentypischen Schwachstellen und Bedürfnisse im Voraus und bieten eine Lösung, bevor das Problem größer wird.
+fr: Nous connaissons à l’avance les problèmes récurrents et les besoins propres à chaque marque, et proposons une solution avant que le problème ne s’aggrave.
