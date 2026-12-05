@@ -10,8 +10,8 @@ function hint(rel, href, extra = {}) {
   document.head.append(link);
 }
 function start() {
-  hint('modulepreload', 'assets/vendor/three.bundle.min.js');
-  hint('preload', 'assets/models/volvo-xc60-dusuk.glb', { as: 'fetch', type: 'model/gltf-binary', crossOrigin: 'anonymous' });
+  hint('modulepreload', new URL('../../vendor/three.bundle.min.js', import.meta.url).href);
+  hint('preload', new URL('../../models/volvo-xc60-dusuk.glb', import.meta.url).href, { as: 'fetch', type: 'model/gltf-binary', crossOrigin: 'anonymous' });
   hazir.then(() => import('../main.js'));
 }
 if (!hero || hero.complete) start();
