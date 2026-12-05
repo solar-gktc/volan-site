@@ -115,7 +115,7 @@
     img.height = h;
     img.alt = a.querySelector('img').alt;
     img.src = a.getAttribute('href');
-    no.textContent = 'Levha ' + pad(shown + 1) + ' / ' + pad(plates.length);
+    no.textContent = ((window.VOLAN_DIL && window.VOLAN_DIL.m && window.VOLAN_DIL.m['Levha']) || 'Levha') + ' ' + pad(shown + 1) + ' / ' + pad(plates.length);
     kind.textContent = panel.querySelector('.rs-levha__tur').textContent;
     prev.disabled = shown === 0;
     next.disabled = shown === plates.length - 1;

@@ -1,4 +1,5 @@
 // Miras: pick a frame on the contact sheet; the enlargement on the easel "develops" it.
+const t = (s) => window.VOLAN_DIL?.m?.[s] ?? s; // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 const sec = document.querySelector('.s-miras');
 
 if (sec) {
@@ -29,7 +30,7 @@ for (const el of document.querySelectorAll('.s-miras [data-karsilastir]')) {
   const apply = () => {
     const v = Math.round(Number(input.value));
     el.style.setProperty('--ayrim', `${input.value}%`);
-    input.setAttribute('aria-valuetext', `Dün %${v}, bugün %${100 - v}`);
+    input.setAttribute('aria-valuetext', t('Dün %{a}, bugün %{b}').replace('{a}', v).replace('{b}', 100 - v));
   };
   input.addEventListener('input', apply);
   apply();

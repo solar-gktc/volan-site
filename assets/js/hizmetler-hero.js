@@ -173,10 +173,10 @@ function start() {
     loader.setMeshoptDecoder(MeshoptDecoder);
 
     const [carGltf, ...partGltfs] = await Promise.all([
-      loader.loadAsync('assets/models/volvo-xc60.glb'),
+      loader.loadAsync(new URL('../models/volvo-xc60.glb', import.meta.url).href),
       ...PARTS.map((p) => loader.loadAsync(p.url)),
     ]);
-    const explodeOffsets = await fetch('assets/models/parca/motor-volvo-drive-e-patlatma.json').then((r) => r.json());
+    const explodeOffsets = await fetch(new URL('../models/parca/motor-volvo-drive-e-patlatma.json', import.meta.url).href).then((r) => r.json());
 
     /* The car: materials as on the other pages. Its rims and tyres are one mesh each; they
        are split into four wheels so the car can roll in, and so the front-right wheel can
@@ -589,8 +589,8 @@ function start() {
 
 /* ---------- Data ---------- */
 
-const M = 'assets/models/';
-const P = 'assets/models/parca/';
+const M = new URL('../models/', import.meta.url).href;
+const P = new URL('../models/parca/', import.meta.url).href;
 const R90 = Math.PI / 2;
 
 // Car metres: front +X, up +Y, right side +Z. seat = assembled place, out = exploded place,

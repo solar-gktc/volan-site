@@ -11,6 +11,7 @@
 //   sample: true shows "örnek" on the card.
 // SUMMARY was checked against the Google profile on 2026-11-27 (4,7 / 255). It was sample ("örnek") data: the Google score, review count and profile
 // address have not come from Volan yet.
+const t = (s) => window.VOLAN_DIL?.m?.[s] ?? s; // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 const SUMMARY = { rating: 4.7, count: 255, url: 'https://www.google.com/maps/search/?api=1&query=Volan%20Otomotiv%20Bah%C3%A7ekap%C4%B1%20Mah.%202547.%20Sokak%20No%3A3%20Etimesgut%20Ankara', sample: false };
 // Real Google reviews read from the profile on 2026-11-27: text word for word, names as Google
 // shows them, no dates (the owner asked for none).
@@ -43,22 +44,23 @@ const GENERIC = ['yorumlar-pul-usta', 'yorumlar-pul-cila', 'yorumlar-pul-triger'
 const STAR = '<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.4l-5.9 3.2 1.3-6.6L2.5 9.4l6.6-.8z"/></svg>';
 const CANCEL = '<svg class="pc__cancel" viewBox="0 0 90 48" aria-hidden="true"><path d="M0 10c15-6 30 6 45 0s30 6 45 0M0 24c15-6 30 6 45 0s30 6 45 0M0 38c15-6 30 6 45 0s30 6 45 0"/></svg>';
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const num = (n) => String(n).replace('.', ',');
-const stars = (r, cls = '') => `<span class="stars ${cls}" style="--r: ${r}" role="img" aria-label="5 üzerinden ${num(r)} yıldız"><span class="stars__base">${STAR.repeat(5)}</span><span class="stars__fill">${STAR.repeat(5)}</span></span>`;
+const num = (n) => String(n).replace('.', t(','));
+const stars = (r, cls = '') => `<span class="stars ${cls}" style="--r: ${r}" role="img" aria-label="${t('5 üzerinden {n} yıldız').replace('{n}', num(r))}"><span class="stars__base">${STAR.repeat(5)}</span><span class="stars__fill">${STAR.repeat(5)}</span></span>`;
 
 function card(r, i, total) {
   const stamp = STAMPS[r.brand] || GENERIC[i % GENERIC.length];
-  const size = r.text.length > 460 ? ' pc--long' : r.text.length > 250 ? ' pc--mid' : '';
-  return `<article class="pc${size}" data-i="${i}" aria-label="Yorum ${i + 1} / ${total}">
+  const uzunluk = t(r.text).length;
+  const size = uzunluk > 460 ? ' pc--long' : uzunluk > 250 ? ' pc--mid' : '';
+  return `<article class="pc${size}" data-i="${i}" aria-label="${t('Yorum')} ${i + 1} / ${total}">
     <div class="pc__msg">
       ${r.rating ? stars(r.rating) : ''}
-      <p class="pc__quote">${esc(r.text)}</p>
+      <p class="pc__quote">${esc(t(r.text))}</p>
       <p class="pc__from">— ${esc(r.name)}${r.date ? ` · ${esc(r.date)}` : ''}</p>
-      ${r.car ? `<p class="pc__car"><b>Araç ve işlem</b><span>${esc(r.car)}</span></p>` : ''}
-      <p class="pc__src">Google yorumu${r.sample ? ' · örnek' : ''}</p>
+      ${r.car ? `<p class="pc__car"><b>${t('Araç ve işlem')}</b><span>${esc(r.car)}</span></p>` : ''}
+      <p class="pc__src">${t('Google yorumu')}${r.sample ? t(' · örnek') : ''}</p>
     </div>
     <div class="pc__addr">
-      <div class="pc__stamp"><img src="assets/img/anasayfa/${stamp}.webp" alt="" width="240" height="300" loading="lazy"><small><span>Volan</span><span>1954</span></small></div>
+      <div class="pc__stamp"><img src="${new URL(`../../img/anasayfa/${stamp}.webp`, import.meta.url).href}" alt="" width="240" height="300" loading="lazy"><small><span>Volan</span><span>1954</span></small></div>
       ${CANCEL}
       <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
       <ul class="pc__lines"><li>Volan Otomotiv</li><li>Bahçekapı Mah. 2547. Sk. No:3</li><li>Etimesgut / Ankara</li></ul>
@@ -73,8 +75,8 @@ if (root && REVIEWS.length) {
   if (tally) {
     root.querySelector('[data-tally-score]').textContent = num(SUMMARY.rating);
     root.querySelector('[data-tally-stars]').outerHTML = stars(SUMMARY.rating, 'stars--gold');
-    root.querySelector('[data-tally-count]').textContent = SUMMARY.count.toLocaleString('tr-TR');
-    tally.querySelector('.tally__count').lastChild.textContent = SUMMARY.sample ? ' yorum · örnek değerler' : ' yorum';
+    root.querySelector('[data-tally-count]').textContent = SUMMARY.count.toLocaleString(document.documentElement.lang || 'tr-TR');
+    tally.querySelector('.tally__count').lastChild.textContent = SUMMARY.sample ? t(' yorum · örnek değerler') : t(' yorum');
   }
   const link = root.querySelector('[data-google-link]');
   if (link && SUMMARY.url) link.href = SUMMARY.url;

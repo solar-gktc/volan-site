@@ -1,0 +1,968 @@
+#64a6214e
+en: Volan Otomotiv — Your warranty ending doesn’t mean you have to settle for a lower standard of service.
+sv: Volan Otomotiv — Att garantin har gått ut betyder inte att du behöver nöja dig med sämre service.
+de: Volan Otomotiv — Nur weil Ihre Garantie abgelaufen ist, müssen Sie bei der Servicequalität keine Abstriche machen.
+fr: Volan Otomotiv — La fin de votre garantie ne vous oblige pas à renoncer à la qualité de service.
+#9d4fce4f
+en: © <1>2026</1> Volan Otomotiv · Independent car service
+sv: © <1>2026</1> Volan Otomotiv · Fristående bilverkstad
+de: © <1>2026</1> Volan Otomotiv · Freie Kfz-Werkstatt
+fr: © <1>2026</1> Volan Otomotiv · Garage automobile indépendant
+#a1f49174
+en: Heritage · Volan Otomotiv · Since 1954
+sv: Historia · Volan Otomotiv · Sedan 1954
+de: Tradition · Volan Otomotiv · Seit 1954
+fr: Notre histoire · Volan Otomotiv · Depuis 1954
+#8e8df250
+en: The story of Volan Otomotiv from 1954 to today: the first workshop, the workshop years, the authorised Volvo service, Volan Otomotiv and today.
+sv: Volan Otomotivs historia från 1954 till i dag: den första verkstaden, verkstadsåren, den auktoriserade Volvoverkstaden, Volan Otomotiv och i dag.
+de: Die Geschichte von Volan Otomotiv von 1954 bis heute: die erste Werkstatt, die Werkstattjahre, die Volvo-Vertragswerkstatt, Volan Otomotiv und heute.
+fr: L’histoire de Volan Otomotiv de 1954 à aujourd’hui : le premier atelier, les années d’atelier, le service agréé Volvo, Volan Otomotiv et aujourd’hui.
+#80151aba
+en: In 1954 a lorry workshop opened in Ankara, at Kahveler Durağı on İstanbul Caddesi. Volan’s story began in that workshop.
+sv: 1954 öppnade en lastbilsverkstad i Ankara, vid Kahveler Durağı på İstanbul Caddesi. Volans historia började i den verkstaden.
+de: 1954 eröffnete in Ankara, am Kahveler Durağı an der İstanbul Caddesi, eine Lkw-Werkstatt. In dieser Werkstatt begann die Geschichte von Volan.
+fr: En 1954, un atelier de poids lourds ouvre à Ankara, à Kahveler Durağı, sur İstanbul Caddesi. L’histoire de Volan a commencé dans cet atelier.
+#e66cb40e
+en: It is done well, done right, done properly. A job done once is not done again.
+sv: Det görs bra, det görs rätt, det görs ordentligt. Ett jobb som är gjort görs inte om.
+de: Es wird gut gemacht, richtig gemacht, ordentlich gemacht. Eine Arbeit, die einmal gemacht ist, wird nicht noch einmal gemacht.
+fr: On fait bien, on fait juste, on fait proprement. Un travail fait une fois ne se refait pas.
+#52ede23c =
+#a70da03a
+en: Then · from the archive
+sv: Då · ur arkivet
+de: Damals · aus dem Archiv
+fr: Hier · archives
+#b7bca630
+en: Now · Etimesgut
+sv: Nu · Etimesgut
+de: Heute · Etimesgut
+fr: Aujourd’hui · Etimesgut
+#13757b10
+en: Today: the Volan building and the oval “Volan” sign, Etimesgut.
+sv: I dag: Volan-byggnaden och den ovala ”Volan”-skylten, Etimesgut.
+de: Heute: das Volan-Gebäude und das ovale „Volan“-Schild, Etimesgut.
+fr: Aujourd’hui : le bâtiment Volan et l’enseigne ovale « Volan », Etimesgut.
+#57542d2c
+en: From the archive, undated: the old service building with its “Anadolu Volvo Yetkili” (authorised Volvo) sign, an articulated lorry and a man in front.
+sv: Ur arkivet, odaterad: den gamla verkstadsbyggnaden med skylten ”Anadolu Volvo Yetkili” (auktoriserad Volvo), en långtradare och en man framför.
+de: Aus dem Archiv, undatiert: das alte Werkstattgebäude mit dem Schild „Anadolu Volvo Yetkili“ (Volvo-Vertragspartner), davor ein Sattelzug und ein Mann.
+fr: Archives, sans date : l’ancien bâtiment à l’enseigne « Anadolu Volvo Yetkili » (agréé Volvo), devant lui un semi-remorque et un homme.
+#8a55c431
+en: Chapters
+sv: Kapitel
+de: Kapitel
+fr: Chapitres
+#eb5a2568
+en: The workshop years
+sv: Verkstadsåren
+de: Die Werkstattjahre
+fr: Les années d’atelier
+#65f3679a
+en: Authorised Volvo Service
+sv: Auktoriserad Volvoverkstad
+de: Volvo-Vertragswerkstatt
+fr: Service agréé Volvo
+#52c63a3d
+en: In 1954 Ömer Küçükyılmaz opened his own workshop at Kahveler Durağı on İstanbul Caddesi.
+sv: 1954 öppnade Ömer Küçükyılmaz sin egen verkstad vid Kahveler Durağı på İstanbul Caddesi.
+de: 1954 eröffnete Ömer Küçükyılmaz am Kahveler Durağı an der İstanbul Caddesi seine eigene Werkstatt.
+fr: En 1954, Ömer Küçükyılmaz ouvre son propre atelier à Kahveler Durağı, sur İstanbul Caddesi.
+#4e9c9330
+en: Ten people worked in the workshop, looking after lorries and articulated trucks. It soon made its name for accurate diagnosis and quality service.
+sv: Tio personer arbetade i verkstaden, som tog hand om lastbilar och långtradare. Verkstaden blev snabbt känd för rätt diagnos och service av hög kvalitet.
+de: In der Werkstatt arbeiteten 10 Personen, betreut wurden Lkw und Sattelzüge. Schon bald machte sie sich mit treffsicherer Diagnose und hochwertigem Service einen Namen.
+fr: Dix personnes travaillaient à l’atelier, qui s’occupait de camions et de semi-remorques. Il s’est vite fait un nom grâce à la justesse de ses diagnostics et à la qualité de son service.
+#3e896858
+en: Founding stamp
+sv: Grundarstämpel
+de: Gründungsstempel
+fr: Cachet de fondation
+#cc260495 =
+#1c670d55
+en: Enlarge photo: the stone-walled workshop
+sv: Förstora bilden: verkstaden med stenväggar
+de: Foto vergrößern: die Werkstatt mit Steinwänden
+fr: Agrandir la photo : l’atelier aux murs de pierre
+#410ee1cb
+en: From the archive, undated: a mechanic at the bench and drill in the stone-walled workshop.
+sv: Ur arkivet, odaterad: en mekaniker vid arbetsbänken och borrmaskinen i verkstaden med stenväggar.
+de: Aus dem Archiv, undatiert: ein Mechaniker an Werkbank und Bohrmaschine in der Werkstatt mit Steinwänden.
+fr: Archives, sans date : un mécanicien à l’établi et à la perceuse dans l’atelier aux murs de pierre.
+#3dd1309f
+en: The Volvo authorisation
+sv: Volvo-auktorisationen
+de: Die Volvo-Autorisierung
+fr: L’agrément Volvo
+#a1ac8473
+en: The fault found with a tow bar
+sv: Felet som hittades med en dragstång
+de: Der Fehler, der mit einer Abschleppstange gefunden wurde
+fr: La panne trouvée avec une barre de remorquage
+#a9639b9b
+en: Our becoming an authorised Volvo workshop began with a diagnosis.
+sv: Att vi blev auktoriserad Volvoverkstad började med en felsökning.
+de: Dass wir Volvo-Vertragswerkstatt wurden, begann mit einer Fehlerdiagnose.
+fr: Notre agrément Volvo a commencé par un diagnostic.
+#4ea8d956
+en: A new Volvo lorry with a noise coming from its engine was brought to our workshop. Our founder, Ömer Küçükyılmaz, picked up a tow bar. He rested one end on each injector in turn and listened to the engine through the other. His diagnosis: the small-end bush of the third piston’s connecting rod.
+sv: En ny Volvo-lastbil med missljud från motorn kördes in till vår verkstad. Vår grundare Ömer Küçükyılmaz tog en dragstång. Han satte den ena änden mot insprutarna, en i taget, och lyssnade på motorn i den andra. Hans diagnos: vevstakens kolvbultsbussning på tredje kolven.
+de: In unsere Werkstatt wurde ein neuer Volvo-Lkw gebracht, dessen Motor Geräusche machte. Unser Gründer Ömer Küçükyılmaz nahm eine Abschleppstange. Ein Ende setzte er nacheinander an die Einspritzdüsen, am anderen hörte er den Motor ab. Seine Diagnose: die Pleuelbuchse des dritten Kolbens.
+fr: Un camion Volvo neuf, dont le moteur faisait du bruit, fut amené à notre atelier. Notre fondateur, Ömer Küçükyılmaz, prit une barre de remorquage. Il en posa une extrémité sur chaque injecteur tour à tour et écouta le moteur par l’autre. Son diagnostic : la bague de pied de bielle du troisième piston.
+#4ec005b4
+en: Volvo’s Swedish representatives did not believe the diagnosis and had the engine opened up at another workshop. The fault was exactly where Ömer Küçükyılmaz had said.
+sv: Volvos svenska representanter trodde inte på diagnosen och lät öppna motorn på en annan verkstad. Felet satt precis där Ömer Küçükyılmaz hade pekat.
+de: Die schwedischen Volvo-Vertreter glaubten dieser Diagnose nicht und ließen den Motor in einer anderen Werkstatt öffnen. Der Fehler saß genau dort, wo Ömer Küçükyılmaz ihn gezeigt hatte.
+fr: Les représentants suédois de Volvo ne crurent pas à ce diagnostic et firent ouvrir le moteur dans un autre atelier. La panne se trouvait exactement là où Ömer Küçükyılmaz l’avait indiquée.
+#876c0756
+en: At the time Volvo was about to authorise a workshop in Ankara, and other firms wanted the authorisation too.
+sv: Vid den tiden skulle Volvo auktorisera en verkstad i Ankara, och även andra företag ville ha auktorisationen.
+de: Damals wollte Volvo in Ankara eine Werkstatt autorisieren, und auch andere Firmen bewarben sich darum.
+fr: À cette époque, Volvo s’apprêtait à agréer un atelier à Ankara, et d’autres entreprises convoitaient aussi cet agrément.
+#c1af773d
+en: The Swedish representatives’ decision was this:
+sv: De svenska representanternas beslut blev:
+de: Die Entscheidung der schwedischen Vertreter lautete:
+fr: La décision des représentants suédois fut la suivante :
+#5c350753
+en: Give the authorisation to the mechanic who found the engine fault just by listening with a tow bar.
+sv: Ge auktorisationen till mekanikern som hittade motorfelet bara genom att lyssna med en dragstång.
+de: Gebt die Autorisierung dem Meister, der den Motorschaden allein durch Abhören mit einer Abschleppstange gefunden hat.
+fr: Donnez l’agrément au mécanicien qui a trouvé la panne moteur rien qu’en écoutant avec une barre de remorquage.
+#d5915867
+en: Date unknown
+sv: Datum okänt
+de: Datum unbekannt
+fr: Date inconnue
+#79027ae3
+en: With the Volvo authorisation the business grew. The workshop moved first to İskitler, then to the large hangars of the Demirciler Sitesi in Siteler.
+sv: Med Volvo-auktorisationen växte verksamheten. Verkstaden flyttade först till İskitler och därefter till de stora hallarna i Demirciler Sitesi i Siteler.
+de: Mit der Volvo-Autorisierung wuchs das Geschäft. Die Werkstatt zog zunächst nach İskitler, dann in die großen Hallen der Demirciler Sitesi in Siteler.
+fr: Avec l’agrément Volvo, l’activité s’est développée. L’atelier a d’abord déménagé à İskitler, puis dans les vastes hangars de la Demirciler Sitesi, à Siteler.
+#46a0ed26
+en: Master Ömer’s son Salim grew up in the workshop. At sixteen he could assemble an articulated lorry engine on his own.
+sv: Mästaren Ömers son Salim växte upp i verkstaden. Vid sexton års ålder kunde han bygga ihop en långtradarmotor på egen hand.
+de: Meister Ömers Sohn Salim wuchs in der Werkstatt auf. Mit sechzehn konnte er den Motor eines Sattelzugs allein zusammenbauen.
+fr: Salim, le fils de maître Ömer, a grandi dans l’atelier. À seize ans, il savait remonter seul un moteur de semi-remorque.
+#6ba9c3bd
+en: In 1975 Salim Küçükyılmaz took over the workshop.
+sv: 1975 tog Salim Küçükyılmaz över verkstaden.
+de: 1975 übernahm Salim Küçükyılmaz die Werkstatt.
+fr: En 1975, Salim Küçükyılmaz reprend l’atelier.
+#a89690fd
+en: Enlarge photo: the workshop team in front of the spanner wall
+sv: Förstora bilden: verkstadsteamet framför nyckelväggen
+de: Foto vergrößern: das Werkstattteam vor der Schlüsselwand
+fr: Agrandir la photo : l’équipe de l’atelier devant le mur de clés
+#d4110920
+en: From the archive, undated: the workshop team in front of the spanner wall.
+sv: Ur arkivet, odaterad: verkstadsteamet framför nyckelväggen.
+de: Aus dem Archiv, undatiert: das Werkstattteam vor der Schlüsselwand.
+fr: Archives, sans date : l’équipe de l’atelier devant le mur de clés.
+#4df193db
+en: Enlarge photo: a lorry engine being dismantled
+sv: Förstora bilden: en lastbilsmotor demonteras
+de: Foto vergrößern: ein Lkw-Motor wird ausgebaut
+fr: Agrandir la photo : démontage d’un moteur de camion
+#8e3bb3da
+en: From the archive, undated: the team dismantling a lorry engine.
+sv: Ur arkivet, odaterad: teamet demonterar en lastbilsmotor.
+de: Aus dem Archiv, undatiert: Das Team baut einen Lkw-Motor aus.
+fr: Archives, sans date : l’équipe démonte un moteur de camion.
+#84504767
+en: Enlarge photo: Volvo tractor unit
+sv: Förstora bilden: Volvo-dragbil
+de: Foto vergrößern: Volvo-Sattelzugmaschine
+fr: Agrandir la photo : tracteur routier Volvo
+#31150841
+en: From the archive, undated: a Volvo tractor unit with a child beside it.
+sv: Ur arkivet, odaterad: en Volvo-dragbil och ett barn bredvid.
+de: Aus dem Archiv, undatiert: eine Volvo-Sattelzugmaschine und daneben ein Kind.
+fr: Archives, sans date : un tracteur routier Volvo et, à côté, un enfant.
+#9e12e314
+en: Enlarge photo: team portrait outdoors
+sv: Förstora bilden: gruppbild utomhus
+de: Foto vergrößern: Teamporträt im Freien
+fr: Agrandir la photo : portrait de l’équipe en plein air
+#c191a784
+en: From the archive, undated: the team outdoors, group portrait.
+sv: Ur arkivet, odaterad: teamet utomhus, gruppbild.
+de: Aus dem Archiv, undatiert: das Team im Freien, Gruppenbild.
+fr: Archives, sans date : l’équipe en plein air, portrait de groupe.
+#8dcff6ae
+en: 1970s
+sv: 1970-talet
+de: 1970er-Jahre
+fr: Années 1970
+#bd43849b
+en: Servicing transit lorries
+sv: Service av transitlångtradare
+de: Service für Transit-Lkw
+fr: L’entretien des poids lourds en transit
+#b36b0aa6
+en: Lorries running between Europe and the Middle East passed through Turkey. The workshop signed maintenance agreements with international haulage firms and fleets.
+sv: Långtradarna mellan Europa och Mellanöstern passerade genom Turkiet. Verkstaden tecknade serviceavtal med internationella åkerier och fordonsflottor.
+de: Die Sattelzüge zwischen Europa und dem Nahen Osten fuhren durch die Türkei. Die Werkstatt schloss Wartungsverträge mit internationalen Speditionen und Flotten.
+fr: Les poids lourds reliant l’Europe au Moyen-Orient traversaient la Turquie. L’atelier a conclu des contrats d’entretien avec des transporteurs et des flottes internationales.
+#27f287b2
+en: From the moment a lorry crossed the border until the moment it left, it was the workshop’s responsibility.
+sv: Från det att en långtradare passerade gränsen tills den lämnade landet var den verkstadens ansvar.
+de: Von der Einreise bis zur Ausreise stand ein Sattelzug in der Verantwortung der Werkstatt.
+fr: De son entrée à la frontière jusqu’à sa sortie, un camion était sous la responsabilité de l’atelier.
+#9b1075cb
+en: An engine overhaul in a day
+sv: Motorrenovering på en dag
+de: Motorüberholung an einem Tag
+fr: Une révision moteur en une journée
+#499f48ea
+en: Every lorry waiting by the road meant a loss for its owner. The workshop cut the engine overhaul down to one day: an engine that came in in the morning was back in its vehicle by evening.
+sv: Varje långtradare som stod stilla innebar en förlust för ägaren. Verkstaden kortade motorrenoveringen till en dag: en motor som kom in på morgonen satt tillbaka i fordonet på kvällen.
+de: Jeder Sattelzug, der unterwegs stand, bedeutete für seinen Besitzer Verlust. Die Werkstatt verkürzte die Motorüberholung auf einen Tag: Ein Motor, der morgens hereinkam, war abends wieder im Fahrzeug eingebaut.
+fr: Chaque camion immobilisé représentait une perte pour son propriétaire. L’atelier a ramené la révision moteur à une journée : un moteur entré le matin était remonté sur son véhicule le soir.
+#4b28b14d
+en: Behind that speed was the system Master Salim set up. Every dismantled part had its place on the bench, and every measurement was checked one by one.
+sv: Bakom snabbheten låg den ordning som mästaren Salim hade byggt upp. Varje demonterad del hade sin plats på arbetsbänken, och alla mått kontrollerades ett i taget.
+de: Hinter diesem Tempo stand die Ordnung, die Meister Salim geschaffen hatte. Jedes ausgebaute Teil hatte seinen Platz auf der Werkbank, und alle Maße wurden einzeln geprüft.
+fr: Derrière cette rapidité, il y avait l’organisation mise en place par maître Salim. Chaque pièce démontée avait sa place sur l’établi et toutes les cotes étaient vérifiées une à une.
+#9d3b7f8f
+en: Volvo passenger cars
+sv: Volvos personbilar
+de: Volvo-Pkw
+fr: Les voitures Volvo
+#37a527e6
+en: The few Volvo passenger cars in Turkey, the 144s and 244s, were also serviced in this workshop.
+sv: De fåtaliga Volvo-personbilarna i Turkiet, 144 och 244, servades också i den här verkstaden.
+de: Auch die wenigen Volvo-Pkw in der Türkei, die 144er und 244er, wurden in dieser Werkstatt gewartet.
+fr: Les rares voitures Volvo présentes en Turquie, les 144 et 244, étaient elles aussi entretenues dans cet atelier.
+#f04b15b4
+en: The foundations of Volan’s passenger-car expertise today were laid in those years.
+sv: Grunden till Volans nuvarande specialistkunskap om personbilar lades under de åren.
+de: In diesen Jahren wurde der Grundstein für Volans heutige Pkw-Kompetenz gelegt.
+fr: Les bases de l’expertise actuelle de Volan en voitures particulières ont été posées à cette époque.
+#dce0ae08
+en: 1980s
+sv: 1980-talet
+de: 1980er-Jahre
+fr: Années 1980
+#71ff0482
+en: Buses, marine engines, construction machinery
+sv: Bussar, marinmotorer, entreprenadmaskiner
+de: Busse, Schiffsmotoren, Baumaschinen
+fr: Autocars, moteurs marins, engins de chantier
+#581c7b05
+en: The workshop moved to İstanbul Yolu and widened its field: buses, marine engines, construction machinery.
+sv: Verkstaden flyttade till İstanbul Yolu och breddade verksamheten: bussar, marinmotorer, entreprenadmaskiner.
+de: Die Werkstatt zog an die İstanbul Yolu und erweiterte ihr Tätigkeitsfeld: Busse, Schiffsmotoren, Baumaschinen.
+fr: L’atelier s’est installé sur İstanbul Yolu et a élargi son champ d’activité : autocars, moteurs marins, engins de chantier.
+#3aaa7561
+en: While the Urfa tunnel was being dug as part of the GAP project, the engines of the construction machinery on site were rebuilt in Ankara, in this workshop.
+sv: När Urfatunneln grävdes inom GAP-projektet renoverades motorerna till entreprenadmaskinerna på bygget i Ankara, i den här verkstaden.
+de: Als im Rahmen des GAP-Projekts der Urfa-Tunnel gegraben wurde, wurden die Motoren der Baumaschinen von der Baustelle in Ankara, in dieser Werkstatt, überholt.
+fr: Lors du percement du tunnel d’Urfa, dans le cadre du projet GAP, les moteurs des engins du chantier ont été refaits à Ankara, dans cet atelier.
+#2106def2
+en: In the 1990s the workshop turned entirely to passenger cars and moved into its own building in Şaşmaz.
+sv: På 1990-talet gick verkstaden helt över till personbilar och flyttade in i sin egen byggnad i Şaşmaz.
+de: In den 1990er-Jahren wandte sich die Werkstatt ganz dem Pkw zu und zog in ihr eigenes Gebäude in Şaşmaz.
+fr: Dans les années 1990, l’atelier s’est entièrement tourné vers la voiture particulière et s’est installé dans son propre bâtiment à Şaşmaz.
+#91923687
+en: Master Salim attended every one of Volvo’s training courses in Sweden, and then served as an instructor at the courses in Turkey.
+sv: Mästaren Salim gick alla Volvos utbildningar i Sverige och var sedan instruktör vid utbildningarna i Turkiet.
+de: Meister Salim nahm an sämtlichen Volvo-Schulungen in Schweden teil; anschließend war er Ausbilder bei den Schulungen in der Türkei.
+fr: Maître Salim a suivi toutes les formations Volvo en Suède, puis a été formateur lors des formations en Turquie.
+#b74d9bd5
+en: From carburettor to injection, from injection to electronics, every new technology was learned in this workshop, hands on the car.
+sv: Från förgasare till insprutning, från insprutning till elektronik: varje ny teknik lärdes in i den här verkstaden, vid bilen.
+de: Vom Vergaser zur Einspritzung, von der Einspritzung zur Elektronik: Jede neue Technik wurde in dieser Werkstatt gelernt, direkt am Fahrzeug.
+fr: Du carburateur à l’injection, de l’injection à l’électronique, chaque nouvelle technologie a été apprise dans cet atelier, sur la voiture.
+#3232cdc3
+en: Enlarge photo: the Volvo dealership building
+sv: Förstora bilden: Volvos återförsäljarbyggnad
+de: Foto vergrößern: das Volvo-Händlergebäude
+fr: Agrandir la photo : le bâtiment de la concession Volvo
+#f64bd8f8
+en: We started with carburettor engines. Every technology that followed, we learned by working on it in this workshop from the day it came out. We know this trade by having lived it.
+sv: Vi började med förgasarmotorer. Varje teknik som kom därefter lärde vi oss genom att arbeta med den i den här verkstaden från den dag den kom. Vi kan det här yrket för att vi har levt det.
+de: Wir haben mit Vergasermotoren angefangen. Jede Technik, die danach kam, haben wir vom ersten Tag an bei der Arbeit in dieser Werkstatt gelernt. Wir kennen dieses Handwerk, weil wir es gelebt haben.
+fr: Nous avons commencé avec les moteurs à carburateur. Chaque technologie qui a suivi, nous l’avons apprise en travaillant dessus dans cet atelier, dès sa sortie. Ce métier, nous le connaissons pour l’avoir vécu.
+#a02b4f49
+en: Enlarge photo: the lorry fleet and a Volvo 240
+sv: Förstora bilden: lastbilsflottan och en Volvo 240
+de: Foto vergrößern: die Lkw-Flotte und ein Volvo 240
+fr: Agrandir la photo : la flotte de camions et une Volvo 240
+#1c9b7460
+en: From the archive, undated: the lorry fleet with a Volvo 240 in front.
+sv: Ur arkivet, odaterad: lastbilsflottan med en Volvo 240 framför.
+de: Aus dem Archiv, undatiert: die Lkw-Flotte und davor ein Volvo 240.
+fr: Archives, sans date : la flotte de camions et, devant, une Volvo 240.
+#a982f3ed
+en: The sales authorisation
+sv: Försäljningsauktorisationen
+de: Die Vertriebsautorisierung
+fr: L’agrément de vente
+#778fd4b9
+en: Sales authorisation was added to more than forty years of service experience. Master Salim built the scale model of the planned facility with his own hands and sent it to Sweden together with a film presenting Ankara and the workshop.
+sv: Till över fyrtio års serviceerfarenhet lades auktorisation för försäljning. Mästaren Salim byggde egenhändigt en modell av den planerade anläggningen och skickade den till Sverige tillsammans med en film som presenterade Ankara och verkstaden.
+de: Zu über vierzig Jahren Serviceerfahrung kam die Vertriebsautorisierung hinzu. Meister Salim baute das Modell des geplanten Betriebs eigenhändig und schickte es zusammen mit einem Film über Ankara und die Werkstatt nach Schweden.
+fr: À plus de quarante ans d’expérience du service s’est ajouté l’agrément de vente. Maître Salim a réalisé de ses mains la maquette du futur site et l’a envoyée en Suède avec un film présentant Ankara et l’atelier.
+#183529e1
+en: Volvo’s executives came to Ankara. Küçükyılmaz became an authorised Volvo dealer.
+sv: Volvos chefer kom till Ankara. Küçükyılmaz blev auktoriserad Volvo-återförsäljare.
+de: Die Volvo-Manager kamen nach Ankara. Küçükyılmaz wurde Volvo-Vertragshändler.
+fr: Les dirigeants de Volvo sont venus à Ankara. Küçükyılmaz est devenu concessionnaire agréé Volvo.
+#54a30c2a
+en: The new facility
+sv: Den nya anläggningen
+de: Der neue Betrieb
+fr: Le nouveau site
+#e3f8df80
+en: Sales and service came together in the new facility purpose-built on İstanbul Yolu.
+sv: Försäljning och service samlades i den nya anläggningen som byggdes för ändamålet vid İstanbul Yolu.
+de: Verkauf und Service kamen in dem eigens dafür errichteten neuen Betrieb an der İstanbul Yolu zusammen.
+fr: La vente et le service ont été réunis dans le nouveau site construit à cet effet sur İstanbul Yolu.
+#df6ae2b1
+en: 2000s
+sv: 2000-talet
+de: 2000er-Jahre
+fr: Années 2000
+#30d5babc
+en: The Volan name
+sv: Namnet Volan
+de: Der Name Volan
+fr: Le nom Volan
+#02e2687c
+en: With the new facility the workshop took its present name. “Volan” is formed from the first syllables of the words Volvo and Ankara.
+sv: I och med den nya anläggningen fick verkstaden sitt nuvarande namn. ”Volan” är bildat av de första stavelserna i orden Volvo och Ankara.
+de: Mit dem neuen Betrieb erhielt die Werkstatt ihren heutigen Namen. „Volan“ setzt sich aus den ersten Silben der Wörter Volvo und Ankara zusammen.
+fr: Avec le nouveau site, l’atelier a pris son nom actuel. « Volan » est formé des premières syllabes des mots Volvo et Ankara.
+#16965ce5
+en: Focusing on service
+sv: Fokus på service
+de: Konzentration auf den Service
+fr: Le recentrage sur le service
+#199df497
+en: Car sales were handed over. Volan focused on its real expertise: service.
+sv: Bilförsäljningen överläts. Volan fokuserade på sin egentliga specialitet: service.
+de: Der Fahrzeugverkauf wurde abgegeben. Volan konzentrierte sich auf seine eigentliche Kompetenz: den Service.
+fr: La vente de véhicules a été cédée. Volan s’est recentré sur sa véritable expertise : le service.
+#be522355
+en: In 2017 Kenan Türkmenoğlu took over Volan. Volan Otomotiv began its new chapter as an independent workshop in the Şaşmaz Auto Industrial Estate.
+sv: 2017 tog Kenan Türkmenoğlu över Volan. Volan Otomotiv inledde sitt nya kapitel som fristående verkstad i Şaşmaz bilindustriområde.
+de: 2017 übernahm Kenan Türkmenoğlu Volan. Volan Otomotiv begann im Kfz-Gewerbegebiet Şaşmaz seinen neuen Abschnitt als freie Werkstatt.
+fr: En 2017, Kenan Türkmenoğlu reprend Volan. Volan Otomotiv ouvre un nouveau chapitre comme garage indépendant dans la zone automobile de Şaşmaz.
+#f82933ba
+en: The knowledge and discipline of the authorised-service years were carried into this facility under Kenan Türkmenoğlu’s management. Today, alongside Volvo, Mercedes-Benz and Volkswagen cars are served to the same standard.
+sv: Kunskapen och disciplinen från åren som auktoriserad verkstad fördes vidare till den här anläggningen under Kenan Türkmenoğlus ledning. I dag tar vi hand om Mercedes-Benz och Volkswagen med samma standard som Volvo.
+de: Das Wissen und die Disziplin der Vertragswerkstatt-Jahre wurden unter der Leitung von Kenan Türkmenoğlu in diesen Betrieb übertragen. Heute werden neben Volvo auch Mercedes-Benz und Volkswagen nach demselben Standard betreut.
+fr: Le savoir et la rigueur des années de service agréé ont été transmis à ce site sous la direction de Kenan Türkmenoğlu. Aujourd’hui, outre Volvo, les Mercedes-Benz et Volkswagen sont prises en charge selon le même standard.
+#ff8c90e9
+en: Mechanical, electrical, bodywork, paint and upholstery under the same roof. Everything your car needs is done in our workshop.
+sv: Mekanik, el, plåt, lack och klädsel under samma tak. Allt som rör din bil görs i vår verkstad.
+de: Mechanik, Elektrik, Karosserie, Lack und Polsterei unter demselben Dach. Alles rund um Ihr Fahrzeug wird in unserer Werkstatt erledigt.
+fr: Mécanique, électricité, carrosserie, peinture et sellerie sous le même toit. Tout ce qui concerne votre voiture est réalisé dans notre atelier.
+#33f04bb9
+en: The names on the sign, in order
+sv: Namnen på skylten, i tur och ordning
+de: Die Namen auf dem Schild, der Reihe nach
+fr: Les noms sur l’enseigne, dans l’ordre
+#f60abcd5 =
+#ba4bf38f =
+#c2dce3a0
+en: We go in at the fuel tank and come out at the exhaust.
+sv: Vi går in vid tanken och kommer ut vid avgasröret.
+de: Wir gehen beim Tank hinein und kommen beim Auspuff wieder heraus.
+fr: Nous entrons par le réservoir et ressortons par l’échappement.
+#8e4a2e77
+en: Today: a technician working under a Volvo XC90 on the lift.
+sv: I dag: en mekaniker arbetar under en Volvo XC90 på lyften.
+de: Heute: ein Mechaniker bei der Arbeit unter einem Volvo XC90 auf der Hebebühne.
+fr: Aujourd’hui : un mécanicien travaille sous une Volvo XC90 sur le pont.
+#4e7726a0
+en: From the archive, undated: a car on the lift in the Volvo workshop and mechanics in blue overalls.
+sv: Ur arkivet, odaterad: en bil på lyften i Volvoverkstaden och mekaniker i blå overaller.
+de: Aus dem Archiv, undatiert: ein Auto auf der Hebebühne in der Volvo-Werkstatt und Mechaniker in blauen Overalls.
+fr: Archives, sans date : une voiture sur le pont dans l’atelier Volvo et des mécaniciens en combinaison bleue.
+#8899321b
+en: Lift: compare the then and now photos
+sv: Lyften: jämför bilderna från då och nu
+de: Hebebühne: Fotos von damals und heute vergleichen
+fr: Pont élévateur : comparer les photos d’hier et d’aujourd’hui
+#ec512016
+en: Quality
+sv: Kvalitet
+de: Qualität
+fr: Qualité
+#ab41c279
+en: High standards
+sv: Hög standard
+de: Hoher Standard
+fr: Un standard élevé
+#f7699a89
+en: At Volan every job starts with an accurate diagnosis and is done with the right materials and to a high standard.
+sv: Hos Volan börjar varje jobb med rätt diagnos och utförs med rätt material och hög kvalitet.
+de: Bei Volan beginnt jede Arbeit mit der richtigen Diagnose und wird mit dem richtigen Material und in hoher Qualität ausgeführt.
+fr: Chez Volan, chaque intervention commence par un diagnostic juste et se fait avec les bons matériaux et une exécution de qualité.
+#520a46cf
+en: This authorised-dealer standard is the same for every car that enters the workshop.
+sv: Den här standarden, i nivå med en märkesverkstad, är densamma för varje bil som kommer in i verkstaden.
+de: Dieser Standard auf Vertragswerkstatt-Niveau gilt für jedes Fahrzeug, das in die Werkstatt kommt.
+fr: Ce standard, celui d’un concessionnaire agréé, est le même pour chaque voiture qui entre à l’atelier.
+#28925f3d
+en: Responsibility
+sv: Ansvar
+de: Verantwortung
+fr: Responsabilité
+#ed5849a0
+en: Every car that enters our workshop is Volan’s responsibility until it is handed back.
+sv: Varje bil som kommer in i vår verkstad är Volans ansvar tills den lämnas tillbaka.
+de: Jedes Fahrzeug, das in unsere Werkstatt kommt, steht bis zur Übergabe in der Verantwortung von Volan.
+fr: Chaque voiture qui entre dans notre atelier est sous la responsabilité de Volan jusqu’à sa restitution.
+#677080cb
+en: With high-quality, transparent service processes, we give your car the care it deserves.
+sv: Med kvalitet och öppenhet i våra serviceprocesser ger vi din bil den omsorg den förtjänar.
+de: Mit hochwertigen und transparenten Serviceabläufen geben wir Ihrem Fahrzeug die Sorgfalt, die es verdient.
+fr: Grâce à des processus de service de qualité et transparents, nous accordons à votre voiture le soin qu’elle mérite.
+#011b9f35
+en: Enlarge photo: the Volan team
+sv: Förstora bilden: Volan-teamet
+de: Foto vergrößern: das Volan-Team
+fr: Agrandir la photo : l’équipe Volan
+#83a6f956
+en: Today: the Volan team in front of the “Since 1954” entrance; two people kneeling at the front.
+sv: I dag: Volan-teamet framför entrén med texten ”Since 1954”; två personer står på knä längst fram.
+de: Heute: das Volan-Team vor dem Eingang mit der Aufschrift „Since 1954“; vorn knien zwei Personen.
+fr: Aujourd’hui : l’équipe Volan devant l’entrée marquée « Since 1954 » ; deux personnes agenouillées au premier rang.
+#f2ed9c49
+en: Today Volan serves its customers in the Şaşmaz Auto Industrial Estate with a 1,800 m² facility, a team of 25 and 5 lifts.
+sv: I dag finns Volan i Şaşmaz bilindustriområde, med en anläggning på 1 800 m², 25 medarbetare och 5 lyftar.
+de: Heute ist Volan im Kfz-Gewerbegebiet Şaşmaz für seine Kunden da, mit 1.800 m² Betriebsfläche, 25 Mitarbeitern und 5 Hebebühnen.
+fr: Aujourd’hui, Volan accueille ses clients dans la zone automobile de Şaşmaz, avec 1 800 m² d’installations, une équipe de 25 personnes et 5 ponts.
+#aac9655d
+en: With the expertise that comes from having served more than 200,000 cars, your car is in safe hands with our team.
+sv: Med den kunskap som kommer av att ha tagit hand om över 200 000 bilar är din bil i trygga händer hos vårt team.
+de: Mit der Erfahrung aus mehr als 200.000 betreuten Fahrzeugen ist Ihr Fahrzeug bei unserem Team in sicheren Händen.
+fr: Forte de l’expertise acquise sur plus de 200 000 véhicules, notre équipe prend votre voiture entre de bonnes mains.
+#fe042234
+en: The diagnostic methods have changed; the yardstick has not: accurate diagnosis, a transparent process and quality workmanship. When your warranty ends, you don’t have to lower your service standard.
+sv: Felsökningsmetoderna har förändrats, måttstocken är densamma: rätt diagnos, öppen process och gott hantverk. När garantin går ut behöver du inte sänka kraven på service.
+de: Die Diagnosemethoden haben sich geändert, der Maßstab nicht: richtige Diagnose, transparenter Ablauf und hochwertige Arbeit. Wenn Ihre Garantie endet, müssen Sie Ihren Servicestandard nicht senken.
+fr: Les méthodes de diagnostic ont changé, pas l’exigence : un diagnostic juste, un processus transparent et un travail de qualité. À la fin de votre garantie, vous n’avez pas à revoir à la baisse votre niveau de service.
+#b62c070f
+en: Kenan Türkmenoğlu, who took over Volan in 2017, manages our workshop today.
+sv: Kenan Türkmenoğlu, som tog över Volan 2017, leder i dag vår verkstad.
+de: Kenan Türkmenoğlu, der Volan 2017 übernommen hat, leitet heute unsere Werkstatt.
+fr: Kenan Türkmenoğlu, qui a repris Volan en 2017, dirige aujourd’hui notre atelier.
+#17562b81
+en: Enlarge photo: two generations at Volan
+sv: Förstora bilden: två generationer hos Volan
+de: Foto vergrößern: zwei Generationen bei Volan
+fr: Agrandir la photo : deux générations chez Volan
+#3b88fee0
+en: Today: two people at Volan standing side by side in front of the portrait of Atatürk on the stone wall.
+sv: I dag: två personer hos Volan står sida vid sida framför porträttet av Atatürk på stenväggen.
+de: Heute: Zwei Personen stehen bei Volan nebeneinander vor dem Atatürk-Porträt an der Steinwand.
+fr: Aujourd’hui : deux personnes de Volan côte à côte devant le portrait d’Atatürk accroché au mur de pierre.
+#be59d6e7
+en: Today: the front of the Volan building; the Detailing, Mechanical 1 and Mechanical 2 doors, the VOLAN sign and the “Since 1954” entrance in the middle, with cars parked in front.
+sv: I dag: Volan-byggnadens fasad; portarna till bilvård, mekanik 1 och mekanik 2, i mitten VOLAN-skylten och entrén med texten ”Since 1954”, med parkerade bilar framför.
+de: Heute: die Fassade des Volan-Gebäudes; die Tore für Fahrzeugaufbereitung, Mechanik 1 und Mechanik 2, in der Mitte das VOLAN-Schild und der Eingang mit der Aufschrift „Since 1954“, davor geparkte Fahrzeuge.
+fr: Aujourd’hui : la façade du bâtiment Volan ; les portes Esthétique auto, Mécanique 1 et Mécanique 2, au centre l’enseigne VOLAN et l’entrée marquée « Since 1954 », avec des voitures garées devant.
+#bbb07be9
+en: Your car is our responsibility.
+sv: Din bil är vårt ansvar.
+de: Ihr Fahrzeug ist unsere Verantwortung.
+fr: Votre voiture, notre responsabilité.
+#739695b1
+en: Archive photo
+sv: Arkivbild
+de: Archivfoto
+fr: Photo d’archive
+#6155d213
+en: Our facility: 1,800 m² service building in Şaşmaz · Volan Otomotiv
+sv: Vår anläggning: 1 800 m² verkstadsbyggnad i Şaşmaz · Volan Otomotiv
+de: Unsere Werkstatt: 1.800 m² Werkstattgebäude in Şaşmaz · Volan Otomotiv
+fr: Notre atelier : un bâtiment de 1 800 m² à Şaşmaz · Volan Otomotiv
+#ccc86d9d
+en: Volan Otomotiv’s 1,800 m² building in Şaşmaz, Etimesgut: two mechanical workshops, 5 lifts, a body and paint floor and a waiting lounge. Tour it in 3D and book an appointment.
+sv: Volan Otomotivs byggnad på 1 800 m² i Şaşmaz, Etimesgut: två mekanikverkstäder, 5 lyftar, ett plan för plåt och lack samt väntrum. Gå runt i 3D-modellen och boka tid.
+de: Das 1.800 m² große Gebäude von Volan Otomotiv in Şaşmaz, Etimesgut: zwei Mechanikwerkstätten, 5 Hebebühnen, eine Etage für Karosserie und Lack, Wartebereich. Im 3D-Modell erkunden und Termin vereinbaren.
+fr: Le bâtiment de 1 800 m² de Volan Otomotiv à Şaşmaz, Etimesgut : deux ateliers mécaniques, 5 ponts, un niveau carrosserie et peinture, un salon d’attente. Visitez-le en 3D et prenez rendez-vous.
+#26152a3e
+en: The front of the Volan Otomotiv building: a navy band and windows on the upper floors, the oval VOLAN sign on the wood-slatted tower in the middle, and the Detailing and Mechanical doors on the ground floor.
+sv: Volan Otomotivs fasad: ett mörkblått band och fönster på de övre våningarna, den ovala VOLAN-skylten på tornet med träribbor i mitten och portarna till bilvård och mekanik i markplan.
+de: Die Fassade des Gebäudes von Volan Otomotiv: in den oberen Etagen ein dunkelblaues Band und Fenster, in der Mitte am Turm mit Holzlamellen das ovale VOLAN-Schild, im Erdgeschoss die Tore für Fahrzeugaufbereitung und Mechanik.
+fr: La façade du bâtiment de Volan Otomotiv : aux étages, un bandeau bleu marine et des fenêtres ; au centre, l’enseigne ovale VOLAN sur la tour à lattes de bois ; au rez-de-chaussée, les portes Esthétique auto et Mécanique.
+#b1bbef28
+en: Everything your car needs is done in this building, under one roof. Scroll down; let the façade open and we’ll walk through it together.
+sv: Allt som rör din bil görs i den här byggnaden, under ett tak. Scrolla nedåt; låt fasaden öppna sig, så går vi runt där inne tillsammans.
+de: Alles rund um Ihr Fahrzeug wird in diesem Gebäude erledigt, unter einem Dach. Scrollen Sie nach unten; die Fassade öffnet sich, und wir gehen gemeinsam hindurch.
+fr: Tout ce qui concerne votre voiture se fait dans ce bâtiment, sous un même toit. Faites défiler la page ; la façade s’ouvre et nous visitons l’intérieur ensemble.
+#95fc91d1
+en: Tour the building
+sv: Gå runt i byggnaden
+de: Gebäude erkunden
+fr: Visiter le bâtiment
+#9216fb94
+en: Bahçekapı Mah. 2547. Sokak No:3<1/>Etimesgut / Ankara, Türkiye
+sv: Bahçekapı Mah. 2547. Sokak No:3<1/>Etimesgut / Ankara, Turkiet
+de: Bahçekapı Mah. 2547. Sokak No:3<1/>Etimesgut / Ankara, Türkei
+fr: Bahçekapı Mah. 2547. Sokak No:3<1/>Etimesgut / Ankara, Turquie
+#3dc068a5
+en: 3D model of the building, cutaway view: the waiting lounge and offices on the upper floor; detailing, Mechanical 1, the office and Mechanical 2 on the main floor; the body and paint shop on the lower floor. The floors are pulled apart.
+sv: 3D-modell av byggnaden i genomskärning: väntrum och kontor på övre plan; bilvård, mekanik 1, kontor och mekanik 2 på huvudplanet; plåt- och lackverkstad på nedre plan. Våningarna är isärdragna.
+de: 3D-Modell des Gebäudes, Schnittansicht: im Obergeschoss Wartebereich und Büros; auf der Hauptebene Fahrzeugaufbereitung, Mechanik 1, Büro und Mechanik 2; im Untergeschoss Karosserie- und Lackwerkstatt. Die Etagen sind auseinandergezogen.
+fr: Modèle 3D du bâtiment, vue en coupe : au niveau supérieur le salon d’attente et les bureaux ; au niveau principal l’esthétique auto, Mécanique 1, le bureau et Mécanique 2 ; au niveau inférieur l’atelier de carrosserie et peinture. Les niveaux sont écartés.
+#426e4950
+en: Interactive 3D model of the building. Drag or use the arrow keys to rotate. Select areas with the numbered buttons.
+sv: Interaktiv 3D-modell av byggnaden. Dra eller använd piltangenterna för att rotera. Välj avdelning med de numrerade knapparna.
+de: Interaktives 3D-Modell des Gebäudes. Durch Ziehen oder mit den Pfeiltasten drehen. Bereiche über die nummerierten Schaltflächen auswählen.
+fr: Modèle 3D interactif du bâtiment. Faites glisser ou utilisez les flèches du clavier pour le faire pivoter. Sélectionnez les zones avec les boutons numérotés.
+#e9d26a81
+en: The main floor houses detailing, the mechanical workshops and the office; the lower floor, bodywork and paint. While the work on your car is completed, you can enjoy a coffee in the waiting lounge upstairs.
+sv: På huvudplanet finns bilvård, mekanikverkstäder och kontor, på nedre plan plåt och lack. Medan arbetet på din bil blir klart kan du njuta av en kopp kaffe i väntrummet på övre plan.
+de: Auf der Hauptebene befinden sich Fahrzeugaufbereitung, Mechanikwerkstätten und Büro, im Untergeschoss Karosserie und Lack. Während die Arbeiten an Ihrem Fahrzeug laufen, können Sie im Wartebereich im Obergeschoss einen Kaffee genießen.
+fr: Le niveau principal abrite l’esthétique auto, les ateliers mécaniques et le bureau ; le niveau inférieur, la carrosserie et la peinture. Pendant les travaux sur votre voiture, vous pouvez savourer un café dans le salon d’attente, à l’étage.
+#cd3b820e
+en: Drag to rotate, click an area.
+sv: Dra för att rotera, klicka på en avdelning.
+de: Zum Drehen ziehen, auf einen Bereich klicken.
+fr: Faites glisser pour pivoter, cliquez sur une zone.
+#13594697
+en: Swipe sideways to rotate, tap a number.
+sv: Svep i sidled för att rotera, tryck på en siffra.
+de: Zum Drehen seitlich wischen, auf eine Nummer tippen.
+fr: Balayez latéralement pour pivoter, touchez un numéro.
+#3a3b14f7
+en: View
+sv: Vy
+de: Ansicht
+fr: Vue
+#adc11c57
+en: Zoom in
+sv: Zooma in
+de: Vergrößern
+fr: Zoom avant
+#05b15114
+en: Zoom out
+sv: Zooma ut
+de: Verkleinern
+fr: Zoom arrière
+#069f31aa
+en: Whole building
+sv: Hela byggnaden
+de: Gesamtes Gebäude
+fr: Bâtiment entier
+#0bc0df89
+en: Areas of the building
+sv: Avdelningar i byggnaden
+de: Bereiche im Gebäude
+fr: Les zones du bâtiment
+#a1e097aa
+en: <1>1</1>Mechanical Workshops
+sv: <1>1</1>Mekanikverkstäder
+de: <1>1</1>Mechanikwerkstätten
+fr: <1>1</1>Ateliers mécaniques
+#79667012
+en: <1>2</1>Electronic System Repairs
+sv: <1>2</1>Reparation av elektroniksystem
+de: <1>2</1>Reparatur elektronischer Systeme
+fr: <1>2</1>Réparation des systèmes électroniques
+#98890534
+en: <1>3</1>Vehicle Diagnostics
+sv: <1>3</1>Felsökning
+de: <1>3</1>Fahrzeugdiagnose
+fr: <1>3</1>Diagnostic du véhicule
+#e7260dc8
+en: <1>4</1>Detailing
+sv: <1>4</1>Bilvård
+de: <1>4</1>Fahrzeugaufbereitung
+fr: <1>4</1>Esthétique auto
+#7784a477
+en: <1>5</1>Bodywork &amp; Paint
+sv: <1>5</1>Plåt &amp; lack
+de: <1>5</1>Karosserie &amp; Lack
+fr: <1>5</1>Carrosserie &amp; peinture
+#d3f0099f
+en: <1>6</1>Office
+sv: <1>6</1>Kontor
+de: <1>6</1>Büro
+fr: <1>6</1>Bureau
+#a6469f81
+en: <1>7</1>Waiting Lounge
+sv: <1>7</1>Väntrum
+de: <1>7</1>Wartebereich
+fr: <1>7</1>Salon d’attente
+#6d6d7afd
+en: Two technicians in the mechanical workshop working on the engines of two Volvo XC90s with their bonnets open; the illuminated VOLAN sign behind them.
+sv: Två mekaniker i mekanikverkstaden arbetar med motorerna i två Volvo XC90 med öppna motorhuvar; i bakgrunden den upplysta VOLAN-skylten.
+de: Zwei Mechaniker arbeiten in der Mechanikwerkstatt an den Motoren zweier Volvo XC90 mit geöffneten Motorhauben; im Hintergrund das beleuchtete VOLAN-Schild.
+fr: Dans l’atelier mécanique, deux mécaniciens travaillent sur les moteurs de deux Volvo XC90, capots ouverts ; à l’arrière-plan, l’enseigne lumineuse VOLAN.
+#f17906f4
+en: Two workshops, five lifts: 2 in Mechanical 1 and 3 in Mechanical 2. From brakes to suspension to the engine, all the mechanical work on your car is done in these two workshops on the main floor.
+sv: Två verkstäder, fem lyftar: 2 i mekanik 1 och 3 i mekanik 2. Från bromsar och hjulupphängning till motor görs allt mekaniskt arbete på din bil i de här två verkstäderna på huvudplanet.
+de: Zwei Werkstätten, fünf Hebebühnen: 2 in Mechanik 1 und 3 in Mechanik 2. Von der Bremse über das Fahrwerk bis zum Motor werden alle mechanischen Arbeiten an Ihrem Fahrzeug in diesen beiden Werkstätten auf der Hauptebene erledigt.
+fr: Deux ateliers, cinq ponts : 2 en Mécanique 1 et 3 en Mécanique 2. Des freins à la suspension en passant par le moteur, tous les travaux mécaniques sur votre voiture sont réalisés dans ces deux ateliers du niveau principal.
+#9b0f4108
+en: Book a mechanical repair
+sv: Boka mekanisk reparation
+de: Termin für mechanische Reparatur
+fr: Rendez-vous de réparation mécanique
+#5a08547c
+en: Close card
+sv: Stäng kortet
+de: Karte schließen
+fr: Fermer la fiche
+#b0419fc9
+en: We plan the service around your car’s make, model, age and mileage. We use genuine or first-class equivalent parts, and Castrol, Mobil, Shell and PO engine oils. After the service we carry out general checks and tell you what we have seen.
+sv: Vi planerar servicen efter bilens märke, modell, ålder och mätarställning. Vi använder originaldelar eller likvärdiga delar av högsta kvalitet samt motorolja från Castrol, Mobil, Shell och PO. Efter servicen gör vi en allmän kontroll och berättar vad vi har sett.
+de: Wir planen die Inspektion nach Marke, Modell, Alter und Kilometerstand Ihres Fahrzeugs. Wir verwenden Originalteile oder gleichwertige Teile erster Qualität sowie Motoröle von Castrol, Mobil, Shell und PO. Nach der Inspektion führen wir die allgemeinen Kontrollen durch und teilen Ihnen mit, was wir festgestellt haben.
+fr: Nous planifions l’entretien selon la marque, le modèle, l’âge et le kilométrage de votre voiture. Nous utilisons des pièces d’origine ou équivalentes de première qualité, et des huiles moteur Castrol, Mobil, Shell et PO. Après l’entretien, nous effectuons les contrôles généraux et vous faisons part de nos constatations.
+#6ed65569
+en: Book an annual service
+sv: Boka årsservice
+de: Termin für die Jahresinspektion
+fr: Rendez-vous de révision annuelle
+#d58165dc
+en: We trace electrical and electronic faults to their source by measurement and testing, and repair them in our mechanical workshops.
+sv: Vi spårar el- och elektronikfel till källan genom mätning och test och reparerar dem i våra mekanikverkstäder.
+de: Elektrische und elektronische Störungen verfolgen wir durch Messen und Prüfen bis zur Ursache und beheben sie in unseren Mechanikwerkstätten.
+fr: Nous remontons jusqu’à l’origine des pannes électriques et électroniques par des mesures et des tests, et les réparons dans nos ateliers mécaniques.
+#99c48a0f
+en: Book an electronic repair
+sv: Boka elektronikreparation
+de: Termin für Elektronikreparatur
+fr: Rendez-vous de réparation électronique
+#0d4a78d6
+en: Every job starts here: first we diagnose the fault. We tell you what we found and what the repair involves, and move on to the repair with your approval.
+sv: Varje jobb börjar här: först fastställer vi felet. Vi berättar vad vi har hittat och vad reparationen innebär, och går vidare till reparationen med ditt godkännande.
+de: Jede Arbeit beginnt hier: Zuerst stellen wir den Fehler fest. Wir erklären Ihnen, was wir gefunden haben und was die Reparatur erfordert, und beginnen mit Ihrer Zustimmung.
+fr: Chaque intervention commence ici : nous établissons d’abord le diagnostic. Nous vous expliquons ce que nous avons constaté et ce que la réparation implique, puis passons à la réparation avec votre accord.
+#1fda91b6
+en: Message us about diagnostics
+sv: Skriv till oss om felsökning
+de: Zur Fehlerdiagnose schreiben
+fr: Écrivez-nous pour un diagnostic
+#f5f322b6
+en: A separate section with its own door at the left-hand end of the building, for polishing, ceramic coating and PPF. Every car that comes in for work gets an interior and exterior wash, with our compliments.
+sv: En separat avdelning med egen port längst till vänster i byggnaden, för polering, keramisk behandling och PPF. Varje bil som kommer in till verkstaden får en in- och utvändig tvätt, som vi bjuder på.
+de: Ein eigener Bereich mit eigenem Tor am linken Ende des Gebäudes, für Politur, Keramikversiegelung und PPF. Jedes Fahrzeug, das in die Werkstatt kommt, erhält von uns eine Innen- und Außenwäsche als Geschenk.
+fr: Un espace distinct, avec sa propre porte, à l’extrémité gauche du bâtiment, pour le polissage, le traitement céramique et le film PPF. Le lavage intérieur et extérieur est offert à chaque voiture qui entre à l’atelier.
+#9dd09263
+en: Book detailing
+sv: Boka bilvård
+de: Termin für Fahrzeugaufbereitung
+fr: Rendez-vous d’esthétique auto
+#0d269f0b
+en: The whole lower floor is given over to bodywork and paint; cars go down by ramp from the covered entrance on the right. Dent removal and body repair are done in the workshop; spot, panel and full resprays are done in our own paint oven. For comprehensive (kasko) and traffic insurance damage, we also follow the claim file and the assessment process.
+sv: Hela nedre plan är avsatt för plåt och lack; bilarna kör ner via en ramp från den täckta infarten till höger. Bucklor och plåtreparation görs i verkstaden; punkt-, del- och hellackering görs i vår egen lackbox. Vid helförsäkrings- (kasko) och trafikförsäkringsskador sköter vi även skadeärendet och besiktningen.
+de: Das gesamte Untergeschoss ist Karosserie und Lack vorbehalten; die Fahrzeuge fahren über eine Rampe von der überdachten Einfahrt rechts hinunter. Dellenentfernung und Karosserieinstandsetzung erfolgen in der Werkstatt; Spot-, Teil- und Ganzlackierungen in unserer eigenen Lackierkabine. Bei Kasko- und Haftpflichtschäden begleiten wir auch Schadenakte und Gutachterverfahren.
+fr: Tout le niveau inférieur est consacré à la carrosserie et à la peinture ; les voitures y descendent par une rampe depuis l’entrée couverte de droite. Le débosselage et la réparation de carrosserie se font à l’atelier ; les peintures localisées, par élément et complètes, dans notre propre cabine. Pour les sinistres tous risques (kasko) et d’assurance obligatoire, nous suivons aussi le dossier et l’expertise.
+#5692c58b
+en: Book bodywork &amp; paint
+sv: Boka plåt &amp; lack
+de: Termin für Karosserie &amp; Lack
+fr: Rendez-vous carrosserie &amp; peinture
+#7e8e39f0
+en: The Volan team in a group photo in front of the “Since 1954” entrance.
+sv: Volan-teamet på en gruppbild framför entrén med texten ”Since 1954”.
+de: Das Volan-Team auf einem Gruppenfoto vor dem Eingang mit der Aufschrift „Since 1954“.
+fr: L’équipe Volan en photo de groupe devant l’entrée marquée « Since 1954 ».
+#b7cad5d5
+en: We take in your car at the office opposite the main entrance. Your service adviser follows the job from start to finish and explains here what has been done.
+sv: Vi tar emot din bil på kontoret mittemot huvudentrén. Din servicerådgivare följer jobbet från början till slut och berättar här vad som har gjorts.
+de: Wir nehmen Ihr Fahrzeug im Büro gegenüber dem Haupteingang entgegen. Ihr Serviceberater begleitet den Auftrag von Anfang bis Ende und erklärt Ihnen hier, was gemacht wurde.
+fr: Nous réceptionnons votre voiture au bureau situé face à l’entrée principale. Votre conseiller service suit l’intervention du début à la fin et vous explique ici ce qui a été fait.
+#799c950d
+en: The waiting lounge: white tables and green armchairs in front of a blue wall, with a landscape painting on the wall.
+sv: Väntrummet: vita bord och gröna fåtöljer framför en blå vägg, med en landskapsmålning på väggen.
+de: Der Wartebereich: weiße Tische und grüne Sessel vor einer blauen Wand, an der Wand ein Landschaftsbild.
+fr: Le salon d’attente : tables blanches et fauteuils verts devant un mur bleu, avec un paysage accroché au mur.
+#58ba621b
+en: While your car is in the workshop, you are upstairs: a tea and coffee counter, tables and a seating area. The stairs are to the left of the main entrance.
+sv: Medan din bil står i verkstaden sitter du på övre plan: te- och kaffedisk, bord och sittgrupp. Trappan ligger till vänster om huvudentrén.
+de: Während Ihr Fahrzeug in der Werkstatt ist, sind Sie im Obergeschoss: Tee- und Kaffeetheke, Tische, Sitzecke. Die Treppe befindet sich links vom Haupteingang.
+fr: Pendant que votre voiture est à l’atelier, vous êtes à l’étage : comptoir à thé et café, tables, coin salon. L’escalier se trouve à gauche de l’entrée principale.
+#97e59bf2
+en: Get directions
+sv: Få vägbeskrivning
+de: Route anzeigen
+fr: Obtenir l’itinéraire
+#3a1d7eda
+en: Will my car go elsewhere for bodywork and paint?
+sv: Skickas min bil någon annanstans för plåt och lack?
+de: Wird mein Fahrzeug für Karosserie und Lack woandershin gebracht?
+fr: Ma voiture part-elle ailleurs pour la carrosserie et la peinture ?
+#b7d2896d
+en: No. The lower floor of our building is the body and paint shop; your car does not leave our premises until it is handed back to you.
+sv: Nej. Nedre plan i vår byggnad är plåt- och lackverkstaden; din bil lämnar inte vår anläggning förrän den lämnas tillbaka till dig.
+de: Nein. Das Untergeschoss unseres Gebäudes ist die Karosserie- und Lackwerkstatt; Ihr Fahrzeug verlässt unseren Betrieb nicht, bis es Ihnen übergeben wird.
+fr: Non. Le niveau inférieur de notre bâtiment est l’atelier de carrosserie et peinture ; votre voiture ne quitte pas nos locaux avant de vous être rendue.
+#3fa2eb19
+en: Where can I wait while my car is being worked on?
+sv: Var kan jag vänta medan min bil är på verkstaden?
+de: Wo kann ich warten, während mein Fahrzeug in der Werkstatt ist?
+fr: Où puis-je attendre pendant que ma voiture est à l’atelier ?
+#3a074723
+en: You can wait in our waiting lounge upstairs. It has a tea and coffee counter, tables and a seating area.
+sv: Du kan vänta i vårt väntrum på övre plan. Där finns te- och kaffedisk, bord och sittgrupp.
+de: Sie können in unserem Wartebereich im Obergeschoss warten. Dort gibt es eine Tee- und Kaffeetheke, Tische und eine Sitzecke.
+fr: Vous pouvez patienter dans notre salon d’attente, à l’étage. Vous y trouverez un comptoir à thé et café, des tables et un coin salon.
+#c231d695
+en: To book, you can call +90 533 765 33 78 or message the same number on WhatsApp.
+sv: För att boka tid kan du ringa +90 533 765 33 78 eller skriva till samma nummer på WhatsApp.
+de: Für einen Termin können Sie +90 533 765 33 78 anrufen oder an dieselbe Nummer per WhatsApp schreiben.
+fr: Pour un rendez-vous, vous pouvez appeler le +90 533 765 33 78 ou écrire à ce même numéro sur WhatsApp.
+#117c8a38
+en: Every car that comes in for work gets an interior and exterior wash, with our compliments.
+sv: Varje bil som kommer in till verkstaden får en in- och utvändig tvätt, som vi bjuder på.
+de: Jedes Fahrzeug, das in die Werkstatt kommt, erhält von uns eine Innen- und Außenwäsche als Geschenk.
+fr: Le lavage intérieur et extérieur est offert à chaque voiture qui entre à l’atelier.
+#fbb0ccd2
+en: © 2026 Volan Otomotiv · Independent car service
+sv: © 2026 Volan Otomotiv · Fristående bilverkstad
+de: © 2026 Volan Otomotiv · Freie Kfz-Werkstatt
+fr: © 2026 Volan Otomotiv · Garage automobile indépendant
+#d95aa13b
+en: The building model was made from photos and videos; dimensions are approximate. Cars in the model, adapted (<1>CC BY 4.0</1>): <2>Mercedes-Benz C-Class 2020</2>, ItsDiyor · <3>Volkswagen Golf 7</3>, Car2022
+sv: Byggnadsmodellen är gjord utifrån foton och videor; måtten är ungefärliga. Bilarna i modellen, bearbetade (<1>CC BY 4.0</1>): <2>Mercedes-Benz C-Class 2020</2>, ItsDiyor · <3>Volkswagen Golf 7</3>, Car2022
+de: Das Gebäudemodell wurde aus Fotos und Videos erstellt; die Maße sind Näherungswerte. Fahrzeuge im Modell, angepasst (<1>CC BY 4.0</1>): <2>Mercedes-Benz C-Class 2020</2>, ItsDiyor · <3>Volkswagen Golf 7</3>, Car2022
+fr: Le modèle du bâtiment a été réalisé à partir de photos et de vidéos ; les dimensions sont approximatives. Véhicules du modèle, adaptés (<1>CC BY 4.0</1>) : <2>Mercedes-Benz C-Class 2020</2>, ItsDiyor · <3>Volkswagen Golf 7</3>, Car2022
+#d5b63138
+en: Contact · Volan Otomotiv
+sv: Kontakt · Volan Otomotiv
+de: Kontakt · Volan Otomotiv
+fr: Contact · Volan Otomotiv
+#b0fd107f
+en: Volan Otomotiv contact details: Şaşmaz Auto Industrial Estate, Etimesgut / Ankara, Türkiye. Phone +90 533 765 33 78, Monday to Saturday 08:30–18:00.
+sv: Kontaktuppgifter till Volan Otomotiv: Şaşmaz bilindustriområde, Etimesgut / Ankara, Turkiet. Telefon +90 533 765 33 78, måndag till lördag 08:30–18:00.
+de: Kontaktdaten von Volan Otomotiv: Kfz-Gewerbegebiet Şaşmaz, Etimesgut / Ankara, Türkei. Telefon +90 533 765 33 78, Montag bis Samstag 08:30–18:00 Uhr.
+fr: Coordonnées de Volan Otomotiv : zone automobile de Şaşmaz, Etimesgut / Ankara, Turquie. Téléphone +90 533 765 33 78, du lundi au samedi de 08:30 à 18:00.
+#c3e72921
+en: Get in touch to book an appointment, ask for a price or ask anything about your car. We are open Monday to Saturday, <1>08:30–18:00</1>.
+sv: Hör av dig för att boka tid, få en prisuppgift eller fråga något om din bil. Vi har öppet måndag till lördag <1>08:30–18:00</1>.
+de: Kontaktieren Sie uns, um einen Termin zu vereinbaren, einen Preis zu erfragen oder etwas zu Ihrem Fahrzeug zu fragen. Wir sind Montag bis Samstag von <1>08:30–18:00</1> Uhr für Sie da.
+fr: Contactez-nous pour prendre rendez-vous, demander un prix ou poser une question sur votre voiture. Nous sommes ouverts du lundi au samedi, <1>08:30–18:00</1>.
+#b09cbc82
+en: Get in touch
+sv: Kontakta oss
+de: Kontaktieren Sie uns
+fr: Contactez-nous
+#2a80d822
+en: Location of Volan Otomotiv (Google Maps)
+sv: Volan Otomotivs läge (Google Maps)
+de: Standort von Volan Otomotiv (Google Maps)
+fr: Localisation de Volan Otomotiv (Google Maps)
+#7eded63b
+en: Let us call you back
+sv: Vi hör av oss
+de: Wir rufen Sie zurück
+fr: Nous vous rappelons
+#ad6b54dc
+en: Fill in the form and we will call you during working hours. In an emergency, call <1>+90 533 765 33 78</1> directly.
+sv: Fyll i formuläret så ringer vi upp dig under våra öppettider. Vid brådskande ärenden, ring direkt till <1>+90 533 765 33 78</1>.
+de: Füllen Sie das Formular aus, wir rufen Sie während der Geschäftszeiten an. In dringenden Fällen rufen Sie direkt <1>+90 533 765 33 78</1> an.
+fr: Remplissez le formulaire et nous vous appellerons pendant nos heures d’ouverture. En cas d’urgence, appelez directement le <1>+90 533 765 33 78</1>.
+#fc880af7
+en: Your full name
+sv: För- och efternamn
+de: Vor- und Nachname
+fr: Vos nom et prénom
+#295e8ad6
+en: Email <1>optional</1>
+sv: E-post <1>valfritt</1>
+de: E-Mail <1>optional</1>
+fr: E-mail <1>facultatif</1>
+#34b31d74
+en: Subject
+sv: Ärende
+de: Betreff
+fr: Objet
+#fc74880f
+en: Appointment
+sv: Tidsbokning
+de: Termin
+fr: Rendez-vous
+#c1f5d402
+en: Price enquiry
+sv: Prisuppgift
+de: Preisanfrage
+fr: Demande de prix
+#bc73788a
+en: Insurance / kasko damage
+sv: Försäkrings- / kaskoskada
+de: Versicherungs- / Kaskoschaden
+fr: Sinistre assurance / kasko
+#861fed12
+en: Other
+sv: Övrigt
+de: Sonstiges
+fr: Autre
+#208dea2f
+en: Your message
+sv: Ditt meddelande
+de: Ihre Nachricht
+fr: Votre message
+#b606d984
+en: Tell us your car’s make, model and year and what you need.
+sv: Ange bilens märke, modell och årsmodell samt vad du önskar.
+de: Nennen Sie Marke, Modell und Baujahr Ihres Fahrzeugs und Ihr Anliegen.
+fr: Indiquez la marque, le modèle et l’année de votre voiture ainsi que votre demande.
+#071e18ae
+en: Your website (leave blank)
+sv: Din webbplats (lämna tomt)
+de: Ihre Website (leer lassen)
+fr: Votre site web (laisser vide)
+#6a23eb2b
+en: Send
+sv: Skicka
+de: Senden
+fr: Envoyer
+#51d317ca
+en: Your details are used only to get back to you.
+sv: Dina uppgifter används bara för att återkomma till dig.
+de: Ihre Angaben werden nur verwendet, um Sie zu kontaktieren.
+fr: Vos informations servent uniquement à vous recontacter.
+#716a9ed2
+en: We have received your request
+sv: Vi har tagit emot din förfrågan
+de: Ihre Anfrage ist bei uns eingegangen
+fr: Votre demande nous est bien parvenue
+#36f60a4f
+en: We will call you during working hours. We are open Monday to Saturday, <1>08:30–18:00</1>.
+sv: Vi ringer upp dig under våra öppettider. Vi har öppet måndag till lördag <1>08:30–18:00</1>.
+de: Wir rufen Sie während der Geschäftszeiten an. Wir sind Montag bis Samstag von <1>08:30–18:00</1> Uhr für Sie da.
+fr: Nous vous appellerons pendant nos heures d’ouverture. Nous sommes ouverts du lundi au samedi, <1>08:30–18:00</1>.
+#a8d87303
+en: Customer Reviews · Volan Otomotiv
+sv: Kundomdömen · Volan Otomotiv
+de: Kundenbewertungen · Volan Otomotiv
+fr: Avis clients · Volan Otomotiv
+#0f4b8bda
+en: In the words of those who trust Volan Otomotiv with their cars: 10 reviews, translated from Turkish. Share your own experience on Google or WhatsApp.
+sv: Med egna ord från dem som anförtror Volan Otomotiv sina bilar: 10 omdömen, översatta från turkiska. Dela gärna din egen erfarenhet på Google eller via WhatsApp.
+de: Die eigenen Worte derer, die Volan Otomotiv ihr Fahrzeug anvertrauen: 10 Bewertungen, aus dem Türkischen übersetzt. Schreiben auch Sie Ihre Erfahrung auf Google oder per WhatsApp.
+fr: Les mots de ceux qui confient leur voiture à Volan Otomotiv : 10 avis, traduits du turc. Partagez vous aussi votre expérience sur Google ou par WhatsApp.
+#99e35d64
+en: The words of those who trust us with their cars, translated from Turkish as faithfully as we could.
+sv: Med egna ord från dem som anförtror oss sina bilar, översatta från turkiska så troget vi har kunnat.
+de: Die eigenen Worte derer, die uns ihr Fahrzeug anvertrauen, so getreu wie möglich aus dem Türkischen übersetzt.
+fr: Les mots de ceux qui nous confient leur voiture, traduits du turc aussi fidèlement que possible.
+#d98d5248
+en: Number of slips
+sv: Antal kvitton
+de: Anzahl der Belege
+fr: Nombre de tickets
+#b3159f06
+en: 10 reviews
+sv: 10 omdömen
+de: 10 Bewertungen
+fr: 10 avis
+#17626b40
+en: Source
+sv: Källa
+de: Quelle
+fr: Source
+#dedda696
+en: 8 Google reviews, 2 customer reviews
+sv: 8 Google-omdömen, 2 kundomdömen
+de: 8 Google-Bewertungen, 2 Kundenbewertungen
+fr: 8 avis Google, 2 avis clients
+#697dcaae
+en: Published
+sv: Publicerat
+de: Veröffentlicht
+fr: Publication
+#82e7a06d
+en: 2023 and 2025, volan.com.tr
+sv: 2023 och 2025, volan.com.tr
+de: 2023 und 2025, volan.com.tr
+fr: 2023 et 2025, volan.com.tr
+#bfbf4fa1
+en: Read the reviews
+sv: Läs omdömena
+de: Bewertungen lesen
+fr: Lire les avis
+#5ff327f0
+en: Date published
+sv: Publiceringsdatum
+de: Veröffentlichungsdatum
+fr: Date de publication
+#1a520de8
+en: Slip no.
+sv: Kvitto nr
+de: Beleg-Nr.
+fr: Ticket n°
+#d56406d7
+en: I came from Samsun to Ankara for work and my car broke down. This workshop, which I came to by chance, left me with a memory I will not forget. We were welcomed and seen off exactly like guests. It was an example of tradesmanship I had never seen in my life. Thanks
+sv: Jag kom från Samsun till Ankara i arbetet och min bil gick sönder. Den här verkstaden, som jag hamnade hos av en slump, gav mig ett minne jag inte glömmer. Vi togs emot och vinkades av precis som gäster. Ett exempel på yrkesheder som jag aldrig tidigare har sett. Tack
+de: Ich kam beruflich von Samsun nach Ankara und mein Auto hatte eine Panne. Diese Werkstatt, in die ich zufällig kam, hat mir eine unvergessliche Erinnerung beschert. Wir wurden wie Gäste empfangen und verabschiedet. So ein Beispiel von ehrbarem Handwerk habe ich in meinem Leben noch nicht gesehen. Danke
+fr: Je suis venu de Samsun à Ankara pour le travail et ma voiture est tombée en panne. Cet atelier, où je suis arrivé par hasard, m’a laissé un souvenir inoubliable. Nous avons été accueillis et raccompagnés comme de véritables invités. Un exemple de sens du commerce comme je n’en avais jamais vu de ma vie. Merci
+#e7bd1ba9 =
+#9bee7981
+en: The customer’s words<1>Translated from Turkish</1>
+sv: Kundens ord<1>Översatt från turkiska</1>
+de: Worte des Kunden<1>Aus dem Türkischen übersetzt</1>
+fr: Les mots du client<1>Traduit du turc</1>
+#53bbe740
+en: <1>Box</1>Reviews · 2023 and 2025
+sv: <1>Låda</1>Omdömen · 2023 och 2025
+de: <1>Kasten</1>Bewertungen · 2023 und 2025
+fr: <1>Boîte</1>Avis · 2023 et 2025
+#d9bd0909
+en: In our customers’ own words
+sv: Med våra kunders egna ord
+de: Aus der Feder unserer Kunden
+fr: Sous la plume de nos clients
+#b0f7e659
+en: Translated from the Turkish originals, which appear unedited on the Turkish page.
+sv: Översatt från de turkiska originalen, som visas oredigerade på den turkiska sidan.
+de: Übersetzt aus den türkischen Originalen, die auf der türkischen Seite unverändert stehen.
+fr: Traduit des originaux turcs, reproduits tels quels sur la page en turc.
+#e0157d72
+en: Google record
+sv: Google-uppgifter
+de: Google-Eintrag
+fr: Fiche Google
+#6051368f
+en: Number of reviews
+sv: Antal omdömen
+de: Anzahl der Bewertungen
+fr: Nombre d’avis
+#7f967369
+en: Google Business Profile, as of 27.11.2026.
+sv: Googles företagsprofil, per den 27.11.2026.
+de: Google-Unternehmensprofil, Stand 27.11.2026.
+fr: Fiche d’établissement Google, au 27.11.2026.
+#8bad6ae2
+en: Four reviews; the first is at the top of the page.
+sv: Fyra omdömen; det första står överst på sidan.
+de: Vier Bewertungen; die erste steht am Seitenanfang.
+fr: Quatre avis ; le premier figure en haut de la page.
+#dd562644
+en: I took my car in for its scheduled service and a few faults, and received professional, meticulous service. Thanks to Mr Kenan
+sv: Jag lämnade in min bil för service och några fel och fick professionell och noggrann hjälp. Tack till Kenan
+de: Ich habe mein Auto zur Inspektion und wegen einiger Störungen gebracht und einen professionellen, sorgfältigen Service erhalten. Danke an Herrn Kenan
+fr: J’ai amené ma voiture pour l’entretien périodique et quelques pannes, et j’ai bénéficié d’un service professionnel et minutieux. Merci à M. Kenan
+#58ca011c =
+#b6193827
+en: With both their mastery of the work and the way they deal with customers, this is a business I will come to from now on without hesitation and with complete peace of mind, even from another city, just to have my car looked after.
+sv: Både genom sitt yrkeskunnande och sitt bemötande av kunderna är det här ett företag som jag hädanefter kommer att åka till utan att tveka och helt trygg, även från en annan stad, bara för att få min bil omskött.
+de: Sowohl wegen ihres handwerklichen Könnens als auch wegen ihres Umgangs mit den Kunden ist das ein Betrieb, zu dem ich von nun an ohne Zögern und völlig beruhigt kommen werde, selbst aus einer anderen Stadt, nur um mein Auto machen zu lassen.
+fr: Par leur maîtrise du métier comme par leur relation avec le client, c’est un établissement où je viendrai désormais sans hésiter et l’esprit parfaitement tranquille, même depuis une autre ville, uniquement pour faire entretenir ma voiture.
+#d4fdf468 =
+#93b82b17
+en: My thanks to Mr Kenan and his team at the workshop we came to for our car’s turbo fault.
+sv: Jag tackar Kenan och hans team på verkstaden dit vi kom med turbofelet på vår bil.
+de: Ich danke Herrn Kenan und seinem Team in der Werkstatt, in die wir wegen des Turboschadens an unserem Auto gekommen sind.
+fr: Je remercie M. Kenan et son équipe de l’atelier où nous sommes venus pour la panne de turbo de notre voiture.
+#ef7d861b
+en: With its attentive and experienced team, it handed our car back on the day it promised
+sv: Med sitt engagerade och erfarna team lämnade de tillbaka vår bil den dag de hade lovat
+de: Mit seinem aufmerksamen und erfahrenen Team hat der Betrieb unser Auto am zugesagten Tag übergeben
+fr: Avec son équipe attentive et expérimentée, il nous a rendu notre voiture le jour annoncé
+#0bc66ed6 =
+#3c8a5ede
+en: Six reviews.
+sv: Sex omdömen.
+de: Sechs Bewertungen.
+fr: Six avis.

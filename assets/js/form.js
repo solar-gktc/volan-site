@@ -5,6 +5,7 @@
 // siteden gelen istek). Buradaki denetim yalnız ziyaretçiye erken söylemek içindir.
 // Sunucu yoksa: canlı sitede form hiç görünmez (WhatsApp ve telefon sayfada durur); önizlemede
 // tasarım görülsün diye görünür ama gönderime kapalıdır.
+window.VOLAN_T = window.VOLAN_T || ((s) => window.VOLAN_DIL?.m?.[s] ?? s); // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 (() => {
   const kutu = document.querySelector('[data-form]');
   const form = kutu?.querySelector('form');
@@ -43,11 +44,11 @@
   // Erken denetim: sunucunun kurallarının sade hâli.
   const denetle = (v) => {
     const h = {};
-    if (v.ad.trim().length < 2) h.ad = 'Adınızı yazın.';
+    if (v.ad.trim().length < 2) h.ad = VOLAN_T('Adınızı yazın.');
     const rakam = v.telefon.replace(/\D/g, '');
-    if (rakam.length < 10 || rakam.length > 13) h.telefon = 'Telefon numaranızı alan koduyla yazın. Örnek: 0533 765 33 78';
-    if (v.eposta.trim() && !/^\S+@\S+\.\S{2,}$/.test(v.eposta.trim())) h.eposta = 'E-posta adresini kontrol edin.';
-    if (v.mesaj.trim().length < 5) h.mesaj = 'Mesajınızı yazın.';
+    if (rakam.length < 10 || rakam.length > 13) h.telefon = VOLAN_T('Telefon numaranızı alan koduyla yazın. Örnek: 0533 765 33 78');
+    if (v.eposta.trim() && !/^\S+@\S+\.\S{2,}$/.test(v.eposta.trim())) h.eposta = VOLAN_T('E-posta adresini kontrol edin.');
+    if (v.mesaj.trim().length < 5) h.mesaj = VOLAN_T('Mesajınızı yazın.');
     return h;
   };
   const goster = (hatalar) => {
@@ -66,7 +67,7 @@
     soyle('');
     const v = Object.fromEntries(new FormData(form));
     if (goster(denetle(v))) return;
-    if (!anahtar && !(await anahtarAl())) { soyle('Form şu an gönderilemiyor. Lütfen bizi arayın: 0533 765 33 78'); return; }
+    if (!anahtar && !(await anahtarAl())) { soyle(VOLAN_T('Form şu an gönderilemiyor. Lütfen bizi arayın: 0533 765 33 78')); return; }
     dugme.disabled = true;
     try {
       const cevap = await fetch('/form/gonder', {
@@ -84,9 +85,9 @@
       }
       if (veri.yenile) await anahtarAl(); // anahtar eskimiş ya da çok yeni: bir sonraki deneme yenisiyle gider
       if (veri.hatalar && goster(veri.hatalar)) return;
-      soyle(veri.hata || 'Form gönderilemedi. Lütfen yeniden deneyin ya da bizi arayın: 0533 765 33 78');
+      soyle((!window.VOLAN_DIL && veri.hata) || VOLAN_T('Form gönderilemedi. Lütfen yeniden deneyin ya da bizi arayın: 0533 765 33 78'));
     } catch {
-      soyle('Bağlantı kurulamadı. Lütfen yeniden deneyin ya da bizi arayın: 0533 765 33 78');
+      soyle(VOLAN_T('Bağlantı kurulamadı. Lütfen yeniden deneyin ya da bizi arayın: 0533 765 33 78'));
     } finally {
       dugme.disabled = false;
     }

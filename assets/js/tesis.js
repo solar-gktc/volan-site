@@ -3,11 +3,12 @@
 // Model: assets/models/tesis.glb, made by tools/tesis-model.sh from ../facility-modelling.
 // Three.js coordinates: X along the facade (left to right), Y up, the facade faces +Z.
 
+const t = (s) => window.VOLAN_DIL?.m?.[s] ?? s; // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 import * as THREE from 'three';
 import { GLTFLoader, MeshoptDecoder, RoomEnvironment } from 'three';
 import { OrbitControls } from '../vendor/OrbitControls.js';
 
-const MODEL_URL = 'assets/models/tesis.glb';
+const MODEL_URL = new URL('../models/tesis.glb', import.meta.url).href;
 
 const tour = document.querySelector('[data-tour]');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -340,7 +341,7 @@ function start() {
         setPose(lerpPose(S.poses.front, S.poses.over, t));
       }
     } else if (open && !S.failed) {
-      status.textContent = S.loading || 'Model yükleniyor…';
+      status.textContent = S.loading || t('Model yükleniyor…');
     }
     requestFrame();
   }
@@ -760,7 +761,7 @@ function start() {
       fail(error);
     }
   }, (e) => {
-    if (e.total) S.loading = `Model yükleniyor · %${Math.round((e.loaded / e.total) * 100)}`;
+    if (e.total) S.loading = t('Model yükleniyor · %{n}').replace('{n}', Math.round((e.loaded / e.total) * 100));
     if (S.open && !S.model) status.textContent = S.loading;
   }, fail);
 
@@ -837,7 +838,7 @@ function start() {
     S.failed = true;
     tour.classList.remove('is-ready');
     renderer.domElement.hidden = true;
-    status.textContent = '3D model açılamadı; binanın görüntüsü gösteriliyor. Bölümleri numaralı düğmelerle açabilirsiniz.';
+    status.textContent = t('3D model açılamadı; binanın görüntüsü gösteriliyor. Bölümleri numaralı düğmelerle açabilirsiniz.');
     syncPins();
   }
 

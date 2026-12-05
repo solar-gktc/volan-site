@@ -2,6 +2,7 @@
 // contents page behind the Menü tab. It hides while the reader scrolls down and comes
 // back on the way up; --menu-offset tells sticky parts of the page where it ends.
 
+window.VOLAN_T = window.VOLAN_T || ((s) => window.VOLAN_DIL?.m?.[s] ?? s); // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 const menu = document.querySelector('[data-menu]');
 
 if (menu) {
@@ -53,7 +54,7 @@ if (menu) {
   function setPanel(open) {
     menu.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggleLabel.textContent = open ? 'Kapat' : 'Menü';
+    toggleLabel.textContent = open ? VOLAN_T('Kapat') : VOLAN_T('Menü');
     root.classList.toggle('menu-open', open);
     if (open) for (const g of groups) setGroup(g, g.classList.contains('is-current'));
   }
@@ -128,4 +129,23 @@ if (fab) {
     }
   });
   fab.classList.add('is-ready');
+}
+
+// The language card in the bar closes on a click elsewhere and on Escape.
+
+const dil = document.querySelector('[data-dil]');
+
+if (dil) {
+  document.addEventListener('click', (e) => {
+    if (!dil.contains(e.target)) dil.open = false;
+  });
+  dil.addEventListener('focusout', (e) => {
+    if (e.relatedTarget && !dil.contains(e.relatedTarget)) dil.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && dil.open) {
+      dil.open = false;
+      dil.querySelector('summary').focus();
+    }
+  });
 }
