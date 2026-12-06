@@ -120,3 +120,19 @@
   .s-tesis .tab, .s-tesis .pin, .s-tesis .seal { transition: none; }
   .s-tesis .page.is-turning .floor.is-on .shot img { animation: none; }
 }
+
+/* "Her şey aynı çatı altında": giriş cümlesi, iki paragraf ve altı çizgili kapanış sözü. */
+.s-tesis .intro .intro__lead { color: var(--navy); font: 500 1.25rem/1.45 var(--font-title); max-width: 30ch; }
+.s-tesis .intro .intro__soz { margin-top: 28px; padding: 18px 0 0 20px; border-top: 1.5px solid var(--navy); position: relative; color: var(--navy); font: 600 1.125rem/1.45 var(--font-title); max-width: 30ch; }
+.s-tesis .intro .intro__soz::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 4px; width: 4px; background: var(--gold, var(--navy)); }
+@media (min-width: 900px) {
+  .s-tesis .intro { align-self: center; }
+  .s-tesis .intro .intro__lead { margin-top: 20px; font-size: 1.25rem; line-height: 1.45; max-width: 28ch; }
+  .s-tesis .intro p { margin-top: 14px; }
+  .s-tesis .intro p + p { margin-top: 14px; }
+  .s-tesis .intro .intro__soz { margin-top: 24px; font-size: 1.125rem; line-height: 1.45; max-width: 30ch; }
+}
+@media (max-width: 899px) {
+  .s-tesis .intro .intro__lead { font-size: 1.125rem; max-width: none; }
+  .s-tesis .intro .intro__soz { font-size: 1.0625rem; max-width: none; margin-bottom: 8px; }
+}
