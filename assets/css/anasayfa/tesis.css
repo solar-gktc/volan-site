@@ -136,3 +136,25 @@
   .s-tesis .intro .intro__lead { font-size: 1.125rem; max-width: none; }
   .s-tesis .intro .intro__soz { font-size: 1.0625rem; max-width: none; margin-bottom: 8px; }
 }
+
+/* Tek çatı: metnin yanında, çizilmiş bir çatının altında üç atölye fotoğrafı. Bütünü Tesisimiz sayfasına bağlanır. */
+.s-tesis .cati { grid-column: 6 / span 6; align-self: center; display: block; position: relative; color: var(--navy); text-decoration: none; }
+.s-tesis .cati__cati { display: block; width: 100%; height: clamp(56px, 6.5vw, 96px); overflow: visible; }
+.s-tesis .cati__cati path { fill: none; stroke: var(--navy); stroke-width: 3; stroke-linejoin: miter; vector-effect: non-scaling-stroke; }
+.s-tesis .cati__cati path + path { stroke: var(--gold); stroke-width: 1.5; }
+.s-tesis .cati__odalar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 6.5%; padding: 10px 10px 0; background: var(--paper); border: 1.5px solid var(--navy); border-bottom: 0; box-shadow: 0 10px 22px -10px rgba(43, 42, 41, 0.38); }
+.s-tesis .cati__odalar img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.s-tesis .cati__odalar img:nth-child(1) { object-position: 30% 50%; }
+.s-tesis .cati__odalar img:nth-child(2) { object-position: 45% 50%; }
+.s-tesis .cati__zemin { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 0 6.5%; padding: 16px 20px; background: var(--navy); color: var(--stock); border: 1.5px solid var(--navy); box-shadow: 0 10px 22px -10px rgba(43, 42, 41, 0.38); font: 600 0.875rem/1 var(--font-label); letter-spacing: 0.16em; text-transform: uppercase; transition: background-color 200ms var(--ease-out); }
+.s-tesis .cati__zemin svg { width: 28px; height: 12px; flex: none; fill: none; stroke: var(--gold-ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 200ms var(--ease-out); }
+.s-tesis .cati:hover .cati__zemin, .s-tesis .cati:focus-visible .cati__zemin { background: var(--navy-deep); }
+.s-tesis .cati:hover .cati__zemin svg, .s-tesis .cati:focus-visible .cati__zemin svg { transform: translateX(6px); }
+.s-tesis .cati:hover .cati__etiket { text-decoration: underline; text-underline-offset: 4px; }
+@media (min-width: 900px) and (max-width: 1299px) { .s-tesis .cati { grid-column: 6 / span 6; } }
+@media (max-width: 899px) {
+  .s-tesis .cati { grid-column: 1; margin-top: 8px; }
+  .s-tesis .cati__odalar { gap: 6px; margin: 0 5%; padding: 6px 6px 0; }
+  .s-tesis .cati__zemin { margin: 0 5%; padding: 14px 14px; font-size: 0.8125rem; letter-spacing: 0.12em; }
+}
+@media (prefers-reduced-motion: reduce) { .s-tesis .cati__zemin, .s-tesis .cati__zemin svg { transition: none; } }
