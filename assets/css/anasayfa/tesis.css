@@ -137,24 +137,43 @@
   .s-tesis .intro .intro__soz { font-size: 1.0625rem; max-width: none; margin-bottom: 8px; }
 }
 
-/* Tek çatı: metnin yanında, çizilmiş bir çatının altında üç atölye fotoğrafı. Bütünü Tesisimiz sayfasına bağlanır. */
-.s-tesis .cati { grid-column: 6 / span 6; align-self: center; display: block; position: relative; color: var(--navy); text-decoration: none; }
-.s-tesis .cati__cati { display: block; width: 100%; height: clamp(56px, 6.5vw, 96px); overflow: visible; }
-.s-tesis .cati__cati path { fill: none; stroke: var(--navy); stroke-width: 3; stroke-linejoin: miter; vector-effect: non-scaling-stroke; }
-.s-tesis .cati__cati path + path { stroke: var(--gold); stroke-width: 1.5; }
-.s-tesis .cati__odalar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 6.5%; padding: 10px 10px 0; background: var(--paper); border: 1.5px solid var(--navy); border-bottom: 0; box-shadow: 0 10px 22px -10px rgba(43, 42, 41, 0.38); }
-.s-tesis .cati__odalar img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
-.s-tesis .cati__odalar img:nth-child(1) { object-position: 30% 50%; }
-.s-tesis .cati__odalar img:nth-child(2) { object-position: 45% 50%; }
-.s-tesis .cati__zemin { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 0 6.5%; padding: 16px 20px; background: var(--navy); color: var(--stock); border: 1.5px solid var(--navy); box-shadow: 0 10px 22px -10px rgba(43, 42, 41, 0.38); font: 600 0.875rem/1 var(--font-label); letter-spacing: 0.16em; text-transform: uppercase; transition: background-color 200ms var(--ease-out); }
-.s-tesis .cati__zemin svg { width: 28px; height: 12px; flex: none; fill: none; stroke: var(--gold-ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform 200ms var(--ease-out); }
-.s-tesis .cati:hover .cati__zemin, .s-tesis .cati:focus-visible .cati__zemin { background: var(--navy-deep); }
-.s-tesis .cati:hover .cati__zemin svg, .s-tesis .cati:focus-visible .cati__zemin svg { transform: translateX(6px); }
-.s-tesis .cati:hover .cati__etiket { text-decoration: underline; text-underline-offset: 4px; }
-@media (min-width: 900px) and (max-width: 1299px) { .s-tesis .cati { grid-column: 6 / span 6; } }
-@media (max-width: 899px) {
-  .s-tesis .cati { grid-column: 1; margin-top: 8px; }
-  .s-tesis .cati__odalar { gap: 6px; margin: 0 5%; padding: 6px 6px 0; }
-  .s-tesis .cati__zemin { margin: 0 5%; padding: 14px 14px; font-size: 0.8125rem; letter-spacing: 0.12em; }
+/* "Her şey aynı çatı altında": solda metin, sağda binanın küçük sabit modeli ve bölümlerin üstünde küçük fotoğraflar. */
+.s-tesis .tc-text h2 { font: 600 2.5rem/48px var(--font-title); letter-spacing: -0.01em; text-wrap: balance; }
+.s-tesis .tc-text p { margin: 16px 0 0; font-size: 1rem; line-height: 1.55; }
+.s-tesis .tc-text .tc-lead { margin-top: 20px; font: 500 1.25rem/1.45 var(--font-title); }
+.s-tesis .tc-soz { margin: 0; font: 600 1.125rem/1.45 var(--font-title); }
+.s-tesis .tc-photo img { display: block; width: 100%; height: auto; }
+
+/* D: binanın küçük, sabit modeli; ilgili bölümlerin üstünde küçük fotoğraflar */
+.s-tesis .entry__inner { align-items: center; }
+.s-tesis .tc-text { grid-column: 1 / span 4; }
+.s-tesis .tc-text h2, .s-tesis .tc-text .tc-lead { color: var(--navy); }
+.s-tesis .tc-text .tc-soz { margin-top: 24px; padding: 18px 0 0; border-top: 1.5px solid var(--navy); color: var(--navy); }
+.s-tesis .tc-model { grid-column: 6 / span 6; position: relative; margin: 40px 3% 0 4%; }
+.s-tesis .tc-model__link { display: block; }
+.s-tesis .tc-model__img { display: block; width: 100%; height: auto; filter: drop-shadow(0 14px 14px rgba(43, 42, 41, 0.18)); }
+.s-tesis .tc-model__lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
+.s-tesis .tc-model__lines path { fill: none; stroke: var(--navy); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.s-tesis .tc-pin { position: absolute; z-index: 3; left: var(--x); top: var(--y); width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--navy); border: 2px solid var(--paper); box-shadow: 0 0 0 1.5px var(--navy); }
+.s-tesis .tc-foto { position: absolute; z-index: 4; width: 25%; padding: 6px; }
+.s-tesis .tc-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.s-tesis .tc-foto--kuafor { left: -13%; top: 4%; transform: rotate(-2deg); }
+.s-tesis .tc-foto--bekleme { left: 80%; top: -12%; transform: rotate(1.6deg); }
+.s-tesis .tc-foto--mekanik { left: 84%; top: 31%; transform: rotate(-1.2deg); }
+.s-tesis .tc-foto--boya { left: -13%; top: 58%; transform: rotate(1.4deg); }
+.s-tesis .tc-model__btn { position: absolute; z-index: 4; left: 16%; bottom: 3%; }
+@media (min-width: 900px) and (max-width: 1299px) {
+  .s-tesis .tc-text { grid-column: 1 / span 5; }
+  .s-tesis .tc-model { grid-column: 6 / span 6; margin: 40px 6% 0 8%; }
 }
-@media (prefers-reduced-motion: reduce) { .s-tesis .cati__zemin, .s-tesis .cati__zemin svg { transition: none; } }
+@media (max-width: 899px) {
+  .s-tesis .tc-text, .s-tesis .tc-model { grid-column: 1; }
+  .s-tesis .tc-model { margin: 28px 9% 0 9%; padding-bottom: 76px; }
+  .s-tesis .tc-model__lines { height: auto; bottom: 76px; }
+  .s-tesis .tc-foto { width: 29%; padding: 4px; }
+  .s-tesis .tc-foto--kuafor, .s-tesis .tc-foto--boya { left: -11%; }
+  .s-tesis .tc-foto--bekleme { left: 78%; top: -10%; }
+  .s-tesis .tc-foto--mekanik { left: 82%; top: 27%; }
+  .s-tesis .tc-foto--boya { top: 50%; }
+  .s-tesis .tc-model__btn { left: 0; bottom: 0; }
+}
