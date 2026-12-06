@@ -106,6 +106,11 @@ if (root && REVIEWS.length) {
   const phone = matchMedia('(max-width: 899px)');
   fit = () => { holder.style.height = phone.matches ? `${cards[front].offsetHeight}px` : ''; };
   addEventListener('resize', fit);
+  // Kart yüksekliği yazı tipi ve pul görseli yüklenince değişir; deste eski yükseklikte kalırsa
+  // öndeki kart ileri/geri düğmelerinin üstüne biner ve telefonda düğmelere basılamaz.
+  if ('ResizeObserver' in window) { const ro = new ResizeObserver(() => fit()); cards.forEach((c) => ro.observe(c)); }
+  document.fonts?.ready.then(() => fit());
+  addEventListener('load', fit);
   const step = (d) => { front = (front + d + N) % N; place(); };
 
   root.querySelector('[data-total]').textContent = String(N);
