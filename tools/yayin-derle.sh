@@ -40,6 +40,21 @@ sayfalar | while read -r sayfa; do
   mv "$sayfa.yeni" "$sayfa"
 done
 
+# 3a. Tek adres: her sayfanın tek adresi uzantısızdır (/iletisim, /en/about; ana sayfalar / ve /en/).
+# Kaynakta bağlantılar .html'li kalır (yerel önizleme dosya adlarıyla çalışır); çıktıda kanonik adresler,
+# hreflang, paylaşım etiketleri, site haritası ve sayfa içi bağlantılar uzantısız yazılır.
+# Sunucu .html'li adresi uzantısıza yönlendirir (deploy: volan_tek_adres).
+{ sayfalar; echo "$CIKTI/sitemap.xml"; } | while read -r dosya; do
+  [ -f "$dosya" ] || continue
+  sed -i -E \
+    -e 's#(https://volan\.com\.tr/([a-z]{2}/)?)index\.html#\1#g' \
+    -e 's#(https://volan\.com\.tr/[^"<[:space:]]*)\.html#\1#g' \
+    -e 's#href="index\.html#href="./#g' \
+    -e 's#href="((/|\.\./)?([a-z]{2}/)?)index\.html#href="\1#g' \
+    -e 's#href="([^":]*[^":/])\.html(["\#?])#href="\1\2#g' \
+    "$dosya"
+done
+
 # 3b. Yayın adresi. Sayfalardaki kanonik adresler, paylaşım etiketleri, site haritası ve robots.txt
 # https://volan.com.tr yazar. Site başka bir adreste yayınlanıyorsa (YAYIN_ADRESI) çıktıda o adres yazılır:
 #   YAYIN_ADRESI=https://volanauto.com tools/yayin-derle.sh
@@ -65,7 +80,7 @@ sayfalar | while read -r sayfa; do
     | grep -v '^\(https\?:\|//\|#\|mailto:\|tel:\|data:\|blog\(/\|$\)\|/blog\)' | sed 's/[?#].*$//' | grep -v '^$' | sort -u \
     | while read -r yol; do
         case "$yol" in /*) hedef="$CIKTI$yol" ;; *) hedef="$(dirname "$sayfa")/$yol" ;; esac
-        [ -e "$hedef" ] || echo "${sayfa#"$CIKTI"/}: $yol"
+        [ -e "$hedef" ] || [ -e "$hedef.html" ] || echo "${sayfa#"$CIKTI"/}: $yol"
       done
 done > "$GECICI/eksik.txt"
 if [ -s "$GECICI/eksik.txt" ]; then
@@ -73,6 +88,12 @@ if [ -s "$GECICI/eksik.txt" ]; then
   sed 's/^/  /' "$GECICI/eksik.txt" >&2
   HATA=1
 fi
+if grep -l 'href="[^":]*\.html["#?]\|volan\.com\.tr/[^"<]*\.html' $(sayfalar) "$CIKTI/sitemap.xml" >/dev/null 2>&1; then
+  echo "DENETİM: çıktıda .html'li adres kaldı:" >&2
+  grep -l 'href="[^":]*\.html["#?]\|volan\.com\.tr/[^"<]*\.html' $(sayfalar) "$CIKTI/sitemap.xml" | sed "s#^$CIKTI/#  #" >&2
+  HATA=1
+fi
+[ -f "$CIKTI/404.html" ] || { echo "DENETİM: 404.html yok" >&2; HATA=1; }
 [ "$HATA" = 0 ] || { echo "Dal yazılmadı." >&2; exit 1; }
 
 # 5. Çıktıyı dalın yeni commit'i olarak yaz (çalışma klasörüne dokunmadan).
