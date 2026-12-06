@@ -584,3 +584,8 @@
   .menu, .menu__tab, .menu__tab::after, .menu__chev, .menu ~ main .entry[data-lane] .plate--dash,
   .fab__slot, .fab.is-open .fab__slot, .fab__item, .fab__toggle, .fab__icon { transition: none; }
 }
+
+/* Kapalıyken görünmeyen liste, mührün üstündeki alana gelen dokunuşları yutmasın
+   (ör. ana sayfada "sonraki yorum" düğmesi mührün hemen üstüne denk geldiğinde). */
+.fab .fab__list { pointer-events: none; }
+.fab .fab__slot { pointer-events: auto; }
