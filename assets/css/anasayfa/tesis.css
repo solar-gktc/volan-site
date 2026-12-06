@@ -120,3 +120,60 @@
   .s-tesis .tab, .s-tesis .pin, .s-tesis .seal { transition: none; }
   .s-tesis .page.is-turning .floor.is-on .shot img { animation: none; }
 }
+
+/* "Her şey aynı çatı altında": giriş cümlesi, iki paragraf ve altı çizgili kapanış sözü. */
+.s-tesis .intro .intro__lead { color: var(--navy); font: 500 1.25rem/1.45 var(--font-title); max-width: 30ch; }
+.s-tesis .intro .intro__soz { margin-top: 28px; padding: 18px 0 0 20px; border-top: 1.5px solid var(--navy); position: relative; color: var(--navy); font: 600 1.125rem/1.45 var(--font-title); max-width: 30ch; }
+.s-tesis .intro .intro__soz::before { content: ""; position: absolute; left: 0; top: 22px; bottom: 4px; width: 4px; background: var(--gold, var(--navy)); }
+@media (min-width: 900px) {
+  .s-tesis .intro { align-self: center; }
+  .s-tesis .intro .intro__lead { margin-top: 20px; font-size: 1.25rem; line-height: 1.45; max-width: 28ch; }
+  .s-tesis .intro p { margin-top: 14px; }
+  .s-tesis .intro p + p { margin-top: 14px; }
+  .s-tesis .intro .intro__soz { margin-top: 24px; font-size: 1.125rem; line-height: 1.45; max-width: 30ch; }
+}
+@media (max-width: 899px) {
+  .s-tesis .intro .intro__lead { font-size: 1.125rem; max-width: none; }
+  .s-tesis .intro .intro__soz { font-size: 1.0625rem; max-width: none; margin-bottom: 8px; }
+}
+
+/* "Her şey aynı çatı altında": solda metin, sağda binanın küçük sabit modeli ve bölümlerin üstünde küçük fotoğraflar. */
+.s-tesis .tc-text h2 { font: 600 2.5rem/48px var(--font-title); letter-spacing: -0.01em; text-wrap: balance; }
+.s-tesis .tc-text p { margin: 16px 0 0; font-size: 1rem; line-height: 1.55; }
+.s-tesis .tc-text .tc-lead { margin-top: 20px; font: 500 1.25rem/1.45 var(--font-title); }
+.s-tesis .tc-soz { margin: 0; font: 600 1.125rem/1.45 var(--font-title); }
+.s-tesis .tc-photo img { display: block; width: 100%; height: auto; }
+
+/* D: binanın küçük, sabit modeli; ilgili bölümlerin üstünde küçük fotoğraflar */
+.s-tesis .entry__inner { align-items: center; }
+.s-tesis .tc-text { grid-column: 1 / span 4; }
+.s-tesis .tc-text h2, .s-tesis .tc-text .tc-lead { color: var(--navy); }
+.s-tesis .tc-text .tc-soz { margin-top: 24px; padding: 18px 0 0; border-top: 1.5px solid var(--navy); color: var(--navy); }
+.s-tesis .tc-model { grid-column: 6 / span 6; position: relative; margin: 40px 3% 0 4%; }
+.s-tesis .tc-model__link { display: block; }
+.s-tesis .tc-model__img { display: block; width: 100%; height: auto; filter: drop-shadow(0 14px 14px rgba(43, 42, 41, 0.18)); }
+.s-tesis .tc-model__lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 2; }
+.s-tesis .tc-model__lines path { fill: none; stroke: var(--navy); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.s-tesis .tc-pin { position: absolute; z-index: 3; left: var(--x); top: var(--y); width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--navy); border: 2px solid var(--paper); box-shadow: 0 0 0 1.5px var(--navy); }
+.s-tesis .tc-foto { position: absolute; z-index: 4; width: 25%; padding: 6px; }
+.s-tesis .tc-foto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.s-tesis .tc-foto--kuafor { left: -13%; top: 4%; transform: rotate(-2deg); }
+.s-tesis .tc-foto--bekleme { left: 80%; top: -12%; transform: rotate(1.6deg); }
+.s-tesis .tc-foto--mekanik { left: 84%; top: 31%; transform: rotate(-1.2deg); }
+.s-tesis .tc-foto--boya { left: -13%; top: 58%; transform: rotate(1.4deg); }
+.s-tesis .tc-model__btn { position: absolute; z-index: 4; left: 16%; bottom: 3%; }
+@media (min-width: 900px) and (max-width: 1299px) {
+  .s-tesis .tc-text { grid-column: 1 / span 5; }
+  .s-tesis .tc-model { grid-column: 6 / span 6; margin: 40px 6% 0 8%; }
+}
+@media (max-width: 899px) {
+  .s-tesis .tc-text, .s-tesis .tc-model { grid-column: 1; }
+  .s-tesis .tc-model { margin: 28px 9% 0 9%; padding-bottom: 76px; }
+  .s-tesis .tc-model__lines { height: auto; bottom: 76px; }
+  .s-tesis .tc-foto { width: 29%; padding: 4px; }
+  .s-tesis .tc-foto--kuafor, .s-tesis .tc-foto--boya { left: -11%; }
+  .s-tesis .tc-foto--bekleme { left: 78%; top: -10%; }
+  .s-tesis .tc-foto--mekanik { left: 82%; top: 27%; }
+  .s-tesis .tc-foto--boya { top: 50%; }
+  .s-tesis .tc-model__btn { left: 0; bottom: 0; }
+}
