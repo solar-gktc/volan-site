@@ -77,6 +77,8 @@ window.VOLAN_T = window.VOLAN_T || ((s) => window.VOLAN_DIL?.m?.[s] ?? s); // ç
       });
       const veri = await cevap.json().catch(() => ({}));
       if (cevap.ok && veri.ok) {
+        // Ölçüm (assets/js/olcum.js): ziyaretçi izin verdiyse GA4'e form_gonder olarak gider.
+        document.dispatchEvent(new CustomEvent('lumen:form-gonderildi', { detail: { konu: v.konu || '' } }));
         form.hidden = true;
         tamam.hidden = false;
         tamam.setAttribute('tabindex', '-1');

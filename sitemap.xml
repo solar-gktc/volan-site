@@ -118,6 +118,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel"/>
   </url>
   <url>
+    <loc>https://volan.com.tr/kvkk-aydinlatma-metni</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/cerez-politikasi</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi"/>
+  </url>
+  <url>
     <loc>https://volan.com.tr/en/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
@@ -233,6 +251,24 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/privacy-notice</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/cookie-policy</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi"/>
   </url>
   <url>
     <loc>https://volan.com.tr/sv/</loc>
@@ -352,6 +388,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel"/>
   </url>
   <url>
+    <loc>https://volan.com.tr/sv/personuppgifter</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/cookiepolicy</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi"/>
+  </url>
+  <url>
     <loc>https://volan.com.tr/de/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
@@ -469,6 +523,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel"/>
   </url>
   <url>
+    <loc>https://volan.com.tr/de/datenschutzhinweis</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/cookie-richtlinie</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi"/>
+  </url>
+  <url>
     <loc>https://volan.com.tr/fr/</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
@@ -584,5 +656,23 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/donnees-personnelles</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/politique-cookies</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi"/>
   </url>
 </urlset>
