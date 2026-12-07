@@ -12,7 +12,7 @@
  */
 (function () {
   var ID = 'G-0PSFWLFR7N';
-  var ADS = null; // Google Ads dönüşüm kimliği ('AW-…'). Yazılırsa izin sonrası Ads etiketi de kurulur.
+  var ADS = 'AW-10845649996'; // Google Ads dönüşüm kimliği; Ads etiketi de yalnız izin verildikten sonra kurulur.
   var DIL = {
     tr: { title: 'Çerez izni', text: 'Sitenin nasıl kullanıldığını ve Google reklamlarından gelenlerin bize ulaşıp ulaşmadığını ölçmek için Google Analytics ve Google Ads çerezlerini kullanmak istiyoruz. Kabul ederseniz bu veriler Google’ın yurt dışındaki sunucularına aktarılır. Reddederseniz hiçbir çerez yazılmaz, site aynı şekilde çalışır. Seçiminizi sayfa altındaki “Çerez tercihleri” bağlantısından her zaman değiştirebilirsiniz.', accept: 'Kabul et', refuse: 'Reddet', more: 'Çerez Politikası', policy: '/cerez-politikasi' },
     en: { title: 'Cookie consent', text: 'We would like to use Google Analytics and Google Ads cookies to measure how the site is used and whether visitors from Google ads reach us. If you accept, this data is transferred to Google’s servers outside Türkiye. If you reject, no cookies are set and the site works just the same. You can change your choice at any time via “Cookie settings” at the bottom of the page.', accept: 'Accept', refuse: 'Reject', more: 'Cookie policy', policy: '/en/cookie-policy' },
