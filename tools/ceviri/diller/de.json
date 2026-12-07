@@ -1266,9 +1266,6 @@
  "WhatsApp hakkında": "Zu WhatsApp",
  "Sitedeki “Randevu al” ve WhatsApp bağlantıları sizi WhatsApp uygulamasına yönlendirir. WhatsApp’ı kullanmak sizin tercihinizdir; aynı işlemleri <1>0533 765 33 78</1> numaralı telefondan da yapabilirsiniz. WhatsApp’ın sunucuları yurt dışındadır ve yazışmalarınız WhatsApp’ın (Meta Platforms) kendi gizlilik koşullarına tabidir.": "Die Links „Termin vereinbaren“ und WhatsApp auf der Website führen Sie zur WhatsApp-App. Die Nutzung von WhatsApp ist Ihre Entscheidung; dasselbe können Sie telefonisch unter <1>0533 765 33 78</1> erledigen. Die Server von WhatsApp befinden sich außerhalb der Türkei, und Ihre Nachrichten unterliegen den eigenen Datenschutzbedingungen von WhatsApp (Meta Platforms).",
  "Ne kadar saklıyoruz": "Wie lange wir Daten speichern",
- "Form, WhatsApp ve e-posta talepleri: son yazışmadan itibaren 1 yıl": "Anfragen per Formular, WhatsApp und E-Mail: 1 Jahr ab der letzten Nachricht",
- "Servis işlemine dönüşen kayıtlar: ilgili mevzuatta öngörülen süre boyunca": "Unterlagen, aus denen ein Werkstattauftrag wird: für die in den einschlägigen Rechtsvorschriften vorgesehene Dauer",
- "Ölçüm verileri: Google Analytics’te en çok 14 ay": "Messdaten: höchstens 14 Monate in Google Analytics",
  "Süre dolunca veriler silinir, yok edilir ya da anonim hâle getirilir.": "Nach Ablauf der Frist werden die Daten gelöscht, vernichtet oder anonymisiert.",
  "Haklarınız": "Ihre Rechte",
  "Kanun’un 11. maddesi uyarınca bize başvurarak şunları yapabilirsiniz:": "Nach Artikel 11 des Gesetzes können Sie sich an uns wenden, um:",
@@ -1319,5 +1316,6 @@
  "İletişim sayfasındaki harita Google Haritalar’dan gelir ve yalnızca “Haritayı göster” düğmesine bastığınızda yüklenir; o anda Google kendi çerezlerini yerleştirebilir.": "Die Karte auf der Kontaktseite stammt von Google Maps und wird erst geladen, wenn Sie auf „Karte anzeigen“ klicken; dabei kann Google eigene Cookies setzen.",
  "Sitedeki WhatsApp, Instagram ve Google Haritalar bağlantılarına tıkladığınızda o hizmetlerin sitesine ya da uygulamasına geçersiniz; oradaki çerezler o şirketlerin kendi politikalarına tabidir.": "Wenn Sie auf der Website auf die Links zu WhatsApp, Instagram und Google Maps klicken, wechseln Sie zur Website oder App dieser Dienste; für die Cookies dort gelten die Richtlinien dieser Unternehmen.",
  "Haklarınız ve iletişim": "Ihre Rechte und Kontakt",
- "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Ihre Rechte in Bezug auf Ihre personenbezogenen Daten und den Weg der Antragstellung finden Sie im <1>Datenschutzhinweis</1>. Bei Fragen schreiben Sie uns an <2>info@volan.com.tr</2>."
+ "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Ihre Rechte in Bezug auf Ihre personenbezogenen Daten und den Weg der Antragstellung finden Sie im <1>Datenschutzhinweis</1>. Bei Fragen schreiben Sie uns an <2>info@volan.com.tr</2>.",
+ "Kişisel verileriniz, işlenme amacının gerektirdiği ve ilgili mevzuatta öngörülen süre boyunca saklanır.": "Ihre personenbezogenen Daten werden so lange gespeichert, wie es der Verarbeitungszweck erfordert und die einschlägigen Rechtsvorschriften vorsehen."
 }

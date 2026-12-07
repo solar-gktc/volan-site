@@ -1266,9 +1266,6 @@
  "WhatsApp hakkında": "About WhatsApp",
  "Sitedeki “Randevu al” ve WhatsApp bağlantıları sizi WhatsApp uygulamasına yönlendirir. WhatsApp’ı kullanmak sizin tercihinizdir; aynı işlemleri <1>0533 765 33 78</1> numaralı telefondan da yapabilirsiniz. WhatsApp’ın sunucuları yurt dışındadır ve yazışmalarınız WhatsApp’ın (Meta Platforms) kendi gizlilik koşullarına tabidir.": "The “Book an appointment” and WhatsApp links on the site take you to the WhatsApp app. Using WhatsApp is your choice; you can do the same by phone on <1>0533 765 33 78</1>. WhatsApp’s servers are outside Türkiye, and your messages are subject to WhatsApp’s (Meta Platforms) own privacy terms.",
  "Ne kadar saklıyoruz": "How long we keep it",
- "Form, WhatsApp ve e-posta talepleri: son yazışmadan itibaren 1 yıl": "Form, WhatsApp and email requests: 1 year from the last message",
- "Servis işlemine dönüşen kayıtlar: ilgili mevzuatta öngörülen süre boyunca": "Records that become a service job: for the period required by the applicable legislation",
- "Ölçüm verileri: Google Analytics’te en çok 14 ay": "Measurement data: up to 14 months in Google Analytics",
  "Süre dolunca veriler silinir, yok edilir ya da anonim hâle getirilir.": "When the period ends, the data is deleted, destroyed or anonymised.",
  "Haklarınız": "Your rights",
  "Kanun’un 11. maddesi uyarınca bize başvurarak şunları yapabilirsiniz:": "Under Article 11 of the Law, you can contact us to:",
@@ -1319,5 +1316,6 @@
  "İletişim sayfasındaki harita Google Haritalar’dan gelir ve yalnızca “Haritayı göster” düğmesine bastığınızda yüklenir; o anda Google kendi çerezlerini yerleştirebilir.": "The map on the contact page comes from Google Maps and is loaded only when you press “Show map”; at that point Google may set its own cookies.",
  "Sitedeki WhatsApp, Instagram ve Google Haritalar bağlantılarına tıkladığınızda o hizmetlerin sitesine ya da uygulamasına geçersiniz; oradaki çerezler o şirketlerin kendi politikalarına tabidir.": "When you click the WhatsApp, Instagram and Google Maps links on the site, you move to those services’ own site or app; cookies there are subject to those companies’ own policies.",
  "Haklarınız ve iletişim": "Your rights and contact",
- "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Your rights regarding your personal data and how to apply are set out in the <1>privacy notice</1>. If you have questions, write to us at <2>info@volan.com.tr</2>."
+ "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Your rights regarding your personal data and how to apply are set out in the <1>privacy notice</1>. If you have questions, write to us at <2>info@volan.com.tr</2>.",
+ "Kişisel verileriniz, işlenme amacının gerektirdiği ve ilgili mevzuatta öngörülen süre boyunca saklanır.": "Your personal data is kept for as long as the purpose of processing requires and for the period required by the applicable legislation."
 }

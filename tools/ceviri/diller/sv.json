@@ -1266,9 +1266,6 @@
  "WhatsApp hakkında": "Om WhatsApp",
  "Sitedeki “Randevu al” ve WhatsApp bağlantıları sizi WhatsApp uygulamasına yönlendirir. WhatsApp’ı kullanmak sizin tercihinizdir; aynı işlemleri <1>0533 765 33 78</1> numaralı telefondan da yapabilirsiniz. WhatsApp’ın sunucuları yurt dışındadır ve yazışmalarınız WhatsApp’ın (Meta Platforms) kendi gizlilik koşullarına tabidir.": "Länkarna ”Boka tid” och WhatsApp på webbplatsen tar dig till WhatsApp-appen. Det är ditt val att använda WhatsApp; du kan göra samma sak per telefon på <1>0533 765 33 78</1>. WhatsApps servrar finns utanför Turkiet och dina meddelanden omfattas av WhatsApps (Meta Platforms) egna integritetsvillkor.",
  "Ne kadar saklıyoruz": "Hur länge vi sparar dem",
- "Form, WhatsApp ve e-posta talepleri: son yazışmadan itibaren 1 yıl": "Förfrågningar via formulär, WhatsApp och e-post: 1 år från det senaste meddelandet",
- "Servis işlemine dönüşen kayıtlar: ilgili mevzuatta öngörülen süre boyunca": "Uppgifter som blir ett verkstadsärende: under den tid som gällande lagstiftning föreskriver",
- "Ölçüm verileri: Google Analytics’te en çok 14 ay": "Mätdata: högst 14 månader i Google Analytics",
  "Süre dolunca veriler silinir, yok edilir ya da anonim hâle getirilir.": "När tiden har gått ut raderas, förstörs eller anonymiseras uppgifterna.",
  "Haklarınız": "Dina rättigheter",
  "Kanun’un 11. maddesi uyarınca bize başvurarak şunları yapabilirsiniz:": "Enligt artikel 11 i lagen kan du kontakta oss för att:",
@@ -1319,5 +1316,6 @@
  "İletişim sayfasındaki harita Google Haritalar’dan gelir ve yalnızca “Haritayı göster” düğmesine bastığınızda yüklenir; o anda Google kendi çerezlerini yerleştirebilir.": "Kartan på kontaktsidan kommer från Google Maps och laddas först när du trycker på ”Visa kartan”; då kan Google spara egna cookies.",
  "Sitedeki WhatsApp, Instagram ve Google Haritalar bağlantılarına tıkladığınızda o hizmetlerin sitesine ya da uygulamasına geçersiniz; oradaki çerezler o şirketlerin kendi politikalarına tabidir.": "När du klickar på länkarna till WhatsApp, Instagram och Google Maps på webbplatsen går du vidare till de tjänsternas webbplats eller app; för cookies där gäller de företagens egna policyer.",
  "Haklarınız ve iletişim": "Dina rättigheter och kontakt",
- "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Dina rättigheter när det gäller dina personuppgifter och hur du gör en begäran beskrivs i vår <1>information om personuppgifter</1>. Har du frågor kan du skriva till oss på <2>info@volan.com.tr</2>."
+ "Kişisel verilerinizle ilgili haklarınız ve başvuru yolu <1>KVKK Aydınlatma Metni</1>’nde yazılıdır. Sorularınız için bize <2>info@volan.com.tr</2> adresinden yazabilirsiniz.": "Dina rättigheter när det gäller dina personuppgifter och hur du gör en begäran beskrivs i vår <1>information om personuppgifter</1>. Har du frågor kan du skriva till oss på <2>info@volan.com.tr</2>.",
+ "Kişisel verileriniz, işlenme amacının gerektirdiği ve ilgili mevzuatta öngörülen süre boyunca saklanır.": "Dina personuppgifter sparas så länge ändamålet med behandlingen kräver och under den tid som gällande lagstiftning föreskriver."
 }
