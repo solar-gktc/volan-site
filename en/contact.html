@@ -24,6 +24,8 @@
 <link rel="stylesheet" href="../assets/css/menu.css">
 <script src="../assets/js/dil/en.js"></script>
 <script src="../assets/js/menu.js" defer></script>
+<!-- Çerez izni bandı, Google Analytics 4 ve Google Ads: yalnız ziyaretçi izin verirse yüklenir -->
+<script src="../assets/js/olcum.js" defer></script>
 <script src="../assets/js/form.js" defer></script>
 <script src="../assets/js/yorum.js" defer></script>
 </head>
@@ -145,8 +147,13 @@
       </dl>
     </address>
 
-    <div class="harita">
-      <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1sVolan+Otomotiv+Bah%C3%A7ekap%C4%B1+Mah.+2547.+Sokak+No:3+Etimesgut+Ankara!6i15!3m1!1str!5m1!1str" title="Location of Volan Otomotiv (Google Maps)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <!-- Harita Google'dan gelir: ziyaretçi "Haritayı göster" deyince yüklenir (assets/js/olcum.js). -->
+    <div class="harita" data-harita>
+      <div class="harita__izin">
+        <p>The map is loaded from Google Maps. When you show it, your browser connects to Google, and Google may set its own cookies.</p>
+        <div class="stamps stamps--ink"><button class="stamp-btn stamp-btn--primary" type="button" data-harita-goster>Show map</button></div>
+      </div>
+      <iframe hidden data-src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1sVolan+Otomotiv+Bah%C3%A7ekap%C4%B1+Mah.+2547.+Sokak+No:3+Etimesgut+Ankara!6i15!3m1!1str!5m1!1str" title="Location of Volan Otomotiv (Google Maps)" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
 
     <!-- Başvuru formu: assets/js/form.js sunucudan anahtar alınca görünür. Sunucu yoksa (önizleme)
@@ -194,7 +201,7 @@
         </div>
         <div class="basvuru__son alan--genis">
           <button class="stamp-btn stamp-btn--primary" type="submit">Send</button>
-          <p class="basvuru__not">Your details are used only to get back to you.</p>
+          <p class="basvuru__not">Your details are used only to get back to you. See our <a href="privacy-notice.html">privacy notice</a> for details.</p>
         </div>
         <p class="basvuru__durum alan--genis" role="status" aria-live="polite" hidden></p>
       </form>
@@ -208,6 +215,7 @@
 
 <footer class="colophon">
   <p>© 2026 Volan Otomotiv · Independent car service</p>
+  <p class="colophon__links"><a href="privacy-notice.html">Privacy notice</a> · <a href="cookie-policy.html" data-cerez-politika>Cookie policy</a> · <a href="#" data-cerez-ayar>Cookie settings</a></p>
 </footer>
 
 <!-- fab: quick contact, the same block on every page -->

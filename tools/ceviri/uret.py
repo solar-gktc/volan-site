@@ -46,6 +46,8 @@ SAYFALAR = {
     'kalite-politikamiz': {'en': 'quality-policy', 'sv': 'kvalitetspolicy', 'de': 'qualitaetspolitik', 'fr': 'politique-qualite'},
     'surdurulebilirlik':  {'en': 'sustainability', 'sv': 'hallbarhet',     'de': 'nachhaltigkeit',    'fr': 'developpement-durable'},
     'markalara-ozel':     {'en': 'brand-specific', 'sv': 'markesspecifikt', 'de': 'markenspezifisch',  'fr': 'par-marque'},
+    'kvkk-aydinlatma-metni': {'en': 'privacy-notice', 'sv': 'personuppgifter', 'de': 'datenschutzhinweis', 'fr': 'donnees-personnelles'},
+    'cerez-politikasi':   {'en': 'cookie-policy',  'sv': 'cookiepolicy',   'de': 'cookie-richtlinie', 'fr': 'politique-cookies'},
 }
 
 TELEFON_RE = re.compile(r'(?<!\+90 )\b0(533 765 33 78|312 278 69 90)\b')
