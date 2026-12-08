@@ -8,11 +8,17 @@
  * Olaylar (yalnız izin verilmişse): telefon_tikla, whatsapp_tikla, form_gonder.
  * form_gonder için sayfa, başarılı gönderimde document üzerinde 'lumen:form-gonderildi' olayını atar.
  * İletişim sayfasındaki harita ([data-harita]) ziyaretçi "Haritayı göster" deyince yüklenir.
+ * Ziyaretçi sayacı (Umami, kendi sunucumuzda): çerez yazmaz, IP adresi saklamaz, veriyi sunucumuzdan
+ * çıkarmaz; bu yüzden çerez iznine bağlı değildir ve yalnız canlı alan adında yüklenir. Ona giden olaylar:
+ * telefon_tikla, whatsapp_tikla, yol_tarifi_tikla, form_gonder. SAYAC boşken hiçbir şey yüklenmez.
  * Kaynak: Lumen ekibinin talimatındaki betik; seçim anahtarı (lumen-cerez) blogla ortaktır, değiştirilmez.
  */
 (function () {
   var ID = 'G-0PSFWLFR7N';
   var ADS = 'AW-10845649996'; // Google Ads dönüşüm kimliği; Ads etiketi de yalnız izin verildikten sonra kurulur.
+  // Umami'deki Website ID (istatistik ekranında Settings > Websites). Boşken sayaç kapalıdır.
+  var SAYAC = 'c6b70a57-c26e-4291-87c0-84bc1d8079f0';
+  var SAYAC_ALAN = 'volan.com.tr';
   var DIL = {
     tr: { title: 'Çerez izni', text: 'Sitenin nasıl kullanıldığını ve Google reklamlarından gelenlerin bize ulaşıp ulaşmadığını ölçmek için Google Analytics ve Google Ads çerezlerini kullanmak istiyoruz. Kabul ederseniz bu veriler Google’ın yurt dışındaki sunucularına aktarılır. Reddederseniz hiçbir çerez yazılmaz, site aynı şekilde çalışır. Seçiminizi sayfa altındaki “Çerez tercihleri” bağlantısından her zaman değiştirebilirsiniz.', accept: 'Kabul et', refuse: 'Reddet', more: 'Çerez Politikası', policy: '/cerez-politikasi' },
     en: { title: 'Cookie consent', text: 'We would like to use Google Analytics and Google Ads cookies to measure how the site is used and whether visitors from Google ads reach us. If you accept, this data is transferred to Google’s servers outside Türkiye. If you reject, no cookies are set and the site works just the same. You can change your choice at any time via “Cookie settings” at the bottom of the page.', accept: 'Accept', refuse: 'Reject', more: 'Cookie policy', policy: '/en/cookie-policy' },
@@ -136,10 +142,27 @@
   }
 
   window.lumenCerez = banner;
-  function send(name, params) { if (loaded) gtag('event', name, params || {}); }
+  // Sayaç: canlı alan adında, ekip içi tarayıcılar dışında, çerez seçiminden bağımsız yüklenir.
+  function counter() {
+    if (!SAYAC || own() || location.hostname !== SAYAC_ALAN || document.getElementById('volan-sayac')) return;
+    var s = document.createElement('script');
+    s.id = 'volan-sayac';
+    s.defer = true;
+    s.src = '/sayac/script.js';
+    s.setAttribute('data-website-id', SAYAC);
+    s.setAttribute('data-domains', SAYAC_ALAN);
+    document.head.appendChild(s);
+  }
+  function count(name, data) { try { if (window.umami && window.umami.track) window.umami.track(name, data || {}); } catch (e) {} }
+  // GA4'e yalnız izin verilmişse; sayaca her zaman. yol_tarifi_tikla yalnız sayaca gider.
+  function send(name, params, data) {
+    if (loaded && name !== 'yol_tarifi_tikla') gtag('event', name, params || {});
+    count(name, data);
+  }
   function kind(href) {
     if (/^tel:/i.test(href)) return 'telefon_tikla';
     if (/^https?:\/\/(wa\.me|api\.whatsapp\.com|(www\.)?whatsapp\.com\/send)/i.test(href)) return 'whatsapp_tikla';
+    if (/^https?:\/\/((www\.)?google\.[a-z.]+\/maps|maps\.google\.[a-z.]+|maps\.app\.goo\.gl|goo\.gl\/maps)/i.test(href)) return 'yol_tarifi_tikla';
     return null;
   }
   document.addEventListener('click', function (e) {
@@ -150,11 +173,12 @@
     if (h) { map(h.closest('[data-harita]')); return; }
     var a = t.closest('a[href]');
     var k = a && kind(a.getAttribute('href') || '');
-    if (k) send(k, { link_url: a.href, page_path: location.pathname });
+    if (k) send(k, { link_url: a.href, page_path: location.pathname }, { hedef: a.href.slice(0, 200) });
   }, true);
   document.addEventListener('lumen:form-gonderildi', function (e) {
     var d = (e && e.detail) || {};
-    send('form_gonder', { form_konu: typeof d.konu === 'string' ? d.konu.slice(0, 60) : undefined, page_path: location.pathname });
+    var konu = typeof d.konu === 'string' ? d.konu.slice(0, 60) : undefined;
+    send('form_gonder', { form_konu: konu, page_path: location.pathname }, konu ? { konu: konu } : {});
   });
 
   // Harita: Google'a ancak ziyaretçi isteyince bağlanılır.
@@ -170,6 +194,7 @@
 
   function start() {
     style();
+    counter();
     if (own()) return;
     var c = read();
     if (c === 'evet') load(); else if (c === null) banner();
