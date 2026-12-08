@@ -144,13 +144,14 @@
   window.lumenCerez = banner;
   // Sayaç: canlı alan adında, ekip içi tarayıcılar dışında, çerez seçiminden bağımsız yüklenir.
   function counter() {
-    if (!SAYAC || own() || location.hostname !== SAYAC_ALAN || document.getElementById('volan-sayac')) return;
+    // www'lu ad henüz www'suza yönlenmiyor: ikisinde de sayılır.
+    if (!SAYAC || own() || location.hostname.replace(/^www\./, '') !== SAYAC_ALAN || document.getElementById('volan-sayac')) return;
     var s = document.createElement('script');
     s.id = 'volan-sayac';
     s.defer = true;
     s.src = '/sayac/script.js';
     s.setAttribute('data-website-id', SAYAC);
-    s.setAttribute('data-domains', SAYAC_ALAN);
+    s.setAttribute('data-domains', SAYAC_ALAN + ',www.' + SAYAC_ALAN);
     document.head.appendChild(s);
   }
   function count(name, data) { try { if (window.umami && window.umami.track) window.umami.track(name, data || {}); } catch (e) {} }
