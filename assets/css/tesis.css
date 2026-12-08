@@ -121,14 +121,11 @@
 /* ---------- A unit card: a plate with its caption, a title, a paragraph, one action ---------- */
 
 .ucard {
-  --tilt: 0.4deg;
   position: relative;
   padding: 10px 10px 22px;
   background: var(--paper);
   box-shadow: 0 1px 1px rgba(43, 42, 41, 0.1), 0 10px 22px -10px rgba(43, 42, 41, 0.38);
-  transform: rotate(var(--tilt));
 }
-.ucard:nth-child(even) { --tilt: -0.5deg; }
 .ucard__plate { margin: 0; }
 .ucard__plate figcaption {
   padding: 8px 4px 0;
@@ -173,23 +170,41 @@
   align-items: center;
   min-height: 44px;
   margin: 18px 12px 0;
-  padding: 0 16px;
-  border: 4px double var(--navy);
+  padding: 0 20px;
+  position: relative;
   color: var(--navy);
   font: 600 0.875rem/1 var(--font-label);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   text-decoration: none;
+}
+/* The stamped frame leans; the label itself stays level so its letters sit on the pixel grid. */
+.ucard__go::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 4px double var(--navy);
   transform: rotate(-1deg);
   transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
 }
-.ucard__go:hover { transform: rotate(0deg) translateY(-1px); background-color: rgba(50, 50, 119, 0.07); text-decoration: none; }
-.ucard__go:active { transform: rotate(0deg) translateY(1px); }
+.ucard__go:hover { text-decoration: none; }
+.ucard__go:hover::before { transform: rotate(0deg); background-color: rgba(50, 50, 119, 0.07); }
+.ucard__go:active::before { transform: rotate(0deg) scale(0.98); }
 .ucard__close { display: none; }
 
 /* ---------- The live scene ---------- */
 
 .tour.is-live { height: 290svh; margin-top: calc(-1 * var(--menu-h)); }
+/* Until tesis.js takes over, the photo already sits where the live scene will hold it (full
+   screen, under the menu), so nothing jumps when the scene starts. */
+@media (prefers-reduced-motion: no-preference) {
+  .js .tour:not(.is-live) { margin-top: calc(-1 * var(--menu-h)); }
+  .js .tour:not(.is-live) .tour__photo { height: 100svh; }
+  .js .tour:not(.is-live) .tour__cover { top: 100svh; }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
+  .js .tour:not(.is-live) .tour__address { top: calc(100svh - 40px); }
+}
 .tour.is-live.is-still { margin-top: 0; }
 .tour.is-live .tour__frame {
   position: sticky;
@@ -446,8 +461,8 @@
 .ucard__close:hover { background: var(--navy); color: var(--paper); }
 .ucard__close:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
 @keyframes tipin {
-  from { opacity: 0; transform: translateY(14px) rotate(calc(var(--tilt) * 3)); }
-  to { opacity: 1; transform: rotate(var(--tilt)); }
+  from { opacity: 0; transform: translateY(14px) rotate(1.2deg); }
+  to { opacity: 1; transform: none; }
 }
 
 .tour.is-live .tour__status {
@@ -549,7 +564,7 @@
     scroll-snap-type: x mandatory;
     overscroll-behavior-x: contain;
   }
-  .tour.is-live .ucard { flex: none; width: min(86vw, 380px); max-height: none; scroll-snap-align: center; --tilt: 0deg; }
+  .tour.is-live .ucard { flex: none; width: min(86vw, 380px); max-height: none; scroll-snap-align: center; }
   .tour.is-live .ucard:only-child,
   .tour.is-live .ucard.is-shown:first-of-type:last-of-type { width: 100%; }
   .tour.is-live .ucard__plate img { aspect-ratio: 16 / 9; }

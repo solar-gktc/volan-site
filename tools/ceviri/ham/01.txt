@@ -1,0 +1,1252 @@
+#43e1b972
+en: Volvo, Mercedes & VW Specialist in Ankara | Volan Otomotiv
+sv: Volvo-, Mercedes- och VW-verkstad i Ankara | Volan Otomotiv
+de: Volvo-, Mercedes- und VW-Fachwerkstatt in Ankara | Volan Otomotiv
+fr: Spécialiste Volvo, Mercedes et VW à Ankara | Volan Otomotiv
+#9e0a7263
+en: Independent Volvo, Mercedes-Benz and Volkswagen specialist in Şaşmaz, Ankara. Servicing, repairs, diagnostics, bodywork and paint under one roof. At your service since 1954.
+sv: Fristående specialistverkstad för Volvo, Mercedes-Benz och Volkswagen i Şaşmaz, Ankara. Service, reparation, felsökning, plåt och lack under ett tak. Till er tjänst sedan 1954.
+de: Freie Fachwerkstatt für Volvo, Mercedes-Benz und Volkswagen in Şaşmaz, Ankara. Wartung, Reparatur, Fehlerdiagnose, Karosserie und Lack unter einem Dach. Seit 1954 für Sie da.
+fr: Garage indépendant spécialiste Volvo, Mercedes-Benz et Volkswagen à Şaşmaz, Ankara. Entretien, réparation, diagnostic, carrosserie et peinture sous un même toit. À votre service depuis 1954.
+#d5af0fd6 =
+#b0a9f0e1
+en: Skip to content
+sv: Hoppa till innehållet
+de: Zum Inhalt springen
+fr: Aller au contenu
+#2ba28d92
+en: Volan Otomotiv home page
+sv: Volan Otomotiv, startsida
+de: Volan Otomotiv Startseite
+fr: Volan Otomotiv, page d’accueil
+#0ebbd1b8
+en: Menu
+sv: Meny
+de: Menü
+fr: Menu
+#3031b6ff
+en: Main menu
+sv: Huvudmeny
+de: Hauptmenü
+fr: Menu principal
+#7d137377
+en: Contents
+sv: Innehåll
+de: Inhalt
+fr: Sommaire
+#6f98bb3c
+en: Home
+sv: Hem
+de: Startseite
+fr: Accueil
+#aaaa29d5
+en: About us
+sv: Om oss
+de: Über uns
+fr: À propos
+#8f9f2f80
+en: Heritage
+sv: Historia
+de: Tradition
+fr: Notre histoire
+#d68af418
+en: Vision &amp; Mission
+sv: Vision &amp; mission
+de: Vision &amp; Mission
+fr: Vision &amp; mission
+#c80b300d
+en: Our values
+sv: Våra värderingar
+de: Unsere Werte
+fr: Nos valeurs
+#a19baea1
+en: Quality policy
+sv: Kvalitetspolicy
+de: Qualitätspolitik
+fr: Politique qualité
+#04990d72
+en: Sustainability
+sv: Hållbarhet
+de: Nachhaltigkeit
+fr: Développement durable
+#07a6649d
+en: Brand-specific approach
+sv: Märkesspecifikt arbetssätt
+de: Markenspezifisches Arbeiten
+fr: Approche par marque
+#f205f558
+en: Media
+sv: Media
+de: Medien
+fr: Médias
+#55ff2346
+en: Gallery
+sv: Galleri
+de: Galerie
+fr: Galerie
+#d4c0de2d
+en: Reviews
+sv: Omdömen
+de: Bewertungen
+fr: Avis
+#5f3b9647
+en: Services
+sv: Tjänster
+de: Leistungen
+fr: Services
+#6f27364a
+en: Our facility
+sv: Vår anläggning
+de: Unsere Werkstatt
+fr: Notre atelier
+#0b9d2b23 =
+#6a154a4d
+en: Contact
+sv: Kontakt
+de: Kontakt
+fr: Contact
+#5fac9e5d
+en: Quick contact
+sv: Snabbkontakt
+de: Schnellkontakt
+fr: Contact rapide
+#99b74cb7
+en: Book an appointment (WhatsApp message)
+sv: Boka tid (WhatsApp-meddelande)
+de: Termin vereinbaren (WhatsApp-Nachricht)
+fr: Prendre rendez-vous (message WhatsApp)
+#dcdb2bcd
+en: Book an appointment
+sv: Boka tid
+de: Termin vereinbaren
+fr: Prendre rendez-vous
+#b07bcee1
+en: Call
+sv: Ring
+de: Anrufen
+fr: Appeler
+#b336fc55 =
+#54462b4c
+en: WhatsApp: +90 533 765 33 78
+sv: WhatsApp: +90 533 765 33 78
+de: WhatsApp: +90 533 765 33 78
+fr: WhatsApp : +90 533 765 33 78
+#19ffb4fe
+en: Directions (Google Maps)
+sv: Vägbeskrivning (Google Maps)
+de: Anfahrt (Google Maps)
+fr: Itinéraire (Google Maps)
+#f72147a3
+en: Directions
+sv: Vägbeskrivning
+de: Anfahrt
+fr: Itinéraire
+#51b16c2f
+en: Call: +90 533 765 33 78
+sv: Ring: +90 533 765 33 78
+de: Anrufen: +90 533 765 33 78
+fr: Appeler : +90 533 765 33 78
+#e5c33521 =
+#9ef0a58e
+en: carousel
+sv: karusell
+de: Karussell
+fr: carrousel
+#b91bd9a7
+en: Highlights
+sv: I fokus
+de: Im Fokus
+fr: À la une
+#7b862126
+en: The Volan Otomotiv building from above: the VOLAN sign and the “Since 1954” entrance in the middle, flanked by the Detailing, Mechanical 1, Mechanical 2 and Body/Paint doors, with cars parked in front.
+sv: Volan Otomotivs byggnad uppifrån: VOLAN-skylten och entrén med texten ”Since 1954” i mitten, på båda sidor portarna till bilvård, mekanik 1, mekanik 2 och plåt/lack, med parkerade bilar framför.
+de: Das Gebäude von Volan Otomotiv von oben: in der Mitte das VOLAN-Schild und der Eingang mit der Aufschrift „Since 1954“, links und rechts die Tore für Fahrzeugaufbereitung, Mechanik 1, Mechanik 2 und Karosserie/Lack, davor geparkte Fahrzeuge.
+fr: Le bâtiment de Volan Otomotiv vu d’en haut : au centre l’enseigne VOLAN et l’entrée marquée « Since 1954 », de part et d’autre les portes Esthétique auto, Mécanique 1, Mécanique 2 et Carrosserie/Peinture, avec des voitures garées devant.
+#f98221b8
+en: Two technicians in the Volan workshop working on the engine of a Volvo XC90 with its bonnet open; the illuminated Volan sign behind them.
+sv: Två mekaniker i Volans verkstad arbetar med motorn i en Volvo XC90 med öppen motorhuv; i bakgrunden den upplysta Volan-skylten.
+de: Zwei Mechaniker arbeiten in der Volan-Werkstatt am Motor eines Volvo XC90 mit geöffneter Motorhaube; im Hintergrund das beleuchtete Volan-Schild.
+fr: Deux mécaniciens de l’atelier Volan travaillent sur le moteur d’une Volvo XC90, capot ouvert ; à l’arrière-plan, l’enseigne lumineuse Volan.
+#e1743a7d
+en: Free
+sv: Gratis
+de: Kostenlos
+fr: Gratuit
+#6fda0f1b
+en: Tyres
+sv: Däck
+de: Reifen
+fr: Pneus
+#b6d0db56
+en: Brakes
+sv: Bromsar
+de: Bremsen
+fr: Freins
+#1937dd01
+en: Engine oil
+sv: Motorolja
+de: Motoröl
+fr: Huile moteur
+#e751e43a
+en: Lights
+sv: Belysning
+de: Beleuchtung
+fr: Éclairage
+#2ebb78b0
+en: slide
+sv: bild
+de: Folie
+fr: diapositive
+#5edd6bea
+en: Independent Volvo, Mercedes-Benz and Volkswagen specialist in Ankara
+sv: Fristående specialistverkstad för Volvo, Mercedes-Benz och Volkswagen i Ankara
+de: Freie Fachwerkstatt für Volvo, Mercedes-Benz und Volkswagen in Ankara
+fr: Garage indépendant spécialiste Volvo, Mercedes-Benz et Volkswagen à Ankara
+#7d1ad80a
+en: Your car is our responsibility
+sv: Din bil är vårt ansvar
+de: Ihr Fahrzeug ist unsere Verantwortung
+fr: Votre voiture, notre responsabilité
+#b3599bec
+en: Your warranty ending doesn’t mean you have to settle for a lower standard of service.
+sv: Att garantin har gått ut betyder inte att du behöver nöja dig med sämre service.
+de: Nur weil Ihre Garantie abgelaufen ist, müssen Sie bei der Servicequalität keine Abstriche machen.
+fr: La fin de votre garantie ne vous oblige pas à renoncer à la qualité de service.
+#ad0632b4
+en: <1>Since 1954</1> · Şaşmaz, Etimesgut / Ankara<2><3> · </3><4>+90 533 765 33 78</4></2>
+sv: <1>Sedan 1954</1> · Şaşmaz, Etimesgut / Ankara<2><3> · </3><4>+90 533 765 33 78</4></2>
+de: <1>Seit 1954</1> · Şaşmaz, Etimesgut / Ankara<2><3> · </3><4>+90 533 765 33 78</4></2>
+fr: <1>Depuis 1954</1> · Şaşmaz, Etimesgut / Ankara<2><3> · </3><4>+90 533 765 33 78</4></2>
+#f73c41b7
+en: Technicians who know your make
+sv: Mekaniker som kan ditt märke
+de: Mechaniker, die Ihre Marke kennen
+fr: Des mécaniciens qui connaissent votre marque
+#36513090
+en: Everything your car needs for servicing and repair, at one address.
+sv: Allt din bil behöver för service och reparation, på en och samma adress.
+de: Alles, was Ihr Fahrzeug für Wartung und Reparatur braucht, an einer Adresse.
+fr: Tout ce qu’il faut pour l’entretien et la réparation de votre voiture, à une seule adresse.
+#b5e7ba8b
+en: Workshop
+sv: Verkstad
+de: Werkstatt
+fr: Atelier
+#e09140ae
+en: <1>1,800 m²</1> facility · <2>5</2> lifts · a team of <3>25</3>
+sv: <1>1 800 m²</1> anläggning · <2>5</2> lyftar · <3>25</3> medarbetare
+de: <1>1.800 m²</1> Betriebsfläche · <2>5</2> Hebebühnen · <3>25</3> Mitarbeiter
+fr: <1>1 800 m²</1> d’installations · <2>5</2> ponts élévateurs · une équipe de <3>25</3> personnes
+#6e87ebf3
+en: <1>Free </1>pre-trip check
+sv: <1>Gratis </1>kontroll före resan
+de: <1>Kostenloser </1>Check vor der Reise
+fr: Contrôle avant départ<1> gratuit</1>
+#784fe7be
+en: Before a long journey we check your tyres, brakes and fluid levels in a single appointment.
+sv: Inför långresan kontrollerar vi däck, bromsar och vätskenivåer vid ett och samma besök.
+de: Vor einer langen Fahrt prüfen wir Reifen, Bremsen und Flüssigkeitsstände in einem einzigen Termin.
+fr: Avant un long trajet, nous contrôlons vos pneus, vos freins et les niveaux en un seul rendez-vous.
+#f03d130c
+en: Offer
+sv: Kampanj
+de: Aktion
+fr: Offre
+#96a93f3a
+en: Ends<1>15.01.2027</1>
+sv: Sista dag<1>15.01.2027</1>
+de: Gültig bis<1>15.01.2027</1>
+fr: Jusqu’au<1>15.01.2027</1>
+#d9a52cbf
+en: By appointment. Parts and labour are charged; no work is done without your approval.
+sv: Tidsbokning krävs. Delar och arbete debiteras; inget arbete utförs utan ditt godkännande.
+de: Nur mit Termin. Teile und Arbeitszeit werden berechnet; ohne Ihre Zustimmung wird nichts ausgeführt.
+fr: Sur rendez-vous. Pièces et main-d’œuvre payantes ; aucun travail n’est effectué sans votre accord.
+#83df5fca
+en: <1>sample offer</1> · terms and date are examples
+sv: <1>exempelkampanj</1> · villkor och datum är exempel
+de: <1>Beispielaktion</1> · Bedingungen und Datum sind Beispiele
+fr: <1>offre d’exemple</1> · conditions et date données à titre d’exemple
+#cbdd13a9
+en: Previous
+sv: Föregående
+de: Zurück
+fr: Précédent
+#7de1741b
+en: Next
+sv: Nästa
+de: Weiter
+fr: Suivant
+#89db9020
+en: Slides
+sv: Bilder
+de: Folien
+fr: Diapositives
+#188f4cfe
+en: Slide 1
+sv: Bild 1
+de: Folie 1
+fr: Diapositive 1
+#6cb366e2
+en: Slide 2
+sv: Bild 2
+de: Folie 2
+fr: Diapositive 2
+#55aa8843
+en: Slide 3
+sv: Bild 3
+de: Folie 3
+fr: Diapositive 3
+#283e2566
+en: Our services
+sv: Våra tjänster
+de: Unsere Leistungen
+fr: Nos services
+#b80e49df
+en: <1>From scheduled servicing to bodywork and paint,</1> we do all the work on your car under one roof.
+sv: <1>Från service till plåt och lack,</1> vi gör allt arbete på din bil under ett tak.
+de: <1>Von der Inspektion bis zu Karosserie und Lack:</1> Wir erledigen alle Arbeiten an Ihrem Fahrzeug unter einem Dach.
+fr: <1>De l’entretien périodique à la carrosserie et à la peinture,</1> nous réalisons tous les travaux sur votre voiture sous un même toit.
+#cf52cf82
+en: Services
+sv: Tjänster
+de: Leistungen
+fr: Services
+#c984d68f
+en: Scheduled Servicing
+sv: Service
+de: Inspektion &amp; Wartung
+fr: Entretien périodique
+#3ab7f38f
+en: Mechanical Repair
+sv: Mekanisk reparation
+de: Mechanische Reparatur
+fr: Réparation mécanique
+#644179ab
+en: Electronics
+sv: Elektronik
+de: Elektronik
+fr: Électronique
+#7ff1364d
+en: Diagnostics
+sv: Felsökning
+de: Fehlerdiagnose
+fr: Diagnostic
+#c571a5a5
+en: Spare Parts
+sv: Reservdelar
+de: Ersatzteile
+fr: Pièces détachées
+#f3be5ce0
+en: Insurance Claims
+sv: Försäkringsskador
+de: Versicherungsschäden
+fr: Sinistres et assurance
+#d636cb1f
+en: Bodywork and Paint
+sv: Plåt och lack
+de: Karosserie und Lack
+fr: Carrosserie et peinture
+#2677aba6
+en: Detailing
+sv: Bilvård
+de: Fahrzeugaufbereitung
+fr: Esthétique auto
+#eaadcd9a
+en: Towing and Valet
+sv: Bärgning och hämtservice
+de: Abschlepp- und Bringservice
+fr: Dépannage et voiturier
+#3f196bfc
+en: Two Volvo XC90s with their bonnets open beneath the Volan sign.
+sv: Två Volvo XC90 med öppna motorhuvar under Volan-skylten.
+de: Zwei Volvo XC90 mit geöffneten Motorhauben unter dem Volan-Schild.
+fr: Deux Volvo XC90, capots ouverts, sous l’enseigne Volan.
+#7d08a5a1
+en: Two Volan technicians filling in the service sheet beside a car with its bonnet open.
+sv: Två Volan-mekaniker fyller i serviceprotokollet bredvid en bil med öppen motorhuv.
+de: Zwei Volan-Mechaniker füllen neben einem Fahrzeug mit geöffneter Motorhaube das Wartungsprotokoll aus.
+fr: Deux mécaniciens Volan remplissent la fiche d’entretien à côté d’une voiture au capot ouvert.
+#a13d477e
+en: Scheduled servicing
+sv: Service
+de: Inspektion und Wartung
+fr: Entretien périodique
+#df2ae18f
+en: We plan your car’s annual service around its age, mileage and the manufacturer’s service schedule, and change the engine oil and filters. A service takes about 3 hours and includes an interior and exterior wash.
+sv: Vi planerar bilens årliga service utifrån ålder, mätarställning och tillverkarens serviceprogram, och byter motorolja och filter. Servicen tar cirka 3 timmar; in- och utvändig tvätt ingår.
+de: Wir planen die jährliche Inspektion Ihres Fahrzeugs nach Alter, Kilometerstand und Wartungsplan des Herstellers und wechseln Motoröl und Filter. Die Inspektion dauert etwa 3 Stunden; Innen- und Außenwäsche sind inklusive.
+fr: Nous planifions la révision annuelle de votre voiture selon son âge, son kilométrage et le programme d’entretien du constructeur, et remplaçons l’huile moteur et les filtres. L’entretien dure environ 3 heures ; le lavage intérieur et extérieur est compris.
+#489147a4
+en: Engine oil and filter change
+sv: Byte av motorolja och filter
+de: Motoröl- und Filterwechsel
+fr: Vidange et remplacement des filtres
+#e541871b
+en: Annual and mileage-based servicing
+sv: Service efter år och mätarställning
+de: Inspektion nach Jahr und Kilometerstand
+fr: Révision annuelle et kilométrique
+#a3905c9b
+en: Interior and exterior wash included
+sv: In- och utvändig tvätt ingår
+de: Innen- und Außenwäsche inklusive
+fr: Lavage intérieur et extérieur compris
+#700b58cb
+en: Scheduled servicing: service details
+sv: Service: mer om tjänsten
+de: Inspektion und Wartung: Details zur Leistung
+fr: Entretien périodique : détails du service
+#bd720433
+en: Service details
+sv: Mer om tjänsten
+de: Details zur Leistung
+fr: Détails du service
+#e9b464b9
+en: All our services
+sv: Alla våra tjänster
+de: Alle Leistungen
+fr: Tous nos services
+#7324fee1
+en: Tool boards, a bench with a vice and a workbench with blue drawers in the mechanical workshop.
+sv: Verktygstavlor, en arbetsbänk med skruvstäd och ett arbetsbord med blå lådor i mekanikverkstaden.
+de: Werkzeugwände, eine Werkbank mit Schraubstock und ein Arbeitstisch mit blauen Schubladen in der Mechanikwerkstatt.
+fr: Panneaux à outils, établi avec étau et plan de travail à tiroirs bleus dans l’atelier mécanique.
+#5bbe80d1
+en: Two technicians inspecting the engine bay of a navy-blue Volvo XC90 with a torch.
+sv: Två mekaniker undersöker motorrummet i en mörkblå Volvo XC90 med ficklampa.
+de: Zwei Mechaniker untersuchen mit einer Taschenlampe den Motorraum eines dunkelblauen Volvo XC90.
+fr: Deux mécaniciens inspectent à la lampe le compartiment moteur d’une Volvo XC90 bleu marine.
+#fd873638
+en: Mechanical repair
+sv: Mekanisk reparation
+de: Mechanische Reparatur
+fr: Réparation mécanique
+#328f3e46
+en: We repair engines, gearboxes, clutches, brakes, steering and suspension to authorised-dealer standards. We try to repair a faulty part first and, where necessary, replace it with a part that suits your car.
+sv: Vi reparerar motor, växellåda, koppling, bromsar, styrning och hjulupphängning med samma kvalitet som en märkesverkstad. Vi försöker först reparera den trasiga delen och byter den vid behov mot en del som passar din bil.
+de: Wir reparieren Motor, Getriebe, Kupplung, Bremsen, Lenkung und Fahrwerk in Vertragswerkstatt-Qualität. Ein defektes Teil versuchen wir zuerst instand zu setzen; wo nötig, ersetzen wir es durch ein zu Ihrem Fahrzeug passendes Teil.
+fr: Nous réparons moteur, boîte de vitesses, embrayage, freins, direction et suspension avec la qualité d’un concessionnaire agréé. Nous cherchons d’abord à réparer la pièce défectueuse et, si nécessaire, la remplaçons par une pièce adaptée à votre voiture.
+#74857270
+en: Engine and gearbox repair
+sv: Reparation av motor och växellåda
+de: Motor- und Getriebereparatur
+fr: Réparation moteur et boîte de vitesses
+#4084029e
+en: Brake and clutch repair
+sv: Reparation av bromsar och koppling
+de: Bremsen- und Kupplungsreparatur
+fr: Réparation des freins et de l’embrayage
+#83e9b684
+en: Steering and suspension repair
+sv: Reparation av styrning och hjulupphängning
+de: Reparatur von Lenkung und Fahrwerk
+fr: Réparation de la direction et de la suspension
+#c368b2c1
+en: Mechanical repair: service details
+sv: Mekanisk reparation: mer om tjänsten
+de: Mechanische Reparatur: Details zur Leistung
+fr: Réparation mécanique : détails du service
+#8a55ca6a
+en: Two technicians taking a reading with a handheld tester in front of a navy-blue Volvo.
+sv: Två mekaniker mäter med ett handhållet testinstrument framför en mörkblå Volvo.
+de: Zwei Mechaniker messen mit einem Handtestgerät vor einem dunkelblauen Volvo.
+fr: Deux mécaniciens effectuent une mesure avec un testeur portatif devant une Volvo bleu marine.
+#1376464e
+en: Electronic system repair
+sv: Reparation av elektroniksystem
+de: Reparatur elektronischer Systeme
+fr: Réparation des systèmes électroniques
+#16d533af
+en: We find and fix faults in sensors, wiring, lighting, the battery and the charging system using diagnostic equipment. Control unit (ECU) repairs are also done in our workshop; your car is not sent elsewhere.
+sv: Vi hittar och åtgärdar fel i givare, kablage, belysning, batteri och laddsystem med diagnosutrustning. Även styrenheter (ECU) repareras hos oss; din bil skickas inte vidare någon annanstans.
+de: Fehler an Sensoren, Kabelbaum, Beleuchtung, Batterie und Ladesystem finden und beheben wir mit dem Diagnosegerät. Auch Steuergeräte reparieren wir in unserer Werkstatt; Ihr Fahrzeug wird nicht woandershin geschickt.
+fr: Nous détectons et réparons à l’aide d’outils de diagnostic les pannes de capteurs, de faisceau électrique, d’éclairage, de batterie et de circuit de charge. Les calculateurs sont également réparés dans notre atelier ; votre voiture n’est pas envoyée ailleurs.
+#0c739b4e
+en: Sensor and wiring repair
+sv: Reparation av givare och kablage
+de: Reparatur von Sensoren und Kabelbaum
+fr: Réparation des capteurs et du faisceau électrique
+#489616f9
+en: Battery, charging and lighting faults
+sv: Fel på batteri, laddning och belysning
+de: Störungen an Batterie, Ladesystem und Beleuchtung
+fr: Pannes de batterie, de charge et d’éclairage
+#f646e19e
+en: Control unit (ECU) repair
+sv: Reparation av styrenhet (ECU)
+de: Steuergeräte-Reparatur
+fr: Réparation de calculateur
+#23c21085
+en: Electronic system repair: service details
+sv: Reparation av elektroniksystem: mer om tjänsten
+de: Reparatur elektronischer Systeme: Details zur Leistung
+fr: Réparation des systèmes électroniques : détails du service
+#53f35fa5
+en: A technician with the Volan logo on his back reading the screen of a diagnostic device resting on the engine.
+sv: En mekaniker med Volan-loggan på ryggen läser av skärmen på ett diagnosinstrument som står på motorn.
+de: Ein Mechaniker mit dem Volan-Logo auf dem Rücken liest den Bildschirm eines Diagnosegeräts ab, das auf dem Motor liegt.
+fr: Un mécanicien, le logo Volan dans le dos, lit l’écran d’un appareil de diagnostic posé sur le moteur.
+#b9ede2e1
+en: Computerised diagnostics
+sv: Datoriserad felsökning
+de: Computergestützte Fehlerdiagnose
+fr: Diagnostic électronique
+#ad9bb6cb
+en: With up-to-date diagnostic equipment and our mechanical expertise, we pinpoint the source of a fault correctly the first time. We explain which job is needed and why, and only start the repair with your approval.
+sv: Med modern diagnosutrustning och vår mekaniska kompetens hittar vi felkällan rätt redan första gången. Vi förklarar vilken åtgärd som behövs och varför, och påbörjar reparationen först när du har godkänt den.
+de: Mit aktuellen Diagnosegeräten und unserem mechanischen Fachwissen finden wir die Fehlerursache gleich beim ersten Mal. Wir erklären, welche Arbeit warum nötig ist, und beginnen erst nach Ihrer Zustimmung mit der Reparatur.
+fr: Grâce à nos outils de diagnostic récents et à notre savoir-faire mécanique, nous identifions correctement l’origine de la panne dès la première fois. Nous vous expliquons quelle intervention est nécessaire et pourquoi, et ne commençons la réparation qu’avec votre accord.
+#64bd4a24
+en: Reading fault codes
+sv: Avläsning av felkoder
+de: Auslesen des Fehlerspeichers
+fr: Lecture des codes défaut
+#55ad4499
+en: Explanation before any repair
+sv: Information före reparation
+de: Information vor der Reparatur
+fr: Explications avant toute réparation
+#68229a1d
+en: Computerised diagnostics: service details
+sv: Datoriserad felsökning: mer om tjänsten
+de: Computergestützte Fehlerdiagnose: Details zur Leistung
+fr: Diagnostic électronique : détails du service
+#f189a11b
+en: Shelves of engine oil and service products in the workshop.
+sv: Hyllor med motorolja och serviceprodukter i verkstaden.
+de: Regale mit Motoröl und Pflegeprodukten in der Werkstatt.
+fr: Rayonnages d’huile moteur et de produits d’entretien dans l’atelier.
+#c7e6f5e4
+en: Spare parts
+sv: Reservdelar
+de: Ersatzteile
+fr: Pièces détachées
+#fdbeb468
+en: We source the right spare part for your car and fit it in our workshop. For a quote, just send us your car’s make, model and year on WhatsApp. You can also buy spare parts from our online shop at <1>shop.volan.com.tr</1>.
+sv: Vi tar fram rätt reservdel till din bil och monterar den i vår verkstad. För en offert räcker det att du skickar bilens märke, modell och årsmodell via WhatsApp. Du kan också köpa reservdelar i vår webbutik på <1>shop.volan.com.tr</1>.
+de: Wir beschaffen das passende Ersatzteil für Ihr Fahrzeug und bauen es in unserer Werkstatt ein. Für ein Angebot genügt es, uns Marke, Modell und Baujahr per WhatsApp zu schicken. Ersatzteile können Sie auch in unserem Onlineshop unter <1>shop.volan.com.tr</1> kaufen.
+fr: Nous fournissons la pièce adaptée à votre voiture et la montons dans notre atelier. Pour un devis, il suffit de nous envoyer la marque, le modèle et l’année de votre véhicule par WhatsApp. Vous pouvez aussi acheter des pièces dans notre boutique en ligne, <1>shop.volan.com.tr</1>.
+#a60d43e8
+en: The right part for your car
+sv: Rätt reservdel till din bil
+de: Das passende Ersatzteil für Ihr Fahrzeug
+fr: La pièce adaptée à votre voiture
+#c5fd4b32
+en: Fitted in our workshop
+sv: Montering i verkstaden
+de: Einbau in unserer Werkstatt
+fr: Montage en atelier
+#bbb55d86
+en: Parts quote via WhatsApp
+sv: Offert på delar via WhatsApp
+de: Teileangebot per WhatsApp
+fr: Devis pièces par WhatsApp
+#13922fc5
+en: Spare parts: service details
+sv: Reservdelar: mer om tjänsten
+de: Ersatzteile: Details zur Leistung
+fr: Pièces détachées : détails du service
+#e5477b67
+en: A white car with its front end removed.
+sv: En vit bil med demonterad front.
+de: Ein weißes Auto mit demontierter Front.
+fr: Une voiture blanche dont l’avant a été démonté.
+#6021215f
+en: Four Volan technicians working together on the engine of a car with its bonnet open.
+sv: Fyra Volan-mekaniker arbetar tillsammans med motorn i en bil med öppen motorhuv.
+de: Vier Volan-Mechaniker arbeiten gemeinsam am Motor eines Fahrzeugs mit geöffneter Motorhaube.
+fr: Quatre mécaniciens Volan travaillent ensemble sur le moteur d’une voiture au capot ouvert.
+#7bde3c82
+en: Insurance damage repair
+sv: Reparation av försäkringsskador
+de: Reparatur von Versicherungsschäden
+fr: Réparation des sinistres assurés
+#82e82276
+en: We repair damage covered by comprehensive (kasko) and compulsory traffic insurance in our own body and paint shop. We handle the claim file and the assessor’s inspection on your behalf.
+sv: Skador som täcks av helförsäkring (kasko) och trafikförsäkring reparerar vi i vår egen plåt- och lackverkstad. Vi sköter skadeärendet och besiktningen åt dig.
+de: Schäden, die über die Kaskoversicherung oder die Kfz-Haftpflicht abgedeckt sind, reparieren wir in unserer eigenen Karosserie- und Lackwerkstatt. Die Schadenakte und das Gutachterverfahren begleiten wir für Sie.
+fr: Nous réparons dans notre propre atelier de carrosserie et de peinture les dommages couverts par l’assurance tous risques (kasko) et par l’assurance obligatoire. Nous suivons pour vous le dossier de sinistre et l’expertise.
+#0ca8e184
+en: Comprehensive (kasko) claim repairs
+sv: Reparation av helförsäkringsskador (kasko)
+de: Reparatur von Kaskoschäden
+fr: Réparation des sinistres tous risques (kasko)
+#3a88f59f
+en: Traffic insurance claim repairs
+sv: Reparation av trafikförsäkringsskador
+de: Reparatur von Haftpflichtschäden
+fr: Réparation des sinistres de l’assurance obligatoire
+#3f66639c
+en: Claim file and assessment follow-up
+sv: Hantering av skadeärende och besiktning
+de: Begleitung von Schadenakte und Gutachten
+fr: Suivi du dossier de sinistre et de l’expertise
+#bf940621
+en: <1>Partner insurers:</1> Ray · AXA · Anadolu · Ethica · Koru · Türkiye
+sv: <1>Försäkringsbolag vi har avtal med:</1> Ray · AXA · Anadolu · Ethica · Koru · Türkiye
+de: <1>Partnerversicherungen:</1> Ray · AXA · Anadolu · Ethica · Koru · Türkiye
+fr: <1>Assureurs partenaires :</1> Ray · AXA · Anadolu · Ethica · Koru · Türkiye
+#c6d60846
+en: Insurance damage repair: service details
+sv: Reparation av försäkringsskador: mer om tjänsten
+de: Reparatur von Versicherungsschäden: Details zur Leistung
+fr: Réparation des sinistres assurés : détails du service
+#324ab02b
+en: A painter in overalls and a mask spraying a bonnet with a spray gun in the paint oven.
+sv: En lackerare i overall och mask sprutlackerar en motorhuv i lackboxen.
+de: Ein Lackierer in Overall und Maske lackiert in der Lackierkabine eine Motorhaube mit der Spritzpistole.
+fr: Un peintre en combinaison et masque peint un capot au pistolet dans la cabine de peinture.
+#1986532c
+en: A painter spraying a grey car masked with paper in the paint booth.
+sv: En lackerare lackerar en grå, pappersmaskerad bil i lackboxen.
+de: Ein Lackierer lackiert in der Lackierkabine ein graues, mit Papier abgeklebtes Auto.
+fr: Un peintre peint dans la cabine une voiture grise masquée de papier.
+#9b41dd43
+en: Bodywork and paint
+sv: Plåt och lack
+de: Karosserie und Lack
+fr: Carrosserie et peinture
+#32685087
+en: Alongside body repair and dent removal, we do spot, panel and full resprays. The paint is applied in our own paint oven. Good body and paint work is work you cannot tell was ever done.
+sv: Förutom plåtreparation och bucklor utför vi punkt-, del- och hellackering. Lacken appliceras i vår egen lackbox. Ett bra plåt- och lackarbete är ett arbete som inte syns.
+de: Neben Karosserieinstandsetzung und Dellenentfernung führen wir Spot-, Teil- und Ganzlackierungen aus. Lackiert wird in unserer eigenen Lackierkabine. Eine gute Karosserie- und Lackarbeit ist eine, die man nicht sieht.
+fr: Outre la réparation de carrosserie et le débosselage, nous réalisons des peintures localisées, par élément et complètes. La peinture est appliquée dans notre propre cabine. Un bon travail de carrosserie et de peinture est un travail qui ne se voit pas.
+#a30a856f
+en: Body repair and dent removal
+sv: Plåtreparation och bucklor
+de: Karosserieinstandsetzung und Dellenentfernung
+fr: Réparation de carrosserie et débosselage
+#76ab7728
+en: Spot and panel painting
+sv: Punkt- och dellackering
+de: Spot- und Teillackierung
+fr: Peinture localisée et par élément
+#170c3556
+en: Full respray in the paint oven
+sv: Hellackering i lackbox
+de: Ganzlackierung in der Lackierkabine
+fr: Peinture complète en cabine
+#d4301a1f
+en: Bodywork and paint: service details
+sv: Plåt och lack: mer om tjänsten
+de: Karosserie und Lack: Details zur Leistung
+fr: Carrosserie et peinture : détails du service
+#0d641781
+en: A polishing machine on the bonnet of a white car.
+sv: En polermaskin på motorhuven till en vit bil.
+de: Eine Poliermaschine auf der Motorhaube eines weißen Autos.
+fr: Une polisseuse sur le capot d’une voiture blanche.
+#d977943a
+en: A technician applying clear protection film to the front bumper of a white car.
+sv: En tekniker monterar genomskinlig skyddsfilm på den främre stötfångaren till en vit bil.
+de: Ein Mitarbeiter bringt eine transparente Schutzfolie an der vorderen Stoßstange eines weißen Autos an.
+fr: Un technicien pose un film de protection transparent sur le pare-chocs avant d’une voiture blanche.
+#61259f28
+en: Detailing
+sv: Bilvård
+de: Fahrzeugaufbereitung
+fr: Esthétique auto
+#c7165571
+en: Machine polishing removes flaws in the paint surface, and ceramic coating and PPF protect the paint from the elements. Every car that comes in for work is washed inside and out before it is handed back.
+sv: Med polering tar vi bort defekter i lacken, och med keramisk behandling och PPF skyddar vi lacken mot yttre påverkan. Varje bil som kommer in till verkstaden tvättas in- och utvändigt före utlämning.
+de: Mit einer Politur beseitigen wir Lackfehler, mit Keramikversiegelung und PPF schützen wir den Lack vor äußeren Einflüssen. Jedes Fahrzeug, das in die Werkstatt kommt, übergeben wir innen und außen gewaschen.
+fr: Le polissage élimine les défauts de la peinture ; le traitement céramique et le film PPF la protègent des agressions extérieures. Chaque voiture qui entre à l’atelier est rendue lavée, intérieur et extérieur.
+#3ffca113
+en: Polishing and paint protection
+sv: Polering och lackskydd
+de: Politur und Lackschutz
+fr: Polissage et protection de la peinture
+#92ba644d
+en: Water-repellent ceramic coating
+sv: Vattenavvisande keramisk behandling
+de: Wasserabweisende Keramikversiegelung
+fr: Traitement céramique hydrophobe
+#83742880
+en: Gloss or matt PPF
+sv: Blank eller matt PPF
+de: PPF in glänzend oder matt
+fr: Film PPF brillant ou mat
+#b6b18a99
+en: <1>Time needed:</1> polishing 2, ceramic coating 2, PPF 4 working days
+sv: <1>Tidsåtgång:</1> polering 2, keramisk behandling 2, PPF 4 arbetsdagar
+de: <1>Dauer:</1> Politur 2, Keramikversiegelung 2, PPF 4 Werktage
+fr: <1>Durée :</1> polissage 2, traitement céramique 2, film PPF 4 jours ouvrés
+#798846c5
+en: Detailing: service details
+sv: Bilvård: mer om tjänsten
+de: Fahrzeugaufbereitung: Details zur Leistung
+fr: Esthétique auto : détails du service
+#5022864e
+en: Two Volvo XC90s in front of the Volan entrance.
+sv: Två Volvo XC90 framför Volans entré.
+de: Zwei Volvo XC90 vor dem Eingang von Volan.
+fr: Deux Volvo XC90 devant l’entrée de Volan.
+#1988643b
+en: Towing and valet service
+sv: Bärgning och hämtservice
+de: Abschlepp- und Bringservice
+fr: Dépannage et service voiturier
+#3b363abf
+en: Our tow truck collects your car from wherever it is and brings it to our workshop; when the work is done, we deliver it back to you. Just call <1>+90 533 765 33 78</1> or send your location on WhatsApp.
+sv: Vår bärgningsbil hämtar din bil där den står och kör den till verkstaden; när arbetet är klart lämnar vi tillbaka den till dig. Ring <1>+90 533 765 33 78</1> eller skicka din position via WhatsApp.
+de: Unser Abschleppwagen holt Ihr Fahrzeug dort ab, wo es steht, und bringt es in unsere Werkstatt; nach der Arbeit liefern wir es Ihnen zurück. Rufen Sie einfach <1>+90 533 765 33 78</1> an oder senden Sie Ihren Standort per WhatsApp.
+fr: Notre dépanneuse récupère votre voiture là où elle se trouve et l’amène à l’atelier ; une fois le travail terminé, nous vous la restituons. Il suffit d’appeler le <1>+90 533 765 33 78</1> ou d’envoyer votre position par WhatsApp.
+#aad8e15d
+en: Collection of your car by tow truck
+sv: Hämtning av bilen med bärgningsbil
+de: Abholung Ihres Fahrzeugs per Abschleppwagen
+fr: Enlèvement de votre voiture par dépanneuse
+#83c45a88
+en: Delivery to our workshop
+sv: Transport till vår verkstad
+de: Transport in unsere Werkstatt
+fr: Acheminement jusqu’à notre atelier
+#082de7f4
+en: Returned to you when the work is done
+sv: Återlämning när arbetet är klart
+de: Rückgabe nach Abschluss der Arbeit
+fr: Restitution une fois le travail terminé
+#0487a36a
+en: Towing and valet service: service details
+sv: Bärgning och hämtservice: mer om tjänsten
+de: Abschlepp- und Bringservice: Details zur Leistung
+fr: Dépannage et service voiturier : détails du service
+#11a95222
+en: Offers
+sv: Kampanjer
+de: Aktionen
+fr: Offres
+#78444694
+en: Pre-trip <1>15.01</1>
+sv: Före resan <1>15.01</1>
+de: Reise-Check <1>15.01</1>
+fr: Avant départ <1>15.01</1>
+#19687fcb
+en: Winter check <1>28.02</1>
+sv: Vinterkontroll <1>28.02</1>
+de: Winter-Check <1>28.02</1>
+fr: Contrôle hiver <1>28.02</1>
+#b8a61846
+en: <1>Pre-Trip</1> Check
+sv: Kontroll <1>före resan</1>
+de: <1>Reise-</1>Check
+fr: Contrôle <1>avant départ</1>
+#c65c55c6
+en: Before a long journey we check your car’s key safety points.
+sv: Inför långresan kontrollerar vi bilens viktigaste säkerhetspunkter.
+de: Vor einer langen Fahrt prüfen wir die wichtigsten Sicherheitspunkte Ihres Fahrzeugs.
+fr: Avant un long trajet, nous contrôlons les points de sécurité essentiels de votre voiture.
+#ab2ff2bf
+en: Free for Volan customers
+sv: Gratis för Volans kunder
+de: Kostenlos für Volan-Kunden
+fr: Gratuit pour les clients Volan
+#3192aa09
+en: What’s covered
+sv: Omfattning
+de: Umfang
+fr: Ce qui est inclus
+#1aedba39
+en: Tyres • Brake system • Engine oil and fluid levels • Lights • Battery • Wipers
+sv: Däck • Bromssystem • Motorolja och vätskenivåer • Belysning • Batteri • Torkarblad
+de: Reifen • Bremsanlage • Motoröl und Flüssigkeitsstände • Beleuchtung • Batterie • Scheibenwischer
+fr: Pneus • Système de freinage • Huile moteur et niveaux • Éclairage • Batterie • Essuie-glaces
+#2d6c1b5c
+en: How does it work?
+sv: Hur går det till?
+de: Wie funktioniert es?
+fr: Comment ça marche ?
+#560fcf48
+en: The check is done by appointment. If we see anything that needs servicing or repair, we let you know; we do nothing without your approval.
+sv: Kontrollen görs efter tidsbokning. Om vi ser något som kräver service eller reparation hör vi av oss; vi gör ingenting utan ditt godkännande.
+de: Den Check führen wir nach Terminvereinbarung durch. Stellen wir fest, dass eine Wartung oder Reparatur nötig ist, informieren wir Sie; ohne Ihre Zustimmung führen wir nichts aus.
+fr: Le contrôle se fait sur rendez-vous. Si nous constatons qu’un entretien ou une réparation est nécessaire, nous vous en informons ; nous n’intervenons pas sans votre accord.
+#75d2667c
+en: Ends
+sv: Sista dag
+de: Gültig bis
+fr: Jusqu’au
+#76ef7f0f
+en: sample offer · terms and date are examples
+sv: exempelkampanj · villkor och datum är exempel
+de: Beispielaktion · Bedingungen und Datum sind Beispiele
+fr: offre d’exemple · conditions et date données à titre d’exemple
+#87a92ce6
+en: <1>Free</1> winter check
+sv: <1>Gratis</1> vinterkontroll
+de: <1>Kostenloser</1> Winter-Check
+fr: Contrôle hiver <1>gratuit</1>
+#993898f2
+en: Before the cold mornings arrive, we check the battery, antifreeze and tyres.
+sv: Inför de kalla morgnarna kontrollerar vi batteri, kylarvätska och däck.
+de: Vor den kalten Morgen prüfen wir Batterie, Frostschutz und Reifen.
+fr: Avant les matins froids, nous contrôlons la batterie, l’antigel et les pneus.
+#59bf5a77
+en: Battery test, antifreeze, tyres, wipers, headlights
+sv: Batteritest, kylarvätska, däck, torkarblad, strålkastare
+de: Batterietest, Frostschutz, Reifen, Scheibenwischer, Scheinwerfer
+fr: Test de batterie, antigel, pneus, essuie-glaces, phares
+#dd039e56
+en: By appointment. Only the check itself is free.
+sv: Tidsbokning krävs. Endast själva kontrollen är gratis.
+de: Nur mit Termin. Kostenlos ist nur der Check selbst.
+fr: Sur rendez-vous. Seul le contrôle est gratuit.
+#0f2656e2
+en: The same service standard for every car
+sv: Samma servicestandard för varje bil
+de: Derselbe Servicestandard für jedes Fahrzeug
+fr: Le même niveau de service pour chaque voiture
+#cc58e7c9
+en: Whether your car comes in for an oil change or an engine repair, we work to the same rules and with the same care.
+sv: Oavsett om din bil kommer in för ett oljebyte eller en motorreparation arbetar vi efter samma regler och med samma noggrannhet.
+de: Ob Ihr Fahrzeug zum Ölwechsel oder zur Motorreparatur kommt: Wir arbeiten in unserer Werkstatt nach denselben Regeln und mit derselben Sorgfalt.
+fr: Que votre voiture vienne pour une vidange ou pour une réparation moteur, nous travaillons selon les mêmes règles et avec le même soin.
+#e9c4e0f7
+en: Three Volan technicians inspecting the underside of a car on the lift with a torch.
+sv: Tre Volan-mekaniker undersöker undersidan av en bil på lyften med ficklampa.
+de: Drei Volan-Mechaniker untersuchen mit einer Taschenlampe den Unterboden eines Fahrzeugs auf der Hebebühne.
+fr: Trois mécaniciens Volan inspectent à la lampe le dessous d’une voiture sur le pont élévateur.
+#43e429e9
+en: Work order
+sv: Arbetsorder
+de: Werkstattauftrag
+fr: Ordre de réparation
+#816c52fd
+en: No.
+sv: Nr
+de: Nr.
+fr: N°
+#714b8f2f
+en: Service quality
+sv: Servicekvalitet
+de: Servicequalität
+fr: Qualité de service
+#917d43e9
+en: Initials
+sv: Signatur
+de: Kürzel
+fr: Paraphe
+#2dfaaf8a
+en: OK
+sv: OK
+de: OK
+fr: OK
+#4647f756
+en: Accurate diagnosis
+sv: Rätt diagnos
+de: Richtige Diagnose
+fr: Diagnostic juste
+#6f91d323
+en: First we find the cause of the fault, then we repair it.
+sv: Först hittar vi orsaken till felet, sedan reparerar vi.
+de: Erst finden wir die Ursache des Fehlers, dann reparieren wir.
+fr: Nous trouvons d’abord la cause de la panne, puis nous réparons.
+#4dd00b30
+en: Technical competence
+sv: Teknisk kompetens
+de: Technische Kompetenz
+fr: Compétence technique
+#8e87f33f
+en: As vehicle technology changes, we keep our technicians’ knowledge and our workshop equipment up to date.
+sv: I takt med att fordonstekniken förändras håller vi våra mekanikers kunskap och verkstadens utrustning uppdaterad.
+de: Mit dem Wandel der Fahrzeugtechnik halten wir das Wissen unserer Mechaniker und die Geräte unserer Werkstatt auf dem neuesten Stand.
+fr: À mesure que la technologie automobile évolue, nous maintenons à jour les connaissances de nos mécaniciens et les équipements de notre atelier.
+#fd8373b3
+en: Transparent process
+sv: Öppen process
+de: Transparenter Ablauf
+fr: Processus transparent
+#431a7e01
+en: At handover we tell you what we did to your car and which part we replaced and why.
+sv: Vid utlämningen berättar vi vad vi har gjort med din bil och vilken del vi har bytt och varför.
+de: Bei der Übergabe erklären wir Ihnen, was wir an Ihrem Fahrzeug gemacht und welches Teil wir warum ersetzt haben.
+fr: À la restitution, nous vous expliquons ce que nous avons fait sur votre voiture, quelle pièce nous avons remplacée et pourquoi.
+#35c16bac
+en: Care for your car
+sv: Omsorg om din bil
+de: Sorgfalt für Ihr Fahrzeug
+fr: Le soin de votre voiture
+#b844dcd4
+en: We look after your car for as long as it is in the workshop and hand it back washed.
+sv: Vi tar hand om din bil så länge den står i verkstaden och lämnar tillbaka den nytvättad.
+de: Wir schützen Ihr Fahrzeug, solange es in der Werkstatt steht, und übergeben es Ihnen gewaschen.
+fr: Nous prenons soin de votre voiture tant qu’elle est à l’atelier et vous la rendons lavée.
+#3801d05a
+en: We stand behind our work
+sv: Vi står för vårt arbete
+de: Wir stehen zu unserer Arbeit
+fr: Nous répondons de notre travail
+#cac124f6
+en: We stand behind the work we do. With high-quality, transparent service processes, we give your car the care it deserves.
+sv: Vi står för det arbete vi utför. Med kvalitet och öppenhet i våra serviceprocesser ger vi din bil den omsorg den förtjänar.
+de: Wir stehen zu der Arbeit, die wir leisten. Mit hochwertigen und transparenten Serviceabläufen geben wir Ihrem Fahrzeug die Sorgfalt, die es verdient.
+fr: Nous répondons du travail que nous réalisons. Grâce à des processus de service de qualité et transparents, nous accordons à votre voiture le soin qu’elle mérite.
+#a2789b14
+en: Handed over by
+sv: Utlämnad av
+de: Übergeben von
+fr: Remis par
+#76467fd5
+en: Customer
+sv: Kund
+de: Kunde
+fr: Client
+#82f3b1b8
+en: Line drawing of a Volvo Drive-E type engine.
+sv: Linjeteckning av en motor av typen Volvo Drive-E.
+de: Strichzeichnung eines Motors vom Typ Volvo Drive-E.
+fr: Dessin au trait d’un moteur de type Volvo Drive-E.
+#9b403736
+en: Line drawing of a Mercedes-Benz OM654 type engine.
+sv: Linjeteckning av en motor av typen Mercedes-Benz OM654.
+de: Strichzeichnung eines Motors vom Typ Mercedes-Benz OM654.
+fr: Dessin au trait d’un moteur de type Mercedes-Benz OM654.
+#6581ded1
+en: Line drawing of a Volkswagen EA888 TSI type engine.
+sv: Linjeteckning av en motor av typen Volkswagen EA888 TSI.
+de: Strichzeichnung eines Motors vom Typ Volkswagen EA888 TSI.
+fr: Dessin au trait d’un moteur de type Volkswagen EA888 TSI.
+#b340e992 =
+#bdaad372 =
+#4c911c19
+en: Brand-specific service expertise
+sv: Märkesspecifik servicekompetens
+de: Markenspezifische Servicekompetenz
+fr: Une expertise propre à chaque marque
+#f4eef5e7
+en: We serve Volvo, Mercedes-Benz and Volkswagen cars with our experience and our specialist team.
+sv: Vi tar hand om Volvo, Mercedes-Benz och Volkswagen med vår erfarenhet och vårt specialiserade team.
+de: Wir betreuen Fahrzeuge von Volvo, Mercedes-Benz und Volkswagen mit unserer Erfahrung und unserem Fachteam.
+fr: Nous prenons en charge les Volvo, Mercedes-Benz et Volkswagen avec notre expérience et notre équipe de spécialistes.
+#c34c92aa
+en: Choose a brand
+sv: Välj märke
+de: Marke wählen
+fr: Choisissez une marque
+#01f52a56 =
+#7b9d5efb =
+#4cf1eadc =
+#23154275
+en: Independent Volvo specialist
+sv: Specialistverkstad för Volvo
+de: Freie Volvo-Fachwerkstatt
+fr: Spécialiste Volvo indépendant
+#d3c62212
+en: The “Vol” in our name comes from Volvo, the “an” from Ankara.
+sv: ”Vol” i vårt namn kommer från Volvo, ”an” från Ankara.
+de: Das „Vol“ in unserem Namen kommt von Volvo, das „an“ von Ankara.
+fr: Dans notre nom, « Vol » vient de Volvo et « an » d’Ankara.
+#900463c0
+en: For many years we worked as an authorised Volvo workshop; we look after your Volvo with the experience of those years.
+sv: I många år var vi auktoriserad Volvoverkstad; vi tar hand om din Volvo med erfarenheten från de åren.
+de: Viele Jahre lang waren wir Volvo-Vertragswerkstatt; mit der Erfahrung dieser Jahre kümmern wir uns um Ihren Volvo.
+fr: Nous avons longtemps été réparateur agréé Volvo ; nous entretenons votre Volvo avec l’expérience de ces années.
+#288a36db
+en: Read more
+sv: Läs mer
+de: Weiterlesen
+fr: Lire la suite
+#cbfbcc54
+en: We began servicing Volvo passenger cars in the 1970s, with the 144 and 244. Ever since, we have learned each new technology of the brand in the workshop, hands on the car.
+sv: Vi började serva Volvos personbilar på 1970-talet, med 144 och 244. Sedan dess har vi lärt oss varje ny teknik från märket i verkstaden, vid bilen.
+de: Mit der Wartung von Volvo-Pkw haben wir in den 1970er-Jahren begonnen, mit dem 144 und dem 244. Seitdem haben wir jede neue Technik der Marke in der Werkstatt gelernt, direkt am Fahrzeug.
+fr: Nous avons commencé à entretenir les voitures Volvo dans les années 1970, avec les 144 et 244. Depuis, nous avons appris chaque nouvelle technologie de la marque à l’atelier, sur la voiture.
+#095e068c
+en: We service your Volvo according to the brand’s service procedures. Because we know the issues common to Volvos, we know where to look before a fault appears.
+sv: Vi servar din Volvo enligt märkets serviceföreskrifter. Eftersom vi känner till de vanliga problemen hos Volvo vet vi var vi ska titta innan felet uppstår.
+de: Wir warten Ihren Volvo nach den Servicevorgaben der Marke. Weil wir die typischen Schwachstellen von Volvo kennen, wissen wir, wo wir nachsehen müssen, bevor ein Defekt auftritt.
+fr: Nous entretenons votre Volvo selon les procédures de service de la marque. Comme nous connaissons les problèmes fréquents des Volvo, nous savons où regarder avant que la panne n’apparaisse.
+#d77623a9
+en: Scheduled servicing • Mechanical repair • Electronics • Diagnostics • Bodywork and paint
+sv: Service • Mekanisk reparation • Elektronik • Felsökning • Plåt och lack
+de: Inspektion und Wartung • Mechanische Reparatur • Elektronik • Fehlerdiagnose • Karosserie und Lack
+fr: Entretien périodique • Réparation mécanique • Électronique • Diagnostic • Carrosserie et peinture
+#4e41f31e
+en: Independent Mercedes-Benz specialist
+sv: Specialistverkstad för Mercedes-Benz
+de: Freie Mercedes-Benz-Fachwerkstatt
+fr: Spécialiste Mercedes-Benz indépendant
+#f6d7c019
+en: We carry out scheduled servicing, diagnostics and mechanical repairs on your Mercedes-Benz according to the manufacturer’s service procedures.
+sv: Vi utför service, felsökning och mekanisk reparation av din Mercedes-Benz enligt tillverkarens serviceföreskrifter.
+de: Inspektion, Fehlerdiagnose und mechanische Reparatur Ihres Mercedes-Benz führen wir nach den Servicevorgaben des Herstellers aus.
+fr: Nous réalisons l’entretien périodique, le diagnostic et la réparation mécanique de votre Mercedes-Benz selon les procédures de service du constructeur.
+#b354c8f7
+en: Scheduled servicing · diagnostics · mechanical repair
+sv: Service · felsökning · mekanisk reparation
+de: Inspektion · Fehlerdiagnose · mechanische Reparatur
+fr: Entretien périodique · diagnostic · réparation mécanique
+#7cf02b45
+en: A white Mercedes-Benz C-Class saloon, side view.
+sv: En vit Mercedes-Benz C-Klass sedan, sedd från sidan.
+de: Eine weiße Mercedes-Benz C-Klasse Limousine, Seitenansicht.
+fr: Une Mercedes-Benz Classe C berline blanche, vue de profil.
+#cde8d1e7
+en: Independent Volkswagen specialist
+sv: Specialistverkstad för Volkswagen
+de: Freie Volkswagen-Fachwerkstatt
+fr: Spécialiste Volkswagen indépendant
+#b85ad861
+en: We plan your Volkswagen’s servicing according to the manufacturer’s service schedule and carry out diagnostics and repairs in the same workshop.
+sv: Vi planerar servicen av din Volkswagen enligt tillverkarens serviceprogram och utför felsökning och reparation i samma verkstad.
+de: Wir planen die Wartung Ihres Volkswagen nach dem Wartungsplan des Herstellers und führen Fehlerdiagnose und Reparatur in derselben Werkstatt aus.
+fr: Nous planifions l’entretien de votre Volkswagen selon le programme du constructeur et réalisons le diagnostic et la réparation dans le même atelier.
+#2e5ae61b
+en: A red Volkswagen Polo, front view.
+sv: En röd Volkswagen Polo, sedd framifrån.
+de: Ein roter Volkswagen Polo, Frontansicht.
+fr: Une Volkswagen Polo rouge, vue de face.
+#2e71a998
+en: A blue Volkswagen Passat saloon, front view.
+sv: En blå Volkswagen Passat sedan, sedd framifrån.
+de: Eine blaue Volkswagen Passat Limousine, Frontansicht.
+fr: Une Volkswagen Passat berline bleue, vue de face.
+#743ccf4f
+en: Volan Otomotiv · Service form
+sv: Volan Otomotiv · Serviceformulär
+de: Volan Otomotiv · Serviceformular
+fr: Volan Otomotiv · Fiche de service
+#b9249329
+en: First the diagnosis. Then the explanation. Work only after your approval.
+sv: Först felsökning. Sedan information. Arbete först efter ditt godkännande.
+de: Erst die Diagnose. Dann die Information. Arbeit erst nach Ihrer Zustimmung.
+fr: D’abord le diagnostic. Ensuite l’information. Les travaux après votre accord.
+#2bf37464
+en: You decide what is done to your car.
+sv: Du bestämmer vad som görs med din bil.
+de: Sie entscheiden, was an Ihrem Fahrzeug gemacht wird.
+fr: C’est vous qui décidez de ce qui est fait sur votre voiture.
+#f469e5de
+en: Diagnosis
+sv: Felsökning
+de: Diagnose
+fr: Diagnostic
+#83fbcccb
+en: We inspect your car and identify the source of the fault or what needs doing at the service.
+sv: Vi kontrollerar din bil och fastställer felkällan eller vad som behöver göras vid servicen.
+de: Wir prüfen Ihr Fahrzeug und ermitteln die Fehlerursache oder das, was bei der Wartung zu tun ist.
+fr: Nous contrôlons votre voiture et déterminons l’origine de la panne ou ce qui doit être fait lors de l’entretien.
+#e7f89f5f
+en: Explanation
+sv: Information
+de: Information
+fr: Information
+#c9ab1e5a
+en: We explain what we found and tell you the work we recommend, together with its cost.
+sv: Vi berättar vad vi har hittat och vilka åtgärder vi rekommenderar, tillsammans med priset.
+de: Wir erklären, was wir gefunden haben, und nennen Ihnen die empfohlenen Arbeiten samt Kosten.
+fr: Nous vous expliquons ce que nous avons constaté et vous indiquons les interventions recommandées, avec leur prix.
+#aa12802a
+en: Work after your approval
+sv: Arbete efter ditt godkännande
+de: Arbeit nach Ihrer Zustimmung
+fr: Les travaux après votre accord
+#34f987a4
+en: We start once you have said “go ahead”. If a new need comes up during the repair, we stop and ask you again.
+sv: Vi sätter igång först när du har sagt ”ja”. Om ett nytt behov dyker upp under reparationen stannar vi upp och frågar dig igen.
+de: Wir beginnen erst, wenn Sie „in Ordnung“ gesagt haben. Ergibt sich während der Reparatur ein weiterer Bedarf, halten wir an und fragen Sie erneut.
+fr: Nous commençons une fois que vous avez dit « d’accord ». Si un nouveau besoin apparaît pendant la réparation, nous nous arrêtons et vous consultons à nouveau.
+#48babcc9
+en: Your approval
+sv: Ditt godkännande
+de: Ihre Zustimmung
+fr: Votre accord
+#9d7a738c
+en: No work without your approval<1>Volan Otomotiv · Ankara</1>
+sv: Inget arbete utan ditt godkännande<1>Volan Otomotiv · Ankara</1>
+de: Keine Arbeit ohne Ihre Zustimmung<1>Volan Otomotiv · Ankara</1>
+fr: Aucun travail sans votre accord<1>Volan Otomotiv · Ankara</1>
+#41ad25ea
+en: Volan Otomotiv in numbers
+sv: Volan Otomotiv i siffror
+de: Volan Otomotiv in Zahlen
+fr: Volan Otomotiv en chiffres
+#24e951e5
+en: To date we have serviced and repaired more than 200,000 cars.
+sv: Hittills har vi servat och reparerat över 200 000 bilar.
+de: Bis heute haben wir mehr als 200.000 Fahrzeuge gewartet und repariert.
+fr: À ce jour, nous avons entretenu et réparé plus de 200 000 véhicules.
+#8501fb43
+en: Volan Otomotiv facility details
+sv: Fakta om Volan Otomotivs anläggning
+de: Betriebsdaten von Volan Otomotiv
+fr: Fiche technique de Volan Otomotiv
+#e6b1a6b7
+en: Facility type plate
+sv: Anläggningens typskylt
+de: Typenschild des Betriebs
+fr: Plaque signalétique de l’atelier
+#9fcab372
+en: Founded
+sv: Grundat
+de: Gegründet
+fr: Fondation
+#6bde58af
+en: In the trade
+sv: I branschen
+de: In der Branche
+fr: Dans le métier
+#6c262837
+en: YEARS
+sv: ÅR
+de: JAHRE
+fr: ANS
+#8ef176e0
+en: Floor area
+sv: Yta
+de: Betriebsfläche
+fr: Surface
+#6f6f0f6a =
+#aedbb03e
+en: Staff
+sv: Personal
+de: Mitarbeiter
+fr: Effectif
+#f15bbe1a
+en: Cars serviced
+sv: Servade bilar
+de: Betreute Fahrzeuge
+fr: Véhicules entretenus
+#d05dd183
+en: CARS
+sv: BILAR
+de: FAHRZEUGE
+fr: VÉHICULES
+#efd0976a
+en: Lifts
+sv: Lyftar
+de: Hebebühnen
+fr: Ponts
+#23bd1485
+en: Brands
+sv: Märken
+de: Marken
+fr: Marques
+#0394ab90
+en: Service areas
+sv: Tjänsteområden
+de: Leistungsbereiche
+fr: Domaines de service
+#4d9c9aea
+en: Hours
+sv: Öppet
+de: Geöffnet
+fr: Horaires
+#f6b85017
+en: MON–SAT<1/>08:30–18:00
+sv: MÅN–LÖR<1/>08:30–18:00
+de: MO–SA<1/>08:30–18:00
+fr: LUN–SAM<1/>08:30–18:00
+#6d08adb6
+en: Brands
+sv: Märken
+de: Marken
+fr: Marques
+#f96f2e4a =
+#4095cd4c =
+#429ccfa2
+en: Şaşmaz Auto Industrial Estate, Ankara
+sv: Şaşmaz bilindustriområde, Ankara
+de: Kfz-Gewerbegebiet Şaşmaz, Ankara
+fr: Zone automobile de Şaşmaz, Ankara
+#44b6693a
+en: The front of the Volan building: the VOLAN sign and the “Since 1954” entrance in the middle, with cars parked in front.
+sv: Volan-byggnadens fasad: VOLAN-skylten och entrén med texten ”Since 1954” i mitten, med parkerade bilar framför.
+de: Die Fassade des Volan-Gebäudes: in der Mitte das VOLAN-Schild und der Eingang mit der Aufschrift „Since 1954“, davor geparkte Fahrzeuge.
+fr: La façade du bâtiment Volan : au centre l’enseigne VOLAN et l’entrée marquée « Since 1954 », avec des voitures garées devant.
+#729c61c0
+en: The Volan team side by side in front of the “Since 1954” entrance.
+sv: Volan-teamet sida vid sida framför entrén med texten ”Since 1954”.
+de: Das Volan-Team nebeneinander vor dem Eingang mit der Aufschrift „Since 1954“.
+fr: L’équipe Volan côte à côte devant l’entrée marquée « Since 1954 ».
+#81f9e209
+en: Our 1,800 m² service building in Şaşmaz
+sv: Vår verkstadsbyggnad på 1 800 m² i Şaşmaz
+de: Unser 1.800 m² großes Werkstattgebäude in Şaşmaz
+fr: Notre bâtiment de 1 800 m² à Şaşmaz
+#163d2315
+en: Your car is not sent to one workshop for mechanical work and another for paint. From servicing to bodywork and paint, everything is done in our three-storey building. Meanwhile, you can enjoy a coffee in the waiting lounge while the work on your car is completed.
+sv: Din bil skickas inte till en verkstad för mekanik och en annan för lack. Från service till plåt och lack görs allt i vår trevåningsbyggnad. Under tiden kan du njuta av en kopp kaffe i väntrummet medan arbetet på din bil blir klart.
+de: Ihr Fahrzeug wird nicht für die Mechanik in eine Werkstatt und für den Lack in eine andere geschickt. Von der Wartung bis zu Karosserie und Lack wird alles in unserem dreistöckigen Gebäude erledigt. Währenddessen können Sie im Wartebereich in Ruhe einen Kaffee genießen.
+fr: Votre voiture n’est pas envoyée dans un atelier pour la mécanique et dans un autre pour la peinture. De l’entretien à la carrosserie et à la peinture, tout se fait dans notre bâtiment de trois niveaux. Pendant ce temps, vous pouvez savourer un café dans le salon d’attente.
+#fca2195a
+en: Floor directory
+sv: Våningsplan
+de: Etagenübersicht
+fr: Plan des niveaux
+#dd0bb1bd
+en: Upper floor
+sv: Övre plan
+de: Obergeschoss
+fr: Niveau supérieur
+#54ee88dc
+en: Waiting lounge
+sv: Väntrum
+de: Wartebereich
+fr: Salon d’attente
+#4c28c95b
+en: Main floor
+sv: Huvudplan
+de: Hauptebene
+fr: Niveau principal
+#af19f465
+en: Detailing · Mechanical 1 and 2
+sv: Bilvård · Mekanik 1 och 2
+de: Fahrzeugaufbereitung · Mechanik 1 und 2
+fr: Esthétique auto · Mécanique 1 et 2
+#69586eca
+en: Lower floor
+sv: Nedre plan
+de: Untergeschoss
+fr: Niveau inférieur
+#988371ae
+en: Bodywork · paint oven
+sv: Plåt · lackbox
+de: Karosserie · Lackierkabine
+fr: Carrosserie · cabine de peinture
+#e4060070
+en: Entrance
+sv: Entré
+de: Eingang
+fr: Entrée
+#cbb96821
+en: From the front, onto the main floor
+sv: Från framsidan, till huvudplanet
+de: Von der Vorderseite, zur Hauptebene
+fr: Par la façade, vers le niveau principal
+#1888a499
+en: The waiting lounge: white tables and green armchairs in front of a blue wall.
+sv: Väntrummet: vita bord och gröna fåtöljer framför en blå vägg.
+de: Der Wartebereich: weiße Tische und grüne Sessel vor einer blauen Wand.
+fr: Le salon d’attente : tables blanches et fauteuils verts devant un mur bleu.
+#3ae67e89
+en: The pool table in the waiting area.
+sv: Biljardbordet i väntrummet.
+de: Der Billardtisch im Wartebereich.
+fr: Le billard de l’espace d’attente.
+#60a152ec
+en: The upper-floor corridor, with the waiting lounge visible at the end.
+sv: Korridoren på övre plan; i slutet syns väntrummet.
+de: Der Flur im Obergeschoss; am Ende ist der Wartebereich zu sehen.
+fr: Le couloir du niveau supérieur ; au fond, on aperçoit le salon d’attente.
+#b69de77c
+en: Upper floor · waiting lounge
+sv: Övre plan · väntrum
+de: Obergeschoss · Wartebereich
+fr: Niveau supérieur · salon d’attente
+#2bfad98b
+en: Floors
+sv: Våningar
+de: Etagen
+fr: Niveaux
+#aec65a59
+en: Upper floor · waiting lounge and offices
+sv: Övre plan · väntrum och kontor
+de: Obergeschoss · Wartebereich und Büros
+fr: Niveau supérieur · salon d’attente et bureaux
+#4ab0458c
+en: Section drawing of the upper floor: two offices and a meeting room on the left, the waiting lounge with tables and a bar on the right.
+sv: Sektionsritning av övre plan: två kontor och ett mötesrum till vänster, väntrummet med bord och bar till höger.
+de: Schnittzeichnung des Obergeschosses: links zwei Büros und ein Besprechungsraum, rechts der Wartebereich mit Tischen und Bar.
+fr: Coupe du niveau supérieur : à gauche deux bureaux et une salle de réunion, à droite le salon d’attente avec tables et bar.

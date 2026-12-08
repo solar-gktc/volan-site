@@ -1,16 +1,678 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://volan.com.tr/</loc></url>
-  <url><loc>https://volan.com.tr/hizmetlerimiz.html</loc></url>
-  <url><loc>https://volan.com.tr/hakkimizda.html</loc></url>
-  <url><loc>https://volan.com.tr/tesisimiz.html</loc></url>
-  <url><loc>https://volan.com.tr/iletisim.html</loc></url>
-  <url><loc>https://volan.com.tr/yorumlar.html</loc></url>
-  <url><loc>https://volan.com.tr/galeri.html</loc></url>
-  <url><loc>https://volan.com.tr/miras.html</loc></url>
-  <url><loc>https://volan.com.tr/degerlerimiz.html</loc></url>
-  <url><loc>https://volan.com.tr/vizyon-misyon.html</loc></url>
-  <url><loc>https://volan.com.tr/kalite-politikamiz.html</loc></url>
-  <url><loc>https://volan.com.tr/surdurulebilirlik.html</loc></url>
-  <url><loc>https://volan.com.tr/markalara-ozel.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://volan.com.tr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/hizmetlerimiz.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hizmetlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/tjanster.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hizmetlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/hakkimizda.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/om-oss.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hakkimizda.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/miras.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/miras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/heritage.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/historia.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/tradition.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/histoire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/miras.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/tesisimiz.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/tesisimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/facility.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/anlaggning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werkstatt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/atelier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/tesisimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/iletisim.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/iletisim.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/yorumlar.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/yorumlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/reviews.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/omdomen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/bewertungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/avis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/yorumlar.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/galeri.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/galeri.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/galleri.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/galeri.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/vizyon-misyon.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/vizyon-misyon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/vizyon-misyon.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/degerlerimiz.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/degerlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/values.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/varderingar.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werte.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/valeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/degerlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/kalite-politikamiz.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kalite-politikamiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/quality-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kvalitetspolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/qualitaetspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-qualite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kalite-politikamiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/surdurulebilirlik.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/surdurulebilirlik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/sustainability.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/hallbarhet.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/nachhaltigkeit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/developpement-durable.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/surdurulebilirlik.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/markalara-ozel.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/markalara-ozel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/brand-specific.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/markesspecifikt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/kvkk-aydinlatma-metni.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/cerez-politikasi.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hizmetlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/tjanster.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hizmetlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/om-oss.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hakkimizda.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/heritage.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/miras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/heritage.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/historia.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/tradition.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/histoire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/miras.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/facility.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/tesisimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/facility.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/anlaggning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werkstatt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/atelier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/tesisimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/iletisim.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/reviews.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/yorumlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/reviews.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/omdomen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/bewertungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/avis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/yorumlar.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/gallery.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/galeri.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/galleri.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/galeri.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/vision-mission.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/vizyon-misyon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/vizyon-misyon.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/values.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/degerlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/values.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/varderingar.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werte.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/valeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/degerlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/quality-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kalite-politikamiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/quality-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kvalitetspolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/qualitaetspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-qualite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kalite-politikamiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/sustainability.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/surdurulebilirlik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/sustainability.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/hallbarhet.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/nachhaltigkeit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/developpement-durable.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/surdurulebilirlik.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/brand-specific.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/markalara-ozel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/brand-specific.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/markesspecifikt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/privacy-notice.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/en/cookie-policy.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/tjanster.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hizmetlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/tjanster.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hizmetlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/om-oss.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/om-oss.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hakkimizda.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/historia.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/miras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/heritage.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/historia.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/tradition.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/histoire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/miras.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/anlaggning.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/tesisimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/facility.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/anlaggning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werkstatt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/atelier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/tesisimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/iletisim.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/omdomen.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/yorumlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/reviews.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/omdomen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/bewertungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/avis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/yorumlar.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/galleri.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/galeri.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/galleri.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/galeri.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/vision-mission.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/vizyon-misyon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/vizyon-misyon.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/varderingar.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/degerlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/values.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/varderingar.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werte.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/valeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/degerlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/kvalitetspolicy.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kalite-politikamiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/quality-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kvalitetspolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/qualitaetspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-qualite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kalite-politikamiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/hallbarhet.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/surdurulebilirlik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/sustainability.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/hallbarhet.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/nachhaltigkeit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/developpement-durable.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/surdurulebilirlik.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/markesspecifikt.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/markalara-ozel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/brand-specific.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/markesspecifikt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/personuppgifter.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/sv/cookiepolicy.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/leistungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hizmetlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/tjanster.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hizmetlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/ueber-uns.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/om-oss.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hakkimizda.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/tradition.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/miras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/heritage.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/historia.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/tradition.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/histoire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/miras.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/werkstatt.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/tesisimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/facility.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/anlaggning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werkstatt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/atelier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/tesisimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/kontakt.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/iletisim.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/bewertungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/yorumlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/reviews.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/omdomen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/bewertungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/avis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/yorumlar.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/galerie.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/galeri.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/galleri.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/galeri.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/vision-mission.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/vizyon-misyon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/vizyon-misyon.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/werte.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/degerlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/values.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/varderingar.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werte.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/valeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/degerlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/qualitaetspolitik.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kalite-politikamiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/quality-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kvalitetspolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/qualitaetspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-qualite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kalite-politikamiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/nachhaltigkeit.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/surdurulebilirlik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/sustainability.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/hallbarhet.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/nachhaltigkeit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/developpement-durable.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/surdurulebilirlik.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/markenspezifisch.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/markalara-ozel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/brand-specific.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/markesspecifikt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/datenschutzhinweis.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/de/cookie-richtlinie.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hizmetlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/services.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/tjanster.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/leistungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hizmetlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/a-propos.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/hakkimizda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/om-oss.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/ueber-uns.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/a-propos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/hakkimizda.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/histoire.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/miras.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/heritage.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/historia.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/tradition.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/histoire.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/miras.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/atelier.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/tesisimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/facility.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/anlaggning.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werkstatt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/atelier.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/tesisimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/iletisim.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/avis.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/yorumlar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/reviews.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/omdomen.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/bewertungen.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/avis.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/yorumlar.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/galerie.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/galeri.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/gallery.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/galleri.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/galerie.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/galeri.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/vision-mission.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/vizyon-misyon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/vision-mission.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/vizyon-misyon.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/valeurs.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/degerlerimiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/values.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/varderingar.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/werte.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/valeurs.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/degerlerimiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/politique-qualite.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kalite-politikamiz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/quality-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/kvalitetspolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/qualitaetspolitik.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-qualite.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kalite-politikamiz.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/developpement-durable.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/surdurulebilirlik.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/sustainability.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/hallbarhet.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/nachhaltigkeit.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/developpement-durable.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/surdurulebilirlik.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/par-marque.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/markalara-ozel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/brand-specific.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/markesspecifikt.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/markenspezifisch.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/par-marque.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/markalara-ozel.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/donnees-personnelles.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/privacy-notice.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/personuppgifter.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/datenschutzhinweis.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/donnees-personnelles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/kvkk-aydinlatma-metni.html"/>
+  </url>
+  <url>
+    <loc>https://volan.com.tr/fr/politique-cookies.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://volan.com.tr/cerez-politikasi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://volan.com.tr/en/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://volan.com.tr/sv/cookiepolicy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://volan.com.tr/de/cookie-richtlinie.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://volan.com.tr/fr/politique-cookies.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://volan.com.tr/cerez-politikasi.html"/>
+  </url>
 </urlset>

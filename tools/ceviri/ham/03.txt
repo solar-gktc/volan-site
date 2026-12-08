@@ -1,0 +1,1100 @@
+#e9c78863
+en: We follow the insurance claim file through the process.
+sv: Vi följer upp försäkringsärendet.
+de: Wir begleiten die Bearbeitung der Schadenakte bei der Versicherung.
+fr: Nous suivons le dossier de sinistre auprès de l’assurance.
+#3a1a137b
+en: The assessor’s evaluation is carried out and the scope of the repair is decided.
+sv: Besiktningen genomförs och reparationens omfattning fastställs.
+de: Das Gutachten wird erstellt und der Reparaturumfang festgelegt.
+fr: L’expertise est réalisée et l’étendue de la réparation est définie.
+#5af28be1
+en: Once the necessary approvals arrive, we carry out the repair.
+sv: När nödvändiga godkännanden har kommit utför vi reparationen.
+de: Sobald die erforderlichen Freigaben vorliegen, führen wir die Reparatur aus.
+fr: Une fois les accords nécessaires obtenus, nous réalisons la réparation.
+#0bb08569
+en: After the repair, we carry out the final checks.
+sv: Efter reparationen gör vi slutkontrollerna.
+de: Nach der Reparatur führen wir die Endkontrolle durch.
+fr: Après la réparation, nous effectuons les contrôles finaux.
+#7f216124
+en: All work is carried out according to the terms of the insurer and the policy concerned.
+sv: Allt arbete utförs enligt villkoren hos det aktuella försäkringsbolaget och i försäkringen.
+de: Alle Arbeiten erfolgen nach den Bedingungen der jeweiligen Versicherung und Police.
+fr: Toutes les opérations sont menées selon les conditions de l’assureur et de la police concernés.
+#61b841df
+en: We assess the body deformation, part damage and paint problems caused by an accident car by car. In the repair we take care to preserve the car’s body lines, panel fit and paint integrity. Our aim is not only to fix the damage, but to bring the car to the best possible appearance and condition. Details: <1>Bodywork and paint</1>.
+sv: Vi bedömer karossdeformationer, skadade delar och lackproblem efter en olycka för varje bil för sig. Vid reparationen lägger vi vikt vid att bevara bilens karosslinjer, passform och lackens helhet. Vårt mål är inte bara att åtgärda skadan, utan att bilen ska få bästa möjliga utseende och skick. Läs mer: <1>Plåt och lack</1>.
+de: Karosserieverformungen, Teileschäden und Lackprobleme nach einem Unfall beurteilen wir für jedes Fahrzeug einzeln. Bei der Reparatur achten wir darauf, Karosserielinien, Passgenauigkeit und Lackbild des Fahrzeugs zu erhalten. Unser Ziel ist nicht nur, den Schaden zu beheben, sondern das Fahrzeug in den bestmöglichen optischen und technischen Zustand zu bringen. Details: <1>Karosserie und Lack</1>.
+fr: Nous évaluons au cas par cas les déformations de carrosserie, les pièces endommagées et les défauts de peinture consécutifs à un accident. Lors de la réparation, nous veillons à préserver les lignes de caisse, l’ajustement des éléments et l’homogénéité de la peinture. Notre objectif n’est pas seulement de réparer le dommage, mais de redonner à la voiture le meilleur aspect et le meilleur état possibles. En savoir plus : <1>Carrosserie et peinture</1>.
+#edac57cb
+en: Questions about insurance claims
+sv: Frågor om försäkringsskador
+de: Fragen zu Versicherungsschäden
+fr: Questions sur les sinistres et l’assurance
+#836bd4e6
+en: Which insurance companies do you work with?
+sv: Vilka försäkringsbolag har ni avtal med?
+de: Mit welchen Versicherungen arbeiten Sie zusammen?
+fr: Avec quelles compagnies d’assurance travaillez-vous ?
+#f2b8df2e
+en: We have agreements with Ray Sigorta, AXA Sigorta, Anadolu Sigorta, Ethica Sigorta, Koru Sigorta and Türkiye Sigorta.
+sv: Vi har avtal med Ray Sigorta, AXA Sigorta, Anadolu Sigorta, Ethica Sigorta, Koru Sigorta och Türkiye Sigorta.
+de: Wir sind Partner von Ray Sigorta, AXA Sigorta, Anadolu Sigorta, Ethica Sigorta, Koru Sigorta und Türkiye Sigorta.
+fr: Nous sommes partenaires de Ray Sigorta, AXA Sigorta, Anadolu Sigorta, Ethica Sigorta, Koru Sigorta et Türkiye Sigorta.
+#e79bed92
+en: How is an insurance claim opened?
+sv: Hur öppnas ett försäkringsärende?
+de: Wie wird ein Versicherungsschaden gemeldet?
+fr: Comment ouvrir un dossier de sinistre ?
+#71d5fe83
+en: Depending on the type of accident, the required reports, photos and documents are prepared. The claim file is then opened according to the insurer’s procedures and the assessor’s evaluation takes place.
+sv: Beroende på typ av olycka tas nödvändiga rapporter, foton och handlingar fram. Därefter upprättas skadeärendet enligt försäkringsbolagets rutiner och en besiktning görs.
+de: Je nach Art des Unfalls werden die erforderlichen Protokolle, Fotos und Unterlagen vorbereitet. Anschließend wird die Schadenakte nach den Verfahren der jeweiligen Versicherung angelegt und das Gutachten erstellt.
+fr: Selon le type d’accident, les constats, photos et documents nécessaires sont préparés. Le dossier de sinistre est ensuite ouvert selon les procédures de l’assureur concerné, puis l’expertise est réalisée.
+#ea888e89
+en: What is the difference between comprehensive (kasko) and traffic insurance?
+sv: Vad är skillnaden mellan helförsäkring (kasko) och trafikförsäkring?
+de: Was ist der Unterschied zwischen Kasko- und Kfz-Haftpflichtversicherung?
+fr: Quelle est la différence entre l’assurance tous risques (kasko) et l’assurance obligatoire ?
+#6866e705
+en: Compulsory traffic insurance covers, within the policy limits, the damage the insured causes to the other party in proportion to their fault. Comprehensive (kasko) insurance, on the other hand, can cover damage to the insured’s own car within the cover set out in the policy.
+sv: Den obligatoriska trafikförsäkringen ersätter, inom försäkringens gränser, den skada som den försäkrade orsakar motparten i proportion till sitt vållande. Helförsäkringen (kasko) kan däremot ersätta skador på den försäkrades egen bil inom ramen för villkoren i försäkringen.
+de: Die Kfz-Haftpflichtversicherung deckt im Rahmen der Deckungssummen den Schaden, den der Versicherte der Gegenseite entsprechend seinem Verschulden zufügt. Die Kaskoversicherung kann dagegen im Rahmen des in der Police vereinbarten Umfangs den Schaden am eigenen Fahrzeug des Versicherten decken.
+fr: L’assurance obligatoire couvre, dans les limites de la police, les dommages causés à la partie adverse par l’assuré à hauteur de sa responsabilité. L’assurance tous risques (kasko), elle, peut couvrir les dommages subis par le propre véhicule de l’assuré, dans le cadre des garanties prévues par la police.
+#25ed975d
+en: How do I get started?
+sv: Hur kommer jag igång?
+de: Wie fange ich an?
+fr: Par où commencer ?
+#469b250a
+en: You can send a photo of the damage on WhatsApp to +90 533 765 33 78, or call us. We assess the damage and explain the steps to follow in the insurance process.
+sv: Du kan skicka ett foto av skadan via WhatsApp till +90 533 765 33 78 eller ringa oss. Vi bedömer skadan och förklarar hur försäkringsprocessen går till.
+de: Sie können uns ein Foto des Schadens per WhatsApp an +90 533 765 33 78 schicken oder uns anrufen. Wir beurteilen den Schaden und erklären Ihnen das weitere Vorgehen bei der Versicherung.
+fr: Vous pouvez envoyer une photo du dommage par WhatsApp au +90 533 765 33 78 ou nous appeler. Nous évaluons le dommage et vous expliquons la marche à suivre auprès de l’assurance.
+#bed37f6f
+en: Message us on WhatsApp about a claim
+sv: Skriv till oss på WhatsApp om ett skadeärende
+de: Per WhatsApp zum Schadenfall schreiben
+fr: Écrivez-nous sur WhatsApp pour un sinistre
+#9fd81985
+en: A white car in the workshop in front of the VOLAN sign on the wall.
+sv: En vit bil i verkstaden framför VOLAN-skylten på väggen.
+de: Ein weißes Auto in der Werkstatt vor dem VOLAN-Schild an der Wand.
+fr: Dans l’atelier, une voiture blanche devant l’enseigne VOLAN au mur.
+#935bbd48
+en: A painter in overalls and a mask spraying a car’s bonnet with a spray gun in the paint booth.
+sv: En lackerare i overall och mask sprutlackerar motorhuven på en bil i lackboxen.
+de: Ein Lackierer in Overall und Maske lackiert in der Lackierkabine die Motorhaube eines Autos mit der Spritzpistole.
+fr: Dans la cabine, un peintre en combinaison et masque peint au pistolet le capot d’une voiture.
+#9db6ec9b
+en: A masked technician hand-sanding a primed door.
+sv: En tekniker med mask handslipar en grundad dörr.
+de: Ein Mitarbeiter mit Maske schleift eine grundierte Tür von Hand.
+fr: Un technicien masqué ponce à la main une portière apprêtée.
+#bf3add86
+en: The glossy bonnet and front of a burgundy Volvo C70.
+sv: Den blanka motorhuven och fronten på en vinröd Volvo C70.
+de: Die glänzende Motorhaube und Front eines bordeauxroten Volvo C70.
+fr: Le capot brillant et la face avant d’une Volvo C70 bordeaux.
+#b641c2cc
+en: A painter in overalls and a mask spraying a grey car masked with paper in the paint booth.
+sv: En lackerare i overall och mask lackerar en grå, pappersmaskerad bil i lackboxen.
+de: Ein Lackierer in Overall und Maske lackiert in der Lackierkabine ein graues, mit Papier abgeklebtes Auto.
+fr: Dans la cabine, un peintre en combinaison et masque peint une voiture grise masquée de papier.
+#4b01c211
+en: Bodywork, paint and dent removal
+sv: Plåt, lack och bucklor
+de: Karosserie, Lack und Dellenentfernung
+fr: Carrosserie, peinture et débosselage
+#9fe83f70
+en: In our workshop in Şaşmaz, Ankara, we carry out body repairs, car painting and post-accident damage repair. The paint is applied in our own paint oven. We do not see this work as merely fixing damage; we aim to preserve the car’s appearance, its body integrity and, as far as possible, its original structure.
+sv: I vår verkstad i Şaşmaz, Ankara, utför vi plåtreparation, billackering och skadereparation efter olycka. Lacken appliceras i vår egen lackbox. Vi ser inte arbetet bara som att åtgärda en skada; vi strävar efter att bevara bilens utseende, karossens helhet och så långt som möjligt dess originalskick.
+de: In unserer Werkstatt in Şaşmaz, Ankara, führen wir Karosserieinstandsetzung, Fahrzeuglackierung und Unfallreparaturen aus. Lackiert wird in unserer eigenen Lackierkabine. Wir verstehen diese Arbeit nicht nur als Schadenbeseitigung; wir wollen das Erscheinungsbild des Fahrzeugs, die Integrität der Karosserie und so weit wie möglich den Originalzustand erhalten.
+fr: Dans notre atelier de Şaşmaz, à Ankara, nous réalisons la réparation de carrosserie, la peinture automobile et la remise en état après accident. La peinture est appliquée dans notre propre cabine. Nous ne voyons pas ce travail comme une simple réparation de dommages ; nous visons à préserver l’aspect du véhicule, l’intégrité de la caisse et, autant que possible, sa structure d’origine.
+#ebc23352
+en: After an accident
+sv: Efter en olycka
+de: Nach einem Unfall
+fr: Après un accident
+#db20e3b6
+en: For body damage caused by an impact or a scrape
+sv: Vid karosskador efter krock eller skrapning
+de: Bei Karosserieschäden durch Aufprall oder Streifen
+fr: En cas de dommage de carrosserie dû à un choc ou à un frottement
+#c9dc2e98
+en: For dents or surface deformation
+sv: Vid bucklor eller ytdeformation
+de: Bei Dellen oder Verformungen der Oberfläche
+fr: En cas de bosse ou de déformation de surface
+#81232a02
+en: For localised paint damage, or when the paint needs extensive renewal
+sv: Vid lokala lackskador eller när lacken behöver förnyas mer omfattande
+de: Bei örtlichen Lackschäden oder wenn der Lack umfassend erneuert werden muss
+fr: En cas de dommage de peinture localisé ou lorsque la peinture doit être largement refaite
+#2cbaddb0
+en: Car body repair
+sv: Plåtreparation
+de: Karosserieinstandsetzung
+fr: Réparation de carrosserie
+#3131ccd5
+en: Car painting
+sv: Billackering
+de: Fahrzeuglackierung
+fr: Peinture automobile
+#36a6add2
+en: Full respray
+sv: Hellackering
+de: Ganzlackierung
+fr: Peinture complète
+#a77061f1
+en: Dent removal
+sv: Bucklor
+de: Dellenentfernung
+fr: Débosselage
+#702238ab
+en: Body and paint repairs under insurance
+sv: Plåt- och lackreparation via försäkringen
+de: Karosserie- und Lackreparatur über die Versicherung
+fr: Carrosserie et peinture dans le cadre de l’assurance
+#1b9b05c3
+en: For us, a repair does not end when the damage is gone. The match between the paint shade and the car’s existing colour, the straightness of the body lines, the surface quality and the details of the workmanship matter as much as the repair itself. Good body and paint work is work you cannot tell was ever done.
+sv: För oss är en reparation inte klar bara för att skadan är borta. Att lackens nyans stämmer med bilens befintliga färg, att karosslinjerna är raka, ytans kvalitet och detaljerna i hantverket är lika viktiga som själva reparationen. Ett bra plåt- och lackarbete är ett arbete som inte syns.
+de: Für uns endet eine Reparatur nicht damit, dass der Schaden verschwunden ist. Die Übereinstimmung des Farbtons mit der vorhandenen Fahrzeugfarbe, saubere Karosserielinien, die Oberflächenqualität und die Details der Verarbeitung sind ebenso wichtig wie die Reparatur selbst. Eine gute Karosserie- und Lackarbeit ist eine, die man nicht sieht.
+fr: Pour nous, une réparation ne s’arrête pas à la disparition du dommage. L’accord de la teinte avec la couleur existante du véhicule, la régularité des lignes de caisse, la qualité de surface et les détails de finition comptent autant que la réparation elle-même. Un bon travail de carrosserie et de peinture est un travail qui ne se voit pas.
+#cb35992d
+en: Our bodywork and paint services
+sv: Våra plåt- och lacktjänster
+de: Unsere Karosserie- und Lackleistungen
+fr: Nos prestations de carrosserie et peinture
+#f573e92e
+en: <1>Car body repair:</1> We repair body deformation caused by impacts, scrapes and accidents using methods suited to the car’s structure.
+sv: <1>Plåtreparation:</1> Vi reparerar karossdeformationer efter krock, skrapning och olycka med metoder som passar bilens konstruktion.
+de: <1>Karosserieinstandsetzung:</1> Verformungen durch Aufprall, Streifen und Unfälle setzen wir mit Verfahren instand, die zur Fahrzeugstruktur passen.
+fr: <1>Réparation de carrosserie :</1> nous réparons les déformations dues aux chocs, frottements et accidents avec des méthodes adaptées à la structure du véhicule.
+#53d675ad
+en: <1>Car painting:</1> In paintwork we put colour match, surface preparation and application quality first.
+sv: <1>Billackering:</1> Vid lackering sätter vi färgmatchning, förarbete och kvalitet i appliceringen främst.
+de: <1>Fahrzeuglackierung:</1> Beim Lackieren stehen Farbtongenauigkeit, Untergrundvorbereitung und Verarbeitungsqualität im Vordergrund.
+fr: <1>Peinture automobile :</1> nous privilégions l’accord des teintes, la préparation des surfaces et la qualité d’application.
+#4091e356
+en: <1>Spot and panel painting:</1> For localised damage, we apply paint solutions designed to preserve the integrity of the car’s existing paintwork.
+sv: <1>Punkt- och dellackering:</1> Vid lokala skador använder vi lacklösningar som bevarar helheten i bilens befintliga lack.
+de: <1>Spot- und Teillackierung:</1> Bei örtlichen Schäden setzen wir Lacklösungen ein, die das vorhandene Lackbild des Fahrzeugs erhalten.
+fr: <1>Peinture localisée et par élément :</1> pour les dommages localisés, nous appliquons des solutions qui préservent l’homogénéité de la peinture existante.
+#34d91b1a
+en: <1>Full respray:</1> For cars whose paint needs extensive renewal, we carry out the preparation, application and final inspection stages.
+sv: <1>Hellackering:</1> För bilar vars lack behöver förnyas helt sköter vi förarbete, lackering och slutkontroll.
+de: <1>Ganzlackierung:</1> Bei Fahrzeugen, deren Lack umfassend erneuert werden muss, übernehmen wir Vorbereitung, Lackierung und Endkontrolle.
+fr: <1>Peinture complète :</1> pour les véhicules dont la peinture doit être entièrement refaite, nous assurons la préparation, l’application et le contrôle final.
+#54da0eac
+en: <1>Dent removal:</1> We remove dents and surface deformation in the bodywork using methods suited to the damage.
+sv: <1>Bucklor:</1> Vi åtgärdar bucklor och ytdeformationer i karossen med metoder som passar skadan.
+de: <1>Dellenentfernung:</1> Dellen und Oberflächenverformungen der Karosserie beseitigen wir mit Verfahren, die zum Schadenbild passen.
+fr: <1>Débosselage :</1> nous éliminons les bosses et déformations de surface avec des méthodes adaptées au dommage.
+#9914dcf5
+en: How we work
+sv: Så arbetar vi
+de: So arbeiten wir
+fr: Notre façon de travailler
+#34ec507d
+en: For us, trust, quality of workmanship and customer satisfaction cannot be separated.
+sv: För oss hör förtroende, hantverkskvalitet och nöjda kunder ihop.
+de: Für uns gehören Vertrauen, handwerkliche Qualität und Kundenzufriedenheit untrennbar zusammen.
+fr: Pour nous, confiance, qualité d’exécution et satisfaction du client sont indissociables.
+#39a842f4
+en: We assess each car individually according to its damage.
+sv: Vi bedömer varje bil för sig utifrån skadan.
+de: Wir beurteilen jedes Fahrzeug einzeln nach seinem Schadenbild.
+fr: Nous évaluons chaque véhicule individuellement selon ses dommages.
+#167e9359
+en: We choose the repair method according to what the car needs.
+sv: Vi väljer reparationsmetod efter bilens behov.
+de: Wir legen das Reparaturverfahren nach dem Bedarf des Fahrzeugs fest.
+fr: Nous choisissons la méthode de réparation selon les besoins du véhicule.
+#c73fa74c
+en: We pay close attention to paint and colour match.
+sv: Vi lägger vikt vid lack och färgmatchning.
+de: Wir legen Wert auf Lack und Farbtongenauigkeit.
+fr: Nous attachons de l’importance à la peinture et à l’accord des teintes.
+#97336d5d
+en: We work in detail on body and panel alignment.
+sv: Vi arbetar noggrant med passform för kaross och delar.
+de: Wir arbeiten detailgenau an der Ausrichtung von Karosserie und Teilen.
+fr: Nous soignons l’alignement de la carrosserie et des éléments.
+#3295a7d0
+en: We keep you informed about the insurance claim process.
+sv: Vi informerar dig om försäkringsprocessen.
+de: Wir informieren Sie über den Ablauf bei Versicherungsschäden.
+fr: Nous vous informons sur le déroulement des sinistres auprès de l’assurance.
+#2661a5be
+en: After the repair we check workmanship and appearance carefully.
+sv: Efter reparationen kontrollerar vi utförande och utseende noga.
+de: Nach der Reparatur prüfen wir Verarbeitung und Erscheinungsbild sorgfältig.
+fr: Après la réparation, nous contrôlons avec soin l’exécution et l’aspect.
+#5c99df17
+en: Questions about bodywork and paint
+sv: Frågor om plåt och lack
+de: Fragen zu Karosserie und Lack
+fr: Questions sur la carrosserie et la peinture
+#cb0d9598
+en: Will there be a colour difference after body and paint work?
+sv: Blir det någon färgskillnad efter plåt- och lackarbete?
+de: Entsteht bei Karosserie- und Lackarbeiten ein Farbunterschied?
+fr: Y aura-t-il une différence de teinte après des travaux de carrosserie et peinture ?
+#3c3a0956
+en: Colour difference depends on the car’s colour code, the condition of the existing paint and the application technique. With accurate colour matching and careful application, we keep that difference to a minimum.
+sv: Färgskillnaden beror på bilens färgkod, den befintliga lackens skick och appliceringstekniken. Med rätt färgmatchning och noggrann applicering gör vi skillnaden så liten som möjligt.
+de: Ein Farbunterschied hängt vom Farbcode des Fahrzeugs, vom Zustand des vorhandenen Lacks und von der Lackiertechnik ab. Mit genauer Farbtonabstimmung und sorgfältiger Verarbeitung halten wir ihn so gering wie möglich.
+fr: La différence de teinte dépend du code couleur du véhicule, de l’état de la peinture existante et de la technique d’application. Grâce à un contretypage précis et à une application soignée, nous la réduisons au minimum.
+#e4122988
+en: Can the repair be done under insurance?
+sv: Kan reparationen göras via försäkringen?
+de: Kann die Reparatur über die Versicherung laufen?
+fr: La réparation peut-elle être prise en charge par l’assurance ?
+#66230433
+en: Yes, we carry out repairs covered by comprehensive (kasko) and traffic insurance. The process follows the terms of the insurer and the policy concerned. Details: <1>Insurance damage repair</1>.
+sv: Ja, vi utför reparationer som täcks av helförsäkring (kasko) och trafikförsäkring. Processen följer villkoren hos det aktuella försäkringsbolaget och i försäkringen. Läs mer: <1>Reparation av försäkringsskador</1>.
+de: Ja, wir führen Reparaturen im Rahmen der Kasko- und Haftpflichtversicherung aus. Der Ablauf richtet sich nach den Bedingungen der jeweiligen Versicherung und Police. Details: <1>Reparatur von Versicherungsschäden</1>.
+fr: Oui, nous réalisons les réparations couvertes par l’assurance tous risques (kasko) et par l’assurance obligatoire. La procédure suit les conditions de l’assureur et de la police concernés. En savoir plus : <1>Réparation des sinistres assurés</1>.
+#039a2fcb
+en: You can send a photo of the damage on WhatsApp to +90 533 765 33 78, or call us.
+sv: Du kan skicka ett foto av skadan via WhatsApp till +90 533 765 33 78 eller ringa oss.
+de: Sie können uns ein Foto des Schadens per WhatsApp an +90 533 765 33 78 schicken oder uns anrufen.
+fr: Vous pouvez envoyer une photo du dommage par WhatsApp au +90 533 765 33 78 ou nous appeler.
+#b8e65b4e
+en: Let us assess the damage to your car together, decide what needs to be done and keep you informed about the repair. Workmanship that values your car, service you can trust.
+sv: Låt oss tillsammans bedöma skadan på din bil, fastställa vad som behöver göras och informera dig om reparationen. Hantverk som värdesätter din bil, service att lita på.
+de: Lassen Sie uns den Schaden an Ihrem Fahrzeug gemeinsam beurteilen, die nötigen Arbeiten festlegen und Sie über den Reparaturablauf informieren. Handwerk, das Ihr Fahrzeug wertschätzt, Service, dem Sie vertrauen können.
+fr: Évaluons ensemble les dommages de votre voiture, définissons les travaux nécessaires et tenons-vous informé du déroulement de la réparation. Un savoir-faire qui respecte votre voiture, un service digne de confiance.
+#97bb30f0
+en: Book bodywork and paint on WhatsApp
+sv: Boka plåt och lack via WhatsApp
+de: Termin für Karosserie und Lack per WhatsApp
+fr: Rendez-vous carrosserie et peinture par WhatsApp
+#84999660
+en: The glossy bonnet and windscreen of a burgundy Volvo C70.
+sv: Den blanka motorhuven och vindrutan på en vinröd Volvo C70.
+de: Die glänzende Motorhaube und Windschutzscheibe eines bordeauxroten Volvo C70.
+fr: Le capot brillant et le pare-brise d’une Volvo C70 bordeaux.
+#6dcafa3a
+en: A technician working with a spray gun in the engine bay.
+sv: En tekniker arbetar med sprutpistol i motorrummet.
+de: Ein Mitarbeiter arbeitet mit einer Sprühpistole im Motorraum.
+fr: Un technicien travaille au pistolet dans le compartiment moteur.
+#eef160b2
+en: A technician applying protective film to a white car.
+sv: En tekniker monterar skyddsfilm på en vit bil.
+de: Ein Mitarbeiter bringt Schutzfolie an einem weißen Auto an.
+fr: Un technicien pose un film de protection sur une voiture blanche.
+#f3ca78b9
+en: A technician applying clear protection film to the front wing of a white car.
+sv: En tekniker monterar genomskinlig skyddsfilm på framskärmen till en vit bil.
+de: Ein Mitarbeiter bringt transparente Schutzfolie am vorderen Kotflügel eines weißen Autos an.
+fr: Un technicien pose un film de protection transparent sur l’aile avant d’une voiture blanche.
+#50947678
+en: A gloved hand cleaning the engine bay with a spray gun.
+sv: En handskbeklädd hand rengör motorrummet med sprutpistol.
+de: Eine Hand im Handschuh reinigt den Motorraum mit einer Sprühpistole.
+fr: Une main gantée nettoie le compartiment moteur au pistolet.
+#e9fb2640
+en: Detailing: polishing, ceramic coating and PPF
+sv: Bilvård: polering, keramisk behandling och PPF
+de: Fahrzeugaufbereitung: Politur, Keramikversiegelung und PPF
+fr: Esthétique auto : polissage, traitement céramique et film PPF
+#b8bbeb89
+en: We renew and protect your car’s paint with three treatments: machine polishing, ceramic coating and PPF. Detailing is a separate, paid service; the interior and exterior wash we give every car that comes in for work is not part of it.
+sv: Vi fräschar upp och skyddar bilens lack med tre behandlingar: polering, keramisk behandling och PPF. Bilvård är en separat tjänst mot avgift; den in- och utvändiga tvätt som alla bilar får hos oss ingår inte i den.
+de: Wir frischen den Lack Ihres Fahrzeugs mit drei Behandlungen auf und schützen ihn: Politur, Keramikversiegelung und PPF. Die Fahrzeugaufbereitung ist eine eigene, kostenpflichtige Leistung; die Innen- und Außenwäsche, die jedes Fahrzeug in unserer Werkstatt erhält, gehört nicht dazu.
+fr: Nous rénovons et protégeons la peinture de votre voiture par trois prestations : polissage, traitement céramique et film PPF. L’esthétique auto est un service distinct et payant ; le lavage intérieur et extérieur offert à chaque voiture qui entre à l’atelier n’en fait pas partie.
+#4616e56d
+en: When the paint has gone dull or scratches and wash marks have become visible (polishing)
+sv: När lacken har blivit matt eller repor och tvättrepor syns tydligt (polering)
+de: Wenn der Lack matt geworden ist oder Kratzer und Waschspuren sichtbar werden (Politur)
+fr: Lorsque la peinture s’est ternie ou que rayures et traces de lavage deviennent visibles (polissage)
+#03a6ff38
+en: When you want a water-repellent protective layer on the paint (ceramic coating)
+sv: När du vill ha ett vattenavvisande skyddslager på lacken (keramisk behandling)
+de: Wenn Sie eine wasserabweisende Schutzschicht auf dem Lack möchten (Keramikversiegelung)
+fr: Lorsque vous souhaitez une couche protectrice hydrophobe sur la peinture (traitement céramique)
+#8bd4be14
+en: When you want to protect the paint against stone chips and road debris (PPF)
+sv: När du vill skydda lacken mot stenskott och slag från vägen (PPF)
+de: Wenn Sie den Lack vor Steinschlag und Straßenschäden schützen möchten (PPF)
+fr: Lorsque vous voulez protéger la peinture des gravillons et des impacts de la route (film PPF)
+#29afdaf6
+en: Ceramic coating
+sv: Keramisk behandling
+de: Keramikversiegelung
+fr: Traitement céramique
+#6aa5cdae
+en: PPF (gloss or matt)
+sv: PPF (blank eller matt)
+de: PPF (glänzend oder matt)
+fr: Film PPF (brillant ou mat)
+#8a74763b
+en: Polishing and paint protection: 2 working days
+sv: Polering och lackskydd: 2 arbetsdagar
+de: Politur und Lackschutz: 2 Werktage
+fr: Polissage et protection de la peinture : 2 jours ouvrés
+#cefb33bc
+en: Ceramic coating: 2 working days
+sv: Keramisk behandling: 2 arbetsdagar
+de: Keramikversiegelung: 2 Werktage
+fr: Traitement céramique : 2 jours ouvrés
+#50cdf68c
+en: PPF: 4 working days
+sv: PPF: 4 arbetsdagar
+de: PPF: 4 Werktage
+fr: Film PPF : 4 jours ouvrés
+#b19967fe
+en: Machine polishing
+sv: Polering
+de: Politur
+fr: Polissage
+#d977be18
+en: Polishing and paint protection are done in two stages. First we use compound to remove hairline scratches, bird droppings and limescale marks. Then we protect the paint against the sun’s rays; at this stage we use Würth’s top-grade paint protection products.
+sv: Polering och lackskydd görs i två steg. Först tar vi bort hårfina repor, fågelspillning och kalkfläckar med polermedel. Sedan skyddar vi lacken mot solens strålar; i det steget använder vi Würths lackskyddsprodukter av högsta klass.
+de: Politur und Lackschutz erfolgen in zwei Schritten. Zuerst beseitigen wir mit Schleifpolitur Haarkratzer, Vogelkot und Kalkflecken. Danach schützen wir den Lack vor Sonneneinstrahlung; dabei verwenden wir hochwertige Lackschutzprodukte von Würth.
+fr: Le polissage et la protection de la peinture se font en deux étapes. Nous éliminons d’abord au polish les microrayures, les fientes d’oiseaux et les taches de calcaire. Nous protégeons ensuite la peinture contre les rayons du soleil ; à cette étape, nous utilisons les produits de protection haut de gamme de Würth.
+#2ff324d3
+en: Machine polishing is a paint correction process that removes paint flaws on the car’s exterior and brings back the gloss and depth of the paint.
+sv: Polering är en lackkorrigering som tar bort defekter i bilens yttre lack och återställer lackens glans och lyster.
+de: Die Politur ist eine Lackkorrektur, die Lackfehler an der Außenhaut des Fahrzeugs beseitigt und Glanz und Farbtiefe des Lacks wieder zum Vorschein bringt.
+fr: Le polissage est une correction de peinture qui élimine les défauts de la surface extérieure du véhicule et redonne à la peinture son brillant et son éclat.
+#da056882
+en: The following flaws that develop in paint over time can be removed or noticeably reduced with the right products and equipment, taking paint thickness and the condition of the clear coat into account:
+sv: Följande defekter som uppstår i lacken med tiden kan tas bort eller minskas märkbart med rätt produkter och utrustning, med hänsyn till lacktjocklek och klarlackens skick:
+de: Folgende Lackfehler, die mit der Zeit entstehen, lassen sich mit den richtigen Produkten und Geräten unter Berücksichtigung von Lackschichtdicke und Klarlackzustand beseitigen oder deutlich verringern:
+fr: Les défauts suivants, qui apparaissent avec le temps, peuvent être éliminés ou nettement atténués avec les bons produits et équipements, en tenant compte de l’épaisseur de la peinture et de l’état du vernis :
+#6692a386
+en: Hairline scratches and wash marks
+sv: Hårfina repor och tvättrepor
+de: Haarkratzer und Waschspuren
+fr: Microrayures et traces de lavage
+#ec60d315
+en: Dulling caused by the sun
+sv: Mattning orsakad av solen
+de: Durch Sonne matt gewordene Stellen
+fr: Ternissements dus au soleil
+#347bac4d
+en: Oxidation and fading of the paint surface
+sv: Oxidation och blekt lackyta
+de: Oxidation und verblasste Lackoberfläche
+fr: Oxydation et décoloration de la surface
+#c725f4ff
+en: Swirl marks and holograms
+sv: Swirls och hologram
+de: Swirls und Hologramme
+fr: Micro-tourbillons et hologrammes
+#58173c68
+en: Minor surface flaws
+sv: Lättare ytdefekter
+de: Leichte Oberflächenfehler
+fr: Légers défauts de surface
+#0797814f
+en: The benefits of polishing
+sv: Fördelar med polering
+de: Vorteile der Politur
+fr: Les avantages du polissage
+#f0a9fbd1
+en: Reduces the visibility of flaws in the paint surface.
+sv: Gör defekter i lackytan mindre synliga.
+de: Macht Fehler in der Lackoberfläche weniger sichtbar.
+fr: Atténue la visibilité des défauts de surface.
+#f7e9a6a7
+en: Makes the paint look deeper and more vivid.
+sv: Ger lacken ett djupare och mer levande utseende.
+de: Lässt den Lack tiefer und lebendiger wirken.
+fr: Donne à la peinture un aspect plus profond et plus éclatant.
+#dd8dcca4
+en: Adds gloss and a mirror finish.
+sv: Ger glans och spegeleffekt.
+de: Verleiht Glanz und Spiegeleffekt.
+fr: Apporte brillance et effet miroir.
+#08724233
+en: Brings out the colour’s original look.
+sv: Lyfter fram färgens ursprungliga utseende.
+de: Bringt den ursprünglichen Farbton wieder hervor.
+fr: Révèle l’aspect d’origine de la teinte.
+#8f396d51
+en: Prepares a smoother base for paint protection treatments.
+sv: Ger ett jämnare underlag för lackskyddsbehandlingar.
+de: Schafft einen gleichmäßigeren Untergrund für Lackschutzbehandlungen.
+fr: Prépare un support plus régulier pour les traitements de protection.
+#b4bbc119
+en: Ceramic coating is a treatment in which special coating products applied to the car’s paint form a durable, water-repellent protective layer on the surface.
+sv: Keramisk behandling innebär att särskilda produkter appliceras på bilens lack och bildar ett slitstarkt, vattenavvisande skyddslager på ytan.
+de: Bei der Keramikversiegelung bilden spezielle Beschichtungsprodukte auf dem Fahrzeuglack eine widerstandsfähige, wasserabweisende Schutzschicht.
+fr: Le traitement céramique consiste à appliquer sur la peinture des produits spécifiques qui forment en surface une couche protectrice durable et hydrophobe.
+#f1092ef6
+en: Main advantages:
+sv: De främsta fördelarna:
+de: Die wichtigsten Vorteile:
+fr: Principaux avantages :
+#f7e84360
+en: Gives strong water repellency (hydrophobic effect).
+sv: Ger kraftig vattenavvisning (hydrofob effekt).
+de: Sorgt für starke Wasserabweisung (hydrophober Effekt).
+fr: Assure une forte déperlance (effet hydrophobe).
+#35f28d74
+en: Makes it harder for dirt to stick to the surface.
+sv: Gör det svårare för smuts att fästa på ytan.
+de: Erschwert das Anhaften von Schmutz auf der Oberfläche.
+fr: Rend l’adhérence de la saleté plus difficile.
+#0637bfcd
+en: Makes the car easier to wash and clean.
+sv: Gör bilen lättare att tvätta och hålla ren.
+de: Erleichtert Waschen und Reinigen des Fahrzeugs.
+fr: Facilite le lavage et le nettoyage du véhicule.
+#c320da97
+en: Enhances the gloss and depth of the paint.
+sv: Framhäver lackens glans och djup.
+de: Unterstützt Glanz und Tiefe des Lacks.
+fr: Renforce la brillance et la profondeur de la peinture.
+#aec50e88
+en: Protects against UV rays and environmental effects, depending on the product’s properties.
+sv: Skyddar mot UV-strålning och miljöpåverkan, beroende på produktens egenskaper.
+de: Schützt je nach Produkteigenschaften vor UV-Strahlung und Umwelteinflüssen.
+fr: Protège des UV et des agressions de l’environnement, selon les caractéristiques du produit.
+#c6b57064
+en: Helps the paint look better cared for.
+sv: Bidrar till att lacken ser mer välvårdad ut.
+de: Lässt den Lack gepflegter aussehen.
+fr: Aide la peinture à paraître mieux entretenue.
+#a4032bb6
+en: <1>Important:</1> Ceramic coating does not make a car scratch-proof. Stone chips, deep scratches and physical impacts call for other protection such as PPF.
+sv: <1>Viktigt:</1> Keramisk behandling gör inte bilen repfri. För stenskott, djupa repor och fysiska slag krävs andra skydd, till exempel PPF.
+de: <1>Wichtig:</1> Eine Keramikversiegelung macht das Fahrzeug nicht kratzfest. Gegen Steinschlag, tiefe Kratzer und mechanische Einwirkungen sind andere Schutzlösungen wie PPF nötig.
+fr: <1>Important :</1> le traitement céramique ne rend pas le véhicule inrayable. Contre les gravillons, les rayures profondes et les chocs, d’autres protections comme le film PPF sont nécessaires.
+#256d0aec
+en: PPF (paint protection film)
+sv: PPF (lackskyddsfilm)
+de: PPF (Lackschutzfolie)
+fr: Film PPF (film de protection de peinture)
+#e1546987
+en: PPF (Paint Protection Film) is a clear, durable polyurethane film applied to protect the car’s paint from the elements.
+sv: PPF (Paint Protection Film) är en genomskinlig, slitstark skyddsfilm av polyuretan som monteras för att skydda bilens lack mot yttre påverkan.
+de: PPF (Paint Protection Film) ist eine transparente, widerstandsfähige Polyurethan-Schutzfolie, die den Fahrzeuglack vor äußeren Einflüssen schützt.
+fr: Le PPF (Paint Protection Film) est un film de protection en polyuréthane, transparent et résistant, appliqué pour protéger la peinture des agressions extérieures.
+#c0d0c9b2
+en: Advantages of PPF:
+sv: Fördelar med PPF:
+de: Vorteile von PPF:
+fr: Avantages du film PPF :
+#c576ccfa
+en: Protects against stone chips and road debris.
+sv: Skyddar mot stenskott och slag från vägen.
+de: Schützt vor Steinschlag und Straßenschäden.
+fr: Protège des gravillons et des impacts de la route.
+#602c46de
+en: Helps prevent scratches and scuff marks on the paint.
+sv: Hjälper till att förhindra repor och skavmärken i lacken.
+de: Hilft, Kratzer und Scheuerspuren im Lack zu vermeiden.
+fr: Aide à prévenir les rayures et les traces de frottement.
+#9332adde
+en: Forms a barrier against bird droppings, insect residue and environmental effects.
+sv: Bildar en barriär mot fågelspillning, insektsrester och miljöpåverkan.
+de: Bildet eine Barriere gegen Vogelkot, Insektenreste und Umwelteinflüsse.
+fr: Forme une barrière contre les fientes d’oiseaux, les résidus d’insectes et les agressions de l’environnement.
+#249b2bd8
+en: Quality films may have self-healing properties.
+sv: Filmer av hög kvalitet kan ha självläkande egenskaper.
+de: Hochwertige Folien können selbstheilende Eigenschaften haben.
+fr: Les films de qualité peuvent être autocicatrisants.
+#88ea936a
+en: Helps preserve the look of the car’s original paint.
+sv: Hjälper till att bevara originallackens utseende.
+de: Hilft, das Erscheinungsbild des Originallacks zu erhalten.
+fr: Aide à préserver l’aspect de la peinture d’origine.
+#73896cdb
+en: Available in gloss or matt.
+sv: Finns i blankt eller matt utförande.
+de: In glänzend oder matt erhältlich.
+fr: Disponible en finition brillante ou mate.
+#f6bf4536
+en: Message us on WhatsApp about detailing
+sv: Skriv till oss på WhatsApp om bilvård
+de: Per WhatsApp zur Fahrzeugaufbereitung schreiben
+fr: Écrivez-nous sur WhatsApp pour l’esthétique auto
+#465562b0
+en: Two Volvo XC90s in front of the Volan entrance, from behind.
+sv: Två Volvo XC90 framför Volans entré, bakifrån.
+de: Zwei Volvo XC90 vor dem Eingang von Volan, von hinten.
+fr: Deux Volvo XC90 devant l’entrée de Volan, vues de l’arrière.
+#6d5e4de9
+en: A burgundy Volvo C70 convertible with its driver at the wheel.
+sv: En vinröd Volvo C70 cabriolet med föraren bakom ratten.
+de: Ein bordeauxrotes Volvo C70 Cabrio mit seinem Fahrer am Steuer.
+fr: Une Volvo C70 cabriolet bordeaux, son conducteur au volant.
+#47d589f7
+en: A member of staff beside the open door of the burgundy Volvo C70.
+sv: En medarbetare vid den öppna dörren på den vinröda Volvo C70.
+de: Ein Mitarbeiter neben der offenen Tür des bordeauxroten Volvo C70.
+fr: Un employé près de la portière ouverte de la Volvo C70 bordeaux.
+#c8792d6a
+en: Call us or send your location on WhatsApp; we will collect your car from wherever it is, bring it to our workshop and deliver it back to you when the work is done.
+sv: Ring eller skicka din position via WhatsApp; vi hämtar din bil där den står, kör den till verkstaden och lämnar tillbaka den när arbetet är klart.
+de: Rufen Sie an oder senden Sie Ihren Standort per WhatsApp; wir holen Ihr Fahrzeug dort ab, wo es steht, bringen es in unsere Werkstatt und liefern es nach der Arbeit zurück.
+fr: Appelez ou envoyez votre position par WhatsApp ; nous récupérons votre voiture là où elle se trouve, l’amenons à l’atelier et vous la restituons une fois le travail terminé.
+#2ce9ee16
+en: If the car won’t start or won’t move
+sv: Om bilen inte startar eller inte går att köra
+de: Wenn das Fahrzeug nicht anspringt oder nicht fährt
+fr: Si la voiture ne démarre pas ou ne roule pas
+#ce42f263
+en: If a red warning is lit in the dashboard and the car is not safe to drive
+sv: Om en röd varning lyser på instrumentpanelen och det inte är säkert att köra bilen
+de: Wenn im Kombiinstrument eine rote Warnung leuchtet und das Fahren nicht sicher ist
+fr: Si une alerte rouge est allumée au tableau de bord et qu’il n’est pas prudent de rouler
+#d3927fb8
+en: If the car cannot be driven after an accident
+sv: Om bilen inte går att köra efter en olycka
+de: Wenn das Fahrzeug nach einem Unfall nicht fahrbereit ist
+fr: Si la voiture n’est plus en état de rouler après un accident
+#7c858b25
+en: If you don’t have time to bring the car in
+sv: Om du inte har tid att köra bilen till verkstaden
+de: Wenn Sie keine Zeit haben, das Fahrzeug in die Werkstatt zu bringen
+fr: Si vous n’avez pas le temps d’amener la voiture à l’atelier
+#ff6b6b51
+en: Collection of the car by tow truck from wherever it is
+sv: Hämtning av bilen med bärgningsbil där den står
+de: Abholung des Fahrzeugs per Abschleppwagen an seinem Standort
+fr: Enlèvement du véhicule par dépanneuse là où il se trouve
+#5f22805e
+en: Delivery to the workshop
+sv: Transport till verkstaden
+de: Transport in die Werkstatt
+fr: Acheminement jusqu’à l’atelier
+#6efdb11f
+en: Return when the work is done
+sv: Återlämning när arbetet är klart
+de: Rückgabe nach Abschluss der Arbeit
+fr: Restitution une fois le travail terminé
+#8439a2a1
+en: Message us on WhatsApp for a tow truck
+sv: Skriv till oss på WhatsApp för bärgning
+de: Per WhatsApp den Abschleppwagen anfordern
+fr: Écrivez-nous sur WhatsApp pour un dépannage
+#306a3f18
+en: Frequently asked questions
+sv: Vanliga frågor
+de: Häufige Fragen
+fr: Questions fréquentes
+#cb5cb8d9
+en: Which makes of car do you look after?
+sv: Vilka bilmärken tar ni hand om?
+de: Welche Fahrzeugmarken betreuen Sie?
+fr: Quelles marques prenez-vous en charge ?
+#4848a733
+en: We stand out for our expertise in Volvo first and foremost, and in Mercedes-Benz and Volkswagen. We serve cars of every make and model.
+sv: Vi utmärker oss genom vår specialistkunskap om framför allt Volvo, men även Mercedes-Benz och Volkswagen. Vi tar emot bilar av alla märken och modeller.
+de: Wir zeichnen uns vor allem durch unsere Erfahrung mit Volvo sowie mit Mercedes-Benz und Volkswagen aus. Wir betreuen Fahrzeuge aller Marken und Modelle.
+fr: Nous nous distinguons par notre expertise Volvo avant tout, ainsi que Mercedes-Benz et Volkswagen. Nous prenons en charge les véhicules de toutes marques et de tous modèles.
+#01b5af10
+en: Is Volan Otomotiv an authorised dealer workshop?
+sv: Är Volan Otomotiv en auktoriserad märkesverkstad?
+de: Ist Volan Otomotiv eine Vertragswerkstatt?
+fr: Volan Otomotiv est-il un réparateur agréé ?
+#1e129b7a
+en: No, Volan Otomotiv is an independent workshop. We service your car to authorised-dealer standards; your warranty ending doesn’t mean you have to settle for a lower standard of service.
+sv: Nej, Volan Otomotiv är en fristående verkstad. Vi tar hand om din bil med samma kvalitet som en märkesverkstad; att garantin har gått ut betyder inte att du behöver nöja dig med sämre service.
+de: Nein, Volan Otomotiv ist eine freie (unabhängige) Werkstatt. Wir betreuen Ihr Fahrzeug in Vertragswerkstatt-Qualität; nur weil Ihre Garantie abgelaufen ist, müssen Sie bei der Servicequalität keine Abstriche machen.
+fr: Non, Volan Otomotiv est un garage indépendant. Nous entretenons votre voiture avec la qualité d’un concessionnaire agréé ; la fin de votre garantie ne vous oblige pas à renoncer à la qualité de service.
+#f60a885a
+en: To book, you can call +90 533 765 33 78 or message the same number on WhatsApp. We are open Monday to Saturday, 08:30–18:00.
+sv: För att boka tid kan du ringa +90 533 765 33 78 eller skriva till samma nummer på WhatsApp. Vi har öppet måndag till lördag 08:30–18:00.
+de: Für einen Termin können Sie +90 533 765 33 78 anrufen oder an dieselbe Nummer per WhatsApp schreiben. Wir sind Montag bis Samstag von 08:30 bis 18:00 Uhr für Sie da.
+fr: Pour un rendez-vous, vous pouvez appeler le +90 533 765 33 78 ou écrire à ce même numéro sur WhatsApp. Nous sommes ouverts du lundi au samedi, de 08:30 à 18:00.
+#6136e24f
+en: How do I find out the price?
+sv: Hur får jag veta priset?
+de: Wie erfahre ich den Preis?
+fr: Comment connaître le prix ?
+#7a9fa00e
+en: The price is set once your car has been inspected. For a quote, you can call us or message us on WhatsApp.
+sv: Priset fastställs när din bil har undersökts. För en offert kan du ringa oss eller skriva på WhatsApp.
+de: Der Preis wird festgelegt, nachdem Ihr Fahrzeug geprüft wurde. Für ein Angebot können Sie uns anrufen oder per WhatsApp schreiben.
+fr: Le prix est établi après examen de votre voiture. Pour un devis, vous pouvez nous appeler ou nous écrire sur WhatsApp.
+#eacea011
+en: How long does a scheduled service take?
+sv: Hur lång tid tar en service?
+de: Wie lange dauert eine Inspektion?
+fr: Combien de temps dure un entretien périodique ?
+#1042cc88
+en: It takes no more than 3 hours. In that time your car is serviced, washed inside and out, and handed back to you.
+sv: Den tar högst 3 timmar. Under den tiden servas bilen, tvättas in- och utvändigt och lämnas tillbaka till dig.
+de: Sie dauert höchstens 3 Stunden. In dieser Zeit wird Ihr Fahrzeug gewartet, innen und außen gewaschen und Ihnen übergeben.
+fr: 3 heures au maximum. Pendant ce temps, votre voiture est entretenue, lavée intérieur et extérieur, puis vous est restituée.
+#729e9fd5
+en: How long does polishing take?
+sv: Hur lång tid tar en polering?
+de: Wie lange dauert eine Politur?
+fr: Combien de temps dure un polissage ?
+#f975bb51
+en: Polishing and paint protection take 2 working days. Ceramic coating takes 2 working days and PPF takes 4 working days.
+sv: Polering och lackskydd tar 2 arbetsdagar. Keramisk behandling tar 2 arbetsdagar och PPF 4 arbetsdagar.
+de: Politur und Lackschutz dauern 2 Werktage. Die Keramikversiegelung dauert 2 Werktage, PPF 4 Werktage.
+fr: Le polissage avec protection de la peinture prend 2 jours ouvrés. Le traitement céramique prend 2 jours ouvrés et le film PPF 4 jours ouvrés.
+#0dfa3067
+en: What is the difference between ceramic coating and PPF?
+sv: Vad är skillnaden mellan keramisk behandling och PPF?
+de: Was ist der Unterschied zwischen Keramikversiegelung und PPF?
+fr: Quelle est la différence entre traitement céramique et film PPF ?
+#3ce1569a
+en: Ceramic coating forms a water-repellent, glossy protective layer on the paint surface, but it does not make the car scratch-proof. Protection against stone chips, deep scratches and impacts requires PPF.
+sv: Keramisk behandling bildar ett vattenavvisande, blankt skyddslager på lackytan, men gör inte bilen repfri. För skydd mot stenskott, djupa repor och slag krävs PPF.
+de: Die Keramikversiegelung bildet auf der Lackoberfläche eine wasserabweisende, glänzende Schutzschicht, macht das Fahrzeug aber nicht kratzfest. Für den Schutz vor Steinschlag, tiefen Kratzern und Stößen ist PPF nötig.
+fr: Le traitement céramique forme sur la peinture une couche protectrice hydrophobe et brillante, mais ne rend pas le véhicule inrayable. Pour une protection contre les gravillons, les rayures profondes et les chocs, il faut un film PPF.
+#a6cf5965
+en: The front of the Volan building: the oval Volan Premium Car Service sign, the words “Since 1954” and two Volvo XC90s in front.
+sv: Volan-byggnadens fasad: den ovala skylten Volan Premium Car Service, texten ”Since 1954” och två Volvo XC90 framför.
+de: Die Fassade des Volan-Gebäudes: das ovale Schild Volan Premium Car Service, der Schriftzug „Since 1954“ und davor zwei Volvo XC90.
+fr: La façade du bâtiment Volan : l’enseigne ovale Volan Premium Car Service, l’inscription « Since 1954 » et, devant, deux Volvo XC90.
+#b8d1856d
+en: Appointments and contact
+sv: Tidsbokning och kontakt
+de: Termin und Kontakt
+fr: Rendez-vous et contact
+#45a4d531
+en: To book, message us on WhatsApp or call. Just tell us your car’s make and model and what the problem is.
+sv: För att boka tid, skriv på WhatsApp eller ring. Det räcker att du anger bilens märke, modell och vad du har problem med.
+de: Für einen Termin schreiben Sie uns per WhatsApp oder rufen Sie an. Es genügt, Marke, Modell und Ihr Anliegen zu nennen.
+fr: Pour un rendez-vous, écrivez-nous sur WhatsApp ou appelez. Il suffit d’indiquer la marque et le modèle de votre voiture ainsi que le problème rencontré.
+#99e40cc1
+en: Bahçekapı Mah. 2547. Sokak No:3<1/>Şaşmaz Oto Sanayi Sitesi<2/>Etimesgut / Ankara, Türkiye
+sv: Bahçekapı Mah. 2547. Sokak No:3<1/>Şaşmaz Oto Sanayi Sitesi<2/>Etimesgut / Ankara, Turkiet
+de: Bahçekapı Mah. 2547. Sokak No:3<1/>Şaşmaz Oto Sanayi Sitesi<2/>Etimesgut / Ankara, Türkei
+fr: Bahçekapı Mah. 2547. Sokak No:3<1/>Şaşmaz Oto Sanayi Sitesi<2/>Etimesgut / Ankara, Turquie
+#7d9d120f
+en: <1>+90 533 765 33 78</1> (also our WhatsApp number)<2/><3>+90 312 278 69 90</3>
+sv: <1>+90 533 765 33 78</1> (även vårt WhatsApp-nummer)<2/><3>+90 312 278 69 90</3>
+de: <1>+90 533 765 33 78</1> (auch unsere WhatsApp-Nummer)<2/><3>+90 312 278 69 90</3>
+fr: <1>+90 533 765 33 78</1> (également notre numéro WhatsApp)<2/><3>+90 312 278 69 90</3>
+#270a0b50
+en: Monday to Saturday <1>08:30–18:00</1><2/>Closed on Sundays
+sv: Måndag till lördag <1>08:30–18:00</1><2/>Söndagar stängt
+de: Montag bis Samstag <1>08:30–18:00</1><2/>Sonntag geschlossen
+fr: Du lundi au samedi <1>08:30–18:00</1><2/>Fermé le dimanche
+#df8d1f55
+en: © 2026 Volan Otomotiv · Independent car service in Ankara
+sv: © 2026 Volan Otomotiv · Fristående bilverkstad i Ankara
+de: © 2026 Volan Otomotiv · Freie Kfz-Werkstatt in Ankara
+fr: © 2026 Volan Otomotiv · Garage automobile indépendant à Ankara
+#9e6ecd59
+en: Close
+sv: Stäng
+de: Schließen
+fr: Fermer
+#3beced0e
+en: About us: independent car service in Ankara since 1954 · Volan Otomotiv
+sv: Om oss: fristående bilverkstad i Ankara sedan 1954 · Volan Otomotiv
+de: Über uns: freie Werkstatt in Ankara seit 1954 · Volan Otomotiv
+fr: À propos : garage indépendant à Ankara depuis 1954 · Volan Otomotiv
+#c46ba60d
+en: Servicing and repairs to authorised-dealer standards for your out-of-warranty Volvo, Mercedes-Benz or Volkswagen. A 1,800 m² facility and a team of 25; in Ankara since 1954.
+sv: Service och reparation med märkesverkstadskvalitet för din Volvo, Mercedes-Benz eller Volkswagen när garantin har gått ut. 1 800 m² anläggning, 25 medarbetare; i Ankara sedan 1954.
+de: Wartung und Reparatur in Vertragswerkstatt-Qualität für Ihren Volvo, Mercedes-Benz oder Volkswagen nach Ablauf der Garantie. 1.800 m² Betriebsfläche, 25 Mitarbeiter; seit 1954 in Ankara.
+fr: Entretien et réparation avec la qualité d’un concessionnaire agréé pour votre Volvo, Mercedes-Benz ou Volkswagen hors garantie. 1 800 m² d’installations, une équipe de 25 personnes ; à Ankara depuis 1954.
+#39125357
+en: Our strength comes from our experience, our quality from our principles.
+sv: Vår styrka kommer från vår erfarenhet, vår kvalitet från våra principer.
+de: Unsere Stärke kommt aus unserer Erfahrung, unsere Qualität aus unseren Grundsätzen.
+fr: Notre force vient de notre expérience, notre qualité de nos principes.
+#b0941e2d
+en: We look after your out-of-warranty Volvo to authorised-dealer standards, and Mercedes-Benz and Volkswagen to the same standard. From servicing to paint, everything your car needs is done in our workshop, under one roof.
+sv: Vi tar hand om din Volvo med märkesverkstadskvalitet när garantin har gått ut, och Mercedes-Benz och Volkswagen med samma standard. Från service till lack görs allt som rör din bil i vår verkstad, under ett tak.
+de: Ihren Volvo betreuen wir nach Ablauf der Garantie in Vertragswerkstatt-Qualität, Mercedes-Benz und Volkswagen nach demselben Standard. Von der Wartung bis zum Lack wird alles rund um Ihr Fahrzeug in unserer Werkstatt erledigt, unter einem Dach.
+fr: Nous entretenons votre Volvo hors garantie avec la qualité d’un concessionnaire agréé, et les Mercedes-Benz et Volkswagen selon le même standard. De l’entretien à la peinture, tout ce qui concerne votre voiture est réalisé dans notre atelier, sous un même toit.
+#91f29ea5
+en: Our heritage
+sv: Vårt arv
+de: Unsere Tradition
+fr: Notre héritage
+#31f009eb
+en: years
+sv: år
+de: Jahre
+fr: ans
+#d587e95f
+en: <1>70+</1> years
+sv: <1>70+</1> år
+de: <1>70+</1> Jahre
+fr: <1>70+</1> ans
+#2063aebb
+en: Since 1954.
+sv: Sedan 1954.
+de: Seit 1954.
+fr: Depuis 1954.
+#a886b65c
+en: 1,800 m²
+sv: 1 800 m²
+de: 1.800 m²
+fr: 1 800 m²
+#ab04230e
+en: Şaşmaz Oto Sanayi Sitesi, Etimesgut / Ankara.
+sv: Şaşmaz Oto Sanayi Sitesi, Etimesgut / Ankara.
+de: Şaşmaz Oto Sanayi Sitesi, Etimesgut / Ankara.
+fr: Şaşmaz Oto Sanayi Sitesi, Etimesgut / Ankara.
+#11d44d1c
+en: Our team
+sv: Vårt team
+de: Unser Team
+fr: Notre équipe
+#3fca554f
+en: people
+sv: personer
+de: Mitarbeiter
+fr: personnes
+#6bb5ffae
+en: 25 people
+sv: 25 personer
+de: 25 Mitarbeiter
+fr: 25 personnes
+#d5862ef2
+en: One address
+sv: En adress
+de: Eine Adresse
+fr: Une seule adresse
+#2190e104
+en: Servicing, repairs, bodywork, paint and insurance work in the same building.
+sv: Service, reparation, plåt, lack och försäkringsärenden i samma byggnad.
+de: Wartung, Reparatur, Karosserie, Lack und Versicherungsabwicklung im selben Gebäude.
+fr: Entretien, réparation, carrosserie, peinture et démarches d’assurance dans le même bâtiment.
+#5443d33e
+en: From the archive, undated: the old workshop with its “Anadolu · Volvo Yetkili” (authorised Volvo) sign, a Volvo tractor unit in front and a man in an overcoat.
+sv: Ur arkivet, odaterad: den gamla verkstaden med skylten ”Anadolu · Volvo Yetkili” (auktoriserad Volvo), en Volvo-dragbil framför och en man i överrock.
+de: Aus dem Archiv, undatiert: die alte Werkstatt mit dem Schild „Anadolu · Volvo Yetkili“ (Volvo-Vertragspartner), davor eine Volvo-Sattelzugmaschine und ein Mann im Mantel.
+fr: Archives, sans date : l’ancien atelier à l’enseigne « Anadolu · Volvo Yetkili » (agréé Volvo), devant lui un tracteur routier Volvo et un homme en manteau.
+#943ecdc0
+en: Four young technicians in Volan jackets standing side by side in the workshop.
+sv: Fyra unga mekaniker i Volan-jackor står sida vid sida i verkstaden.
+de: Vier junge Mechaniker in Volan-Jacken stehen nebeneinander in der Werkstatt.
+fr: Quatre jeunes mécaniciens en veste Volan, côte à côte dans l’atelier.
+#e56f4e39
+en: Two technicians working with a screwdriver under a car on the lift.
+sv: Två mekaniker arbetar med skruvmejsel under en bil på lyften.
+de: Zwei Mechaniker arbeiten mit einem Schraubendreher unter einem Fahrzeug auf der Hebebühne.
+fr: Deux mécaniciens travaillent au tournevis sous une voiture sur le pont.
+#3c20be42
+en: The empty mechanical workshop: blue lifts and the illuminated VOLAN sign on the wall.
+sv: Den tomma mekanikverkstaden: blå lyftar och den upplysta VOLAN-skylten på väggen.
+de: Die leere Mechanikwerkstatt: blaue Hebebühnen und das beleuchtete VOLAN-Schild an der Wand.
+fr: L’atelier mécanique vide : ponts bleus et enseigne lumineuse VOLAN au mur.
+#dbea0222
+en: A technician with the Volan logo on his back working at the wheel of a car on the lift.
+sv: En mekaniker med Volan-loggan på ryggen arbetar vid hjulet på en bil på lyften.
+de: Ein Mechaniker mit dem Volan-Logo auf dem Rücken arbeitet am Rad eines Fahrzeugs auf der Hebebühne.
+fr: Un mécanicien, le logo Volan dans le dos, travaille au niveau de la roue d’une voiture sur le pont.
+#94a222ad
+en: The oval “VOLAN Premium Car Service” sign on the façade, close up.
+sv: Den ovala skylten ”VOLAN Premium Car Service” på fasaden, i närbild.
+de: Das ovale Schild „VOLAN Premium Car Service“ an der Fassade, Nahaufnahme.
+fr: L’enseigne ovale « VOLAN Premium Car Service » de la façade, en gros plan.
+#39b0ef3b
+en: Two technicians looking at a diagnostic device beside a car with its bonnet open.
+sv: Två mekaniker tittar på ett diagnosinstrument vid en bil med öppen motorhuv.
+de: Zwei Mechaniker blicken an einem Fahrzeug mit geöffneter Motorhaube auf ein Diagnosegerät.
+fr: Deux mécaniciens regardent un appareil de diagnostic près d’une voiture au capot ouvert.
+#0e7cccab
+en: Two people side by side in front of a stone wall and a framed portrait.
+sv: Två personer sida vid sida framför en stenvägg och ett inramat porträtt.
+de: Zwei Personen nebeneinander vor einer Steinwand und einem gerahmten Porträt.
+fr: Deux personnes côte à côte devant un mur de pierre et un portrait encadré.
+#0b2c832c
+en: A technician sanding the wing of a white car.
+sv: En tekniker slipar skärmen på en vit bil.
+de: Ein Mitarbeiter schleift den Kotflügel eines weißen Autos.
+fr: Un technicien ponce l’aile d’une voiture blanche.
+#841a4682
+en: A navy-blue Volvo XC90 with its headlights on, in front of the lift in the Volan workshop.
+sv: En mörkblå Volvo XC90 med tända strålkastare framför lyften i Volans verkstad.
+de: Ein dunkelblauer Volvo XC90 mit eingeschalteten Scheinwerfern vor der Hebebühne in der Volan-Werkstatt.
+fr: Une Volvo XC90 bleu marine, phares allumés, devant le pont de l’atelier Volan.
+#2f8242ca
+en: Two technicians leaning into the engine bay of a Volvo.
+sv: Två mekaniker lutar sig över motorrummet i en Volvo.
+de: Zwei Mechaniker beugen sich über den Motorraum eines Volvo.
+fr: Deux mécaniciens penchés sur le compartiment moteur d’une Volvo.
+#1e548e6e
+en: A technician working under a car on the lift smiles at the camera.
+sv: En mekaniker som arbetar under en bil på lyften ler mot kameran.
+de: Ein Mechaniker, der unter einem Fahrzeug auf der Hebebühne arbeitet, lächelt in die Kamera.
+fr: Un mécanicien qui travaille sous une voiture sur le pont sourit à l’objectif.
+#bba93c36
+en: The illuminated VOLAN sign on the workshop wall, from the side.
+sv: Den upplysta VOLAN-skylten på verkstadsväggen, från sidan.
+de: Das beleuchtete VOLAN-Schild an der Werkstattwand, von der Seite.
+fr: L’enseigne lumineuse VOLAN au mur de l’atelier, vue de côté.
+#6b26da26
+en: The Volan building: the oval “VOLAN Premium Car Service” sign, the words “Since 1954” beneath it and the Mechanical 1 workshop.
+sv: Volan-byggnaden: den ovala skylten ”VOLAN Premium Car Service”, texten ”Since 1954” under den och verkstaden Mekanik 1.
+de: Das Volan-Gebäude: das ovale Schild „VOLAN Premium Car Service“, darunter der Schriftzug „Since 1954“ und die Werkstatt Mechanik 1.
+fr: Le bâtiment Volan : l’enseigne ovale « VOLAN Premium Car Service », l’inscription « Since 1954 » en dessous et l’atelier Mécanique 1.
+#c10aaa3c
+en: Three technicians working together over an engine bay.
+sv: Tre mekaniker arbetar tillsammans vid ett motorrum.
+de: Drei Mechaniker arbeiten gemeinsam an einem Motorraum.
+fr: Trois mécaniciens travaillent ensemble sur un compartiment moteur.
+#438745f4
+en: Two technicians working under a car on the lift.
+sv: Två mekaniker arbetar under en bil på lyften.
+de: Zwei Mechaniker arbeiten unter einem Fahrzeug auf der Hebebühne.
+fr: Deux mécaniciens travaillent sous une voiture sur le pont.
+#e07cd490
+en: A young technician looking into the engine bay beside a colleague with his back to the camera.
+sv: En ung mekaniker tittar ner i motorrummet bredvid en kollega med ryggen mot kameran.
+de: Ein junger Mechaniker blickt neben einem Kollegen, der mit dem Rücken zur Kamera steht, in den Motorraum.
+fr: Un jeune mécanicien regarde le compartiment moteur à côté d’un collègue de dos.
+#0b4ffa2d
+en: A technician in glasses doing body work around a car door.
+sv: En plåtslagare med glasögon utför karossarbete runt en bildörr.
+de: Ein Karosseriebauer mit Brille arbeitet am Türbereich eines Fahrzeugs.
+fr: Un carrossier à lunettes travaille autour de la portière d’une voiture.
+#2be56852
+en: The waiting lounge: green armchairs, white tables and a painting on the wall.
+sv: Väntrummet: gröna fåtöljer, vita bord och en tavla på väggen.
+de: Der Wartebereich: grüne Sessel, weiße Tische und ein Bild an der Wand.
+fr: Le salon d’attente : fauteuils verts, tables blanches et un tableau au mur.
+#8fa2598a
+en: Three technicians under a car on the lift.
+sv: Tre mekaniker under en bil på lyften.
+de: Drei Mechaniker unter einem Fahrzeug auf der Hebebühne.
+fr: Trois mécaniciens sous une voiture sur le pont.
+#84ad0754
+en: Four technicians in Volan jackets around the engine of a car with its bonnet open.
+sv: Fyra mekaniker i Volan-jackor vid motorn på en bil med öppen motorhuv.
+de: Vier Mechaniker in Volan-Jacken am Motor eines Fahrzeugs mit geöffneter Motorhaube.
+fr: Quatre mécaniciens en veste Volan autour du moteur d’une voiture au capot ouvert.
+#155babfe
+en: A technician leaning over the engine of a car with its bonnet open.
+sv: En mekaniker arbetar lutad över motorn på en bil med öppen motorhuv.
+de: Ein Mechaniker arbeitet über den Motor eines Fahrzeugs mit geöffneter Motorhaube gebeugt.
+fr: Un mécanicien travaille penché sur le moteur d’une voiture au capot ouvert.
+#527d85f0
+en: A member of staff handing over a glass of tea from behind the counter of the tea kitchen.
+sv: En medarbetare räcker fram ett glas te bakom disken i tepentryt.
+de: Ein Mitarbeiter reicht hinter der Theke der Teeküche ein Glas Tee.
+fr: Un employé tend un verre de thé derrière le comptoir de la cuisine à thé.
+#891ea21a
+en: Pencil drawing: the Volan team standing in front of the entrance; above them the words “Since 1954” and the oval “VOLAN Premium Car Service” sign.
+sv: Blyertsteckning: Volan-teamet står framför entrén; ovanför dem texten ”Since 1954” och den ovala skylten ”VOLAN Premium Car Service”.
+de: Bleistiftzeichnung: Das Volan-Team steht vor dem Eingang; darüber der Schriftzug „Since 1954“ und das ovale Schild „VOLAN Premium Car Service“.
+fr: Dessin au crayon : l’équipe Volan debout devant l’entrée ; au-dessus, l’inscription « Since 1954 » et l’enseigne ovale « VOLAN Premium Car Service ».
+#ba9d03c9
+en: Our quality
+sv: Vår kvalitet
+de: Unsere Qualität
+fr: Notre qualité
+#0b9327d1
+en: Every car that comes through our door goes through the same five steps.
+sv: Varje bil som kommer in genom vår port går igenom samma fem steg.
+de: Jedes Fahrzeug, das durch unser Tor kommt, durchläuft dieselben fünf Schritte.
+fr: Chaque voiture qui franchit notre porte passe par les cinq mêmes étapes.
+#2f69d7cf
+en: Two technicians filling in the checklist beside the car.
+sv: Två mekaniker fyller i checklistan bredvid bilen.
+de: Zwei Mechaniker füllen neben dem Fahrzeug die Checkliste aus.
+fr: Deux mécaniciens remplissent la liste de contrôle à côté de la voiture.
+#d293398f
+en: Every job starts with a diagnosis. Before replacing any part, we find the source of the problem.
+sv: Varje jobb börjar med felsökning. Innan vi byter någon del hittar vi källan till problemet.
+de: Jede Arbeit beginnt mit der Diagnose. Bevor wir ein Teil tauschen, finden wir die Ursache des Problems.
+fr: Chaque intervention commence par un diagnostic. Avant de remplacer une pièce, nous trouvons l’origine du problème.
+#00283f95
+en: The knowledge and discipline of our years as an authorised Volvo workshop are in our workshop today. Your car is looked after by technicians who know its make.
+sv: Kunskapen och disciplinen från åren som auktoriserad Volvoverkstad finns i vår verkstad i dag. Din bil tas om hand av mekaniker som kan märket.
+de: Das Wissen und die Disziplin aus unseren Jahren als Volvo-Vertragswerkstatt sind heute in unserer Werkstatt. Um Ihr Fahrzeug kümmern sich Mechaniker, die die Marke kennen.
+fr: Le savoir et la rigueur de nos années de réparateur agréé Volvo sont aujourd’hui dans notre atelier. Votre voiture est confiée à des mécaniciens qui connaissent sa marque.
+#7eb7cf57
+en: We tell you what we found and what we will do. We start the repair with your approval.
+sv: Vi berättar vad vi har hittat och vad vi kommer att göra. Vi påbörjar reparationen med ditt godkännande.
+de: Wir erklären Ihnen, was wir gefunden haben und was wir tun werden. Mit der Reparatur beginnen wir nach Ihrer Zustimmung.
+fr: Nous vous expliquons ce que nous avons constaté et ce que nous allons faire. Nous commençons la réparation avec votre accord.
+#f1b576fc
+en: Your car is our responsibility. Every car that comes in for work gets an interior and exterior wash, with our compliments.
+sv: Din bil är vårt ansvar. Varje bil som kommer in till verkstaden får en in- och utvändig tvätt, som vi bjuder på.
+de: Ihr Fahrzeug ist unsere Verantwortung. Jedes Fahrzeug, das in die Werkstatt kommt, erhält von uns eine Innen- und Außenwäsche als Geschenk.
+fr: Votre voiture est sous notre responsabilité. Le lavage intérieur et extérieur est offert à chaque voiture qui entre à l’atelier.
+#97d12761
+en: Standing behind our work
+sv: Att stå för vårt arbete
+de: Zu unserer Arbeit stehen
+fr: Répondre de notre travail
+#c15fcb70
+en: A job done once is not done again. We hand your car back leaving no question marks in your mind.
+sv: Ett jobb som är gjort ska inte behöva göras om. Vi lämnar tillbaka din bil utan att du har några frågetecken kvar.
+de: Eine Arbeit, die einmal gemacht ist, wird nicht noch einmal gemacht. Wir übergeben Ihr Fahrzeug, ohne dass bei Ihnen Fragen offenbleiben.
+fr: Un travail fait une fois ne se refait pas. Nous vous rendons votre voiture sans qu’aucune question ne reste en suspens.
+#4e60d145
+en: Everything under one roof
+sv: Allt under ett tak
+de: Alles unter einem Dach
+fr: Tout sous un même toit
+#e3eaedc2
+en: In our 1,800 m² building in Şaşmaz, 25 of us work with 5 lifts. Your car does not go to any other workshop until it is handed back to you.
+sv: I vår byggnad på 1 800 m² i Şaşmaz arbetar vi 25 personer med 5 lyftar. Din bil lämnar inte vår verkstad för någon annan förrän den lämnas tillbaka till dig.
+de: In unserem 1.800 m² großen Gebäude in Şaşmaz arbeiten wir mit 25 Mitarbeitern und 5 Hebebühnen. Bis zur Übergabe an Sie geht Ihr Fahrzeug in keine andere Werkstatt.
+fr: Dans notre bâtiment de 1 800 m² à Şaşmaz, nous sommes 25 à travailler avec 5 ponts. Votre voiture ne part dans aucun autre atelier avant de vous être rendue.
+#e6088fa7
+en: Team
+sv: Team
+de: Team
+fr: Équipe
+#d9090bfd
+en: lifts
+sv: lyftar
+de: Hebebühnen
+fr: ponts
+#5b1e368b
+en: Annual Service
+sv: Årsservice
+de: Jahresinspektion
+fr: Révision annuelle
+#159df47f
+en: Electronic System Repairs
+sv: Reparation av elektroniksystem
+de: Reparatur elektronischer Systeme
+fr: Réparation des systèmes électroniques
+#827fc8a1
+en: Vehicle Diagnostics
+sv: Felsökning
+de: Fahrzeugdiagnose
+fr: Diagnostic du véhicule
+#7b1ba53a
+en: Insurance Claim Repairs
+sv: Reparation av försäkringsskador
+de: Reparatur von Versicherungsschäden
+fr: Réparation des sinistres assurés
+#9e2663f4
+en: Bodywork &amp; Paint
+sv: Plåt &amp; lack
+de: Karosserie &amp; Lack
+fr: Carrosserie &amp; peinture
+#6389f8b3
+en: Towing and Valet Service
+sv: Bärgning och hämtservice
+de: Abschlepp- und Bringservice
+fr: Dépannage et service voiturier
+#9f586556
+en: All our services
+sv: Alla våra tjänster
+de: Alle Leistungen
+fr: Tous nos services
+#f81d42a1
+en: Tour the building in the 3D model
+sv: Gå runt i byggnaden i 3D-modellen
+de: Das Gebäude im 3D-Modell erkunden
+fr: Visiter le bâtiment en 3D
+#b400470e
+en: Two Volvo XC90s with their bonnets open beneath the illuminated Volan sign in the lift area.
+sv: Två Volvo XC90 med öppna motorhuvar under den upplysta Volan-skylten vid lyftarna.
+de: Zwei Volvo XC90 mit geöffneten Motorhauben unter dem beleuchteten Volan-Schild im Hebebühnenbereich.
+fr: Deux Volvo XC90, capots ouverts, sous l’enseigne lumineuse Volan dans la zone des ponts.
+#324e54eb
+en: A technician with the Volan logo on his back working on a dent in the bodywork.
+sv: En plåtslagare med Volan-loggan på ryggen arbetar med en buckla i karossen.
+de: Ein Karosseriebauer mit dem Volan-Logo auf dem Rücken arbeitet an einer Delle in der Karosserie.
+fr: Un carrossier, le logo Volan dans le dos, travaille sur une bosse de la carrosserie.
+#a7b6d4e7
+en: From 1954 to today
+sv: Från 1954 till i dag
+de: Von 1954 bis heute
+fr: De 1954 à aujourd’hui
+#ca9361e5
+en: From a lorry workshop to today’s service centre, in four stops.
+sv: Från en lastbilsverkstad till dagens verkstad, i fyra steg.
+de: Von der Lkw-Werkstatt zum heutigen Servicebetrieb, in vier Stationen.
+fr: D’un atelier de poids lourds au garage d’aujourd’hui, en quatre étapes.
+#b93f5bea
+en: Today: the “Since 1954” entrance of the Volan building with two Volvo XC90s in front.
+sv: I dag: Volan-byggnadens entré med texten ”Since 1954” och två Volvo XC90 framför.
+de: Heute: der Eingang des Volan-Gebäudes mit der Aufschrift „Since 1954“ und davor zwei Volvo XC90.
+fr: Aujourd’hui : l’entrée du bâtiment Volan marquée « Since 1954 » et, devant, deux Volvo XC90.
+#9abbae82
+en: From the archive, undated: the service building with its Volvo sign reading “Ömer Küçükyılmaz ve Ort.” and Volvo cars in front.
+sv: Ur arkivet, odaterad: verkstadsbyggnaden med Volvo-skylt och texten ”Ömer Küçükyılmaz ve Ort.” samt Volvo-bilar framför.
+de: Aus dem Archiv, undatiert: das Werkstattgebäude mit Volvo-Schild und der Aufschrift „Ömer Küçükyılmaz ve Ort.“, davor Volvo-Pkw.
+fr: Archives, sans date : le bâtiment à l’enseigne Volvo portant l’inscription « Ömer Küçükyılmaz ve Ort. » et, devant, des voitures Volvo.
+#ed6f3297
+en: Then
+sv: Då
+de: Damals
+fr: Hier
+#ee77ad58
+en: Now
+sv: Nu
+de: Heute
+fr: Aujourd’hui
+#0f58a816
+en: Compare the then and now photos
+sv: Jämför bilderna från då och nu
+de: Fotos von damals und heute vergleichen
+fr: Comparer les photos d’hier et d’aujourd’hui
+#4bd176bc
+en: We were founded in Ankara as a lorry workshop.
+sv: Vi grundades i Ankara som lastbilsverkstad.
+de: Wir wurden in Ankara als Lkw-Werkstatt gegründet.
+fr: Nous avons été fondés à Ankara comme atelier de poids lourds.
+#152777de
+en: Sales and service came together at the new facility on İstanbul Yolu.
+sv: Försäljning och service samlades i den nya anläggningen vid İstanbul Yolu.
+de: Verkauf und Service kamen im neuen Betrieb an der İstanbul Yolu zusammen.
+fr: La vente et le service ont été réunis dans le nouveau site d’İstanbul Yolu.
+#1be48420
+en: Under the name Volan Otomotiv, we began our new chapter as an independent workshop in Şaşmaz.
+sv: Under namnet Volan Otomotiv inledde vi vårt nya kapitel som fristående verkstad i Şaşmaz.
+de: Unter dem Namen Volan Otomotiv begann in Şaşmaz unser neuer Abschnitt als freie Werkstatt.
+fr: Sous le nom de Volan Otomotiv, nous avons ouvert un nouveau chapitre comme garage indépendant à Şaşmaz.
+#34a803d7
+en: Today: a 1,800 m² facility, a team of 25, 5 lifts.
+sv: I dag: 1 800 m² anläggning, 25 medarbetare, 5 lyftar.
+de: Heute: 1.800 m² Betriebsfläche, 25 Mitarbeiter, 5 Hebebühnen.
+fr: Aujourd’hui : 1 800 m² d’installations, une équipe de 25 personnes, 5 ponts.
+#6b44a95b
+en: The full story is in Heritage
+sv: Hela historien finns under Historia
+de: Die ganze Geschichte unter Tradition
+fr: Toute l’histoire dans Notre histoire
+#f80ffefe
+en: Are you an authorised dealer workshop?
+sv: Är ni en auktoriserad märkesverkstad?
+de: Sind Sie eine Vertragswerkstatt?
+fr: Êtes-vous un réparateur agréé ?
+#c5ca585d
+en: No, Volan Otomotiv is an independent workshop. We worked for many years as an authorised Volvo workshop; today we maintain the same quality standard as an independent service.
+sv: Nej, Volan Otomotiv är en fristående verkstad. Vi var i många år auktoriserad Volvoverkstad; i dag håller vi samma kvalitetsstandard som fristående verkstad.
+de: Nein, Volan Otomotiv ist eine freie Werkstatt. Wir waren viele Jahre Volvo-Vertragswerkstatt; heute halten wir denselben Qualitätsstandard als unabhängiger Betrieb.
+fr: Non, Volan Otomotiv est un garage indépendant. Nous avons longtemps été réparateur agréé Volvo ; nous maintenons aujourd’hui le même niveau de qualité en tant qu’indépendant.
+#1793aa9c
+en: We stand out for our expertise in Volvo, Mercedes-Benz and Volkswagen. We serve cars of every make and model.
+sv: Vi utmärker oss genom vår specialistkunskap om Volvo, Mercedes-Benz och Volkswagen. Vi tar emot bilar av alla märken och modeller.
+de: Wir zeichnen uns durch unsere Erfahrung mit Volvo, Mercedes-Benz und Volkswagen aus. Wir betreuen Fahrzeuge aller Marken und Modelle.
+fr: Nous nous distinguons par notre expertise Volvo, Mercedes-Benz et Volkswagen. Nous prenons en charge les véhicules de toutes marques et de tous modèles.
+#f6afd6dd
+en: What are your opening hours?
+sv: Vilka öppettider har ni?
+de: Wann haben Sie geöffnet?
+fr: Quels sont vos horaires ?
+#0fb7db98
+en: We are open Monday to Saturday, 08:30–18:00. We are closed on Sundays.
+sv: Vi har öppet måndag till lördag 08:30–18:00. Söndagar har vi stängt.
+de: Wir sind Montag bis Samstag von 08:30 bis 18:00 Uhr für Sie da. Sonntags haben wir geschlossen.
+fr: Nous sommes ouverts du lundi au samedi, de 08:30 à 18:00. Nous sommes fermés le dimanche.
+#64528e29
+en: To book, you can call +90 533 765 33 78 or message the same number on WhatsApp. Our landline is +90 312 278 69 90.
+sv: För att boka tid kan du ringa +90 533 765 33 78 eller skriva till samma nummer på WhatsApp. Vårt fasta nummer är +90 312 278 69 90.
+de: Für einen Termin können Sie +90 533 765 33 78 anrufen oder an dieselbe Nummer per WhatsApp schreiben. Unser Festnetzanschluss ist +90 312 278 69 90.
+fr: Pour un rendez-vous, vous pouvez appeler le +90 533 765 33 78 ou écrire à ce même numéro sur WhatsApp. Notre ligne fixe est le +90 312 278 69 90.
+#a23e4dd4
+en: “Your car is our responsibility.”
+sv: ”Din bil är vårt ansvar.”
+de: „Ihr Fahrzeug ist unsere Verantwortung.“
+fr: « Votre voiture, notre responsabilité. »
+#df10bd49
+en: The address for quality, trust and transparency since 1954.
+sv: Adressen för kvalitet, förtroende och öppenhet sedan 1954.
+de: Seit 1954 die Adresse für Qualität, Vertrauen und Transparenz.
+fr: L’adresse de la qualité, de la confiance et de la transparence depuis 1954.

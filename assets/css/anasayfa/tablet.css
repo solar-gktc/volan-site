@@ -39,7 +39,7 @@
   /* Facility: the floor directory and photos sit beside the text. */
   .s-tesis .intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 32px; align-items: start; }
   .s-tesis .intro h2 { grid-column: 1 / -1; }
-  .s-tesis .intro p { grid-column: 1; max-width: none; }
+  .s-tesis .intro p, .s-tesis .intro .intro__lead, .s-tesis .intro .intro__soz { grid-column: 1 / -1; max-width: 60ch; }
   .s-tesis .card { grid-column: 2; grid-row: 2 / span 3; margin-top: 24px; max-width: none; }
   .s-tesis .intro__photos { grid-column: 1; max-width: none; }
   .s-tesis .legend { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }

@@ -827,6 +827,18 @@ p { margin: 0; text-wrap: pretty; }
   color: inherit;
 }
 
+.colophon__links {
+  margin-top: 4px;
+  font-size: 0.75rem;
+}
+
+.colophon a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+.harita__izin .stamps { margin: 0; }
+
 /* ---------- Narrow screens: cover on top, one column below ---------- */
 
 @media (max-width: 899px) {

@@ -183,3 +183,5 @@
   .s-yorumlar .stars--gold { --s: 18px; }
   .s-yorumlar .head .stamp-btn { padding: 0 14px; font-size: 0.8125rem; }
 }
+/* İleri/geri düğmeleri her zaman kartların üstünde kalır; kart taşsa bile basılabilir. */
+.s-yorumlar .deck__nav { position: relative; z-index: 6; }

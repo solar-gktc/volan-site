@@ -2,6 +2,7 @@
 // arrive, the stamps, the viewing board, the years. Without this script the page reads the
 // same: the seams rest at their marks, the plates are developed, the stamps are applied.
 
+window.VOLAN_T = window.VOLAN_T || ((s) => window.VOLAN_DIL?.m?.[s] ?? s); // çeviri: assets/js/dil/<dil>.js (tools/ceviri/uret.py üretir)
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pressing = document.documentElement.classList.contains('press') && !reduceMotion;
 
@@ -16,7 +17,7 @@ for (const el of document.querySelectorAll('[data-karsilastir]')) {
   const apply = () => {
     const v = Math.round(Number(input.value));
     el.style.setProperty('--ayrim', `${input.value}%`);
-    input.setAttribute('aria-valuetext', `Dün %${v}, bugün %${100 - v}`);
+    input.setAttribute('aria-valuetext', VOLAN_T('Dün %{a}, bugün %{b}').replace('{a}', v).replace('{b}', 100 - v));
   };
   input.addEventListener('input', apply);
   const sweeps = 'supur' in el.dataset && document.documentElement.classList.contains('press') && !reduceMotion;
@@ -101,7 +102,7 @@ if (board && typeof board.showModal === 'function') {
   for (const btn of document.querySelectorAll('[data-buyut]')) {
     btn.addEventListener('click', () => {
       const src = btn.querySelector('img');
-      img.src = src.currentSrc || src.src;
+      img.src = src.src; // the full-size file, not the small copy srcset picked for the thumbnail
       img.alt = src.alt;
       opener = btn;
       board.showModal();
@@ -123,7 +124,7 @@ for (const film of document.querySelectorAll('.mr-bugun__film')) {
   const btn = film.querySelector('.mr-film__dugme');
   let held = reduceMotion; // the visitor (or the reduced-motion setting) wants it still
   if (held) { v.removeAttribute('autoplay'); v.pause(); }
-  const label = () => { btn.textContent = held ? 'Oynat' : 'Durdur'; };
+  const label = () => { btn.textContent = held ? VOLAN_T('Oynat') : VOLAN_T('Durdur'); };
   btn.hidden = false;
   label();
   btn.addEventListener('click', () => {

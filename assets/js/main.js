@@ -28,13 +28,18 @@ const RUN_LOW = 0.94;
 const CLIMB_SLOW = 1.5;
 // Parked three-quarter view in the banner: nose to the left, slightly towards the reader.
 const PARKED_YAW = -2.72;
-// The stage in the brand section (wide screens only). The road runs through it, so the car
-// drives onto it at its usual pace and stops when the stage is about at ANCHOR; if it is
-// running late it is hurried so it stops by BAY_ARRIVE down the screen. It stays until the
-// stage has scrolled up to BAY_LEAVE. The view turns to the showroom angle on the way in, and
-// the turntable turns the car to face the text while it stands.
-const BAY_ARRIVE = 0.55;
-const BAY_LEAVE = 0.22;
+// The stage in the brand section (wide screens only). The road runs through it and the car
+// stops on it. The stop is the stretch of scrolling in which the whole brand page (which
+// marka.js fits to the screen) is in view, so both columns can be read while the car stands;
+// its drive there is hurried or held back to arrive on time. The stop is never shorter than
+// BAY_STOP_MIN nor longer than BAY_STOP_MAX screen heights of scrolling, centred on the page.
+// The view turns to the showroom angle on the way in, and the turntable turns the car to face
+// the text while it stands.
+const BAY_STOP_MIN = 0.14;
+const BAY_STOP_MAX = 0.33;
+// What hangs below the brand page (the stamp on the form) and the air kept around it.
+const BAY_OVERHANG = 34;
+const BAY_AIR = 8;
 const BAY_ELEVATION = 0.42;
 // How far the view starts turning before the stage, and is back after it, in screen heights.
 const BAY_VIEW = 0.3;
@@ -191,6 +196,12 @@ function buildRoute() {
     const ry = R * Math.sin(BAY_ELEVATION);
     const rim = STAGE_RIM * Math.cos(BAY_ELEVATION) * ppu;
     bay = { x: spot.left + R, y: spot.bottom - ry - rim - 8, R, ry, rim, ppu };
+    const page = docRect(bayEl.parentElement);
+    const tall = page.height + BAY_OVERHANG;
+    const centred = page.top + (tall - H) / 2;
+    const half = Math.min(BAY_STOP_MAX * H, Math.max(BAY_STOP_MIN * H, H - tall - 2 * BAY_AIR)) / 2;
+    bay.arriveK = centred - half;
+    bay.leaveK = centred + half;
   }
   for (const entry of entries) {
     const r = docRect(entry);
@@ -271,13 +282,13 @@ function buildRoute() {
     if (i <= inEnd) { ks[i] = lerp(inFrom, inTo, i / inEnd); continue; }
     const dx = Math.abs(p.x - xs[i - 1]), dy = p.y - ys[i - 1];
     let step = SIDEWAYS * dx + (dy > 0 ? DOWNHILL * dy : -UPHILL * dy);
-    if (i === arrive + 1) step += Math.max(0, bay.y - BAY_LEAVE * H - ks[i - 1]);
+    if (i === arrive + 1) step += Math.max(0, bay.leaveK - ks[i - 1]);
     ks[i] = Math.max(ks[i - 1] + step, p.y - ANCHOR * H);
     if (bay && enter_ < 0 && p.y >= hurryFrom) enter_ = i;
     if (i === arrive && enter_ >= 0) {
-      // Bring the drive from the crossing to the stage forward, so it ends on time.
-      const due = Math.max(ks[enter_], bay.y - BAY_ARRIVE * H);
-      const f = ks[i] > due ? (due - ks[enter_]) / (ks[i] - ks[enter_]) : 1;
+      // Bring the drive from the crossing to the stage forward (or hold it back), so it ends on time.
+      const due = Math.max(ks[enter_], bay.arriveK);
+      const f = ks[i] > ks[enter_] ? (due - ks[enter_]) / (ks[i] - ks[enter_]) : 1;
       for (let j = enter_ + 1; j <= i; j++) ks[j] = ks[enter_] + (ks[j] - ks[enter_]) * f;
     }
   }
@@ -974,7 +985,7 @@ async function start() {
   // The small Volvo comes first and is shown on its own; the other small models follow, then
   // the full models replace them one at a time. A vehicle keeps what it has if a file fails.
   try {
-    volvo = new Vehicle(await buildVehicle(await loadGltf('assets/models/volvo-xc60-dusuk.glb')), { dissolvable: true });
+    volvo = new Vehicle(await buildVehicle(await loadGltf(new URL('../models/volvo-xc60-dusuk.glb', import.meta.url).href)), { dissolvable: true });
   } catch (error) {
     console.error('Volvo model failed to load', error);
     return;
@@ -990,16 +1001,21 @@ async function start() {
 
   const adopt = async (name, vehicles) => {
     try {
-      const gltf = await loadGltf(`assets/models/${name}.glb`);
+      const gltf = await loadGltf(new URL(`../models/${name}.glb`, import.meta.url).href);
       for (const v of vehicles) await v.adopt(await buildVehicle(gltf));
       wake();
     } catch (error) {
       console.error('Vehicle model failed to load', name, error);
     }
   };
+  // On a phone-sized screen the vehicles are drawn small, and on a slow or metered connection the
+  // full models (about 2 MB together) cost more than they show: both keep the small models.
+  const link = navigator.connection;
+  const smallOnly = matchMedia('(max-width: 899px)').matches || link?.saveData === true || /(^|-)[23]g$/.test(link?.effectiveType ?? '');
   (async () => {
     await adopt('mercedes-c-class-dusuk', [mercedes, cars.mercedes]);
     await adopt('vw-golf7-dusuk', [vw, cars.vw]);
+    if (smallOnly) return;
     await adopt('volvo-xc60', [volvo]);
     await adopt('mercedes-c-class', [mercedes, cars.mercedes]);
     await adopt('vw-golf7', [vw, cars.vw]);
@@ -1008,7 +1024,7 @@ async function start() {
   // within a few screens of it.
   const loadTruck = async () => {
     await adopt('volvo-n88-truck-dusuk', [truck]);
-    await adopt('volvo-n88-truck', [truck]);
+    if (!smallOnly) await adopt('volvo-n88-truck', [truck]);
   };
   const truckZone = [truckPage, finale].filter(Boolean);
   if ('IntersectionObserver' in window && truckZone.length) {
