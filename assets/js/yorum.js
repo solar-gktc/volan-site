@@ -2,6 +2,9 @@
 // (see tools/yorum-apps-script.gs).
 //   "Yorum bırak" → click anywhere on the page → write → saved; a numbered pin marks the spot.
 //   Click a pin → read the comment, edit it, or delete it.
+// A new comment shows at once and is sent in the background (the server takes 2-4 s). Until the
+// server confirms it, a copy stays in localStorage: a failed send is retried, then shown as failed
+// (red pin + a bar with "Tekrar dene"), and anything still waiting is sent again on the next page load.
 // The UI lives in a shadow root so the site's CSS and this file's CSS never touch each other.
 
 // The Apps Script web app URL (Deploy → Manage deployments → Web app URL).
@@ -37,6 +40,28 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
   }
   .pin.draft { pointer-events: none; }
   .pin.active { background: #222; }
+  .pin.pending { background: #f08c4a; }
+  .pin.pending::after {
+    content: ""; position: absolute; inset: -7px; border-radius: 50%;
+    border: 2px solid rgba(232,89,12,.3); border-top-color: #e8590c; animation: spin .9s linear infinite;
+  }
+  .pin.failed { background: #c92a2a; box-shadow: 0 0 0 4px rgba(201,42,42,.4), 0 1px 6px rgba(0,0,0,.4); }
+  .pin.failed::after {
+    content: "!"; position: absolute; top: -11px; right: -11px; width: 16px; height: 16px; border-radius: 50%;
+    display: grid; place-items: center; background: #fff; color: #c92a2a; border: 1px solid #c92a2a;
+    font-size: 11px; font-weight: 800;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .pin.pending::after { animation: none; } }
+  .alert {
+    position: fixed; top: 64px; left: 50%; transform: translateX(-50%); max-width: calc(100vw - 32px);
+    display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 16px; border-radius: 8px;
+    background: #c92a2a; color: #fff; font-size: 14px; box-shadow: 0 4px 16px rgba(0,0,0,.25);
+  }
+  .alert button {
+    flex: none; padding: 6px 12px; border: 0; border-radius: 6px; background: #fff; color: #c92a2a;
+    font-size: 14px; font-weight: 600; cursor: pointer;
+  }
   .box {
     position: absolute; width: 300px; max-width: calc(100vw - 32px); padding: 12px; border-radius: 10px;
     background: #fff; color: #222; box-shadow: 0 8px 30px rgba(0,0,0,.3); font-size: 15px;
@@ -69,39 +94,195 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
 </button>
 <div class="hint" hidden>Yorum bırakmak istediğiniz yere tıklayın · Esc ile vazgeçin</div>
 <div class="layer"></div>
-<div class="toast" hidden></div>`;
+<div class="toast" hidden></div>
+<div class="alert" role="alert" hidden><span></span><button type="button">Tekrar dene</button></div>`;
 
   const btn = root.querySelector('.btn');
   const label = btn.querySelector('span');
   const hint = root.querySelector('.hint');
   const layer = root.querySelector('.layer');
   const toastEl = root.querySelector('.toast');
-  const comments = []; // { id, comment, time, updated, selector, ox, oy, x, y, xPct, pin }
+  const alertEl = root.querySelector('.alert');
+  // { id, comment, time, updated, selector, ox, oy, x, y, xPct, pin } + state while not confirmed
+  const comments = [];
   let placing = false;
   let draft = null; // a new comment not saved yet
   let box = null; // { el, c } the open box and the comment it belongs to
 
   // ---- server -------------------------------------------------------------------------------
+  const timeout = () => (AbortSignal.timeout ? { signal: AbortSignal.timeout(20000) } : {});
+
   async function api(payload) {
     // A plain-text body keeps this a "simple" request, so the browser sends no CORS preflight.
-    const res = await fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(payload) });
+    const res = await fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(payload), ...timeout() });
     const out = await res.json();
     if (!out.ok) throw new Error(out.error || 'not ok');
     return out;
   }
 
+  async function list(page) {
+    const res = await fetch(ENDPOINT + '?page=' + encodeURIComponent(page), timeout());
+    const out = await res.json();
+    if (!out.ok) throw new Error(out.error || 'not ok');
+    return out.comments;
+  }
+
   async function load() {
     try {
-      const res = await fetch(ENDPOINT + '?page=' + encodeURIComponent(PAGE));
-      const out = await res.json();
-      if (!out.ok) throw new Error(out.error || 'not ok');
-      for (const c of out.comments) addSaved(c);
+      const rows = await list(PAGE);
+      for (const row of rows) {
+        // A waiting comment that is already on the server was saved by an earlier, unanswered send.
+        const mine = queue.find((q) => q.page === PAGE && sameComment(row, q));
+        if (mine) settle(mine, row);
+        else addSaved(row);
+      }
+      for (const q of queue) if (q.page === PAGE) q.resumed = false; // just checked against the server
+      comments.sort((a, b) => String(a.time).localeCompare(String(b.time)));
       renumber();
       placeAll();
     } catch (err) {
       console.error('[yorum] load', err);
       toast('Kayıtlı yorumlar yüklenemedi.', true);
     }
+  }
+
+  // ---- sending new comments in the background -----------------------------------------------
+  // queue: new comments the server has not confirmed yet, for every page (state 'pending' or
+  // 'failed'). The ones for this page are also in `comments` and have a pin.
+  const STORE = 'volan-yorum-bekleyen';
+  const FIELDS = ['element', 'selector', 'ox', 'oy', 'x', 'y', 'xPct', 'viewport'];
+  const RETRY_AFTER = [2000, 5000, 10000]; // waits before the 2nd, 3rd and 4th try
+  const queue = [];
+  let unstored = false; // localStorage refused a write: the only copy is in this tab
+
+  function stored() {
+    try {
+      const v = JSON.parse(localStorage.getItem(STORE));
+      return Array.isArray(v) ? v : [];
+    } catch { return []; }
+  }
+
+  // Adds (keep = true) or removes one comment in localStorage; other tabs' entries are kept.
+  function store(q, keep) {
+    try {
+      const rest = stored().filter((s) => s.id !== q.localId);
+      if (keep) {
+        const s = { id: q.localId, page: q.page, comment: q.comment, time: q.time };
+        for (const f of FIELDS) s[f] = q[f];
+        rest.push(s);
+      }
+      if (rest.length) localStorage.setItem(STORE, JSON.stringify(rest));
+      else localStorage.removeItem(STORE);
+    } catch (err) {
+      console.error('[yorum] store', err);
+      if (keep) unstored = true;
+    }
+  }
+
+  function newId() {
+    if (crypto.randomUUID) return crypto.randomUUID();
+    return 'xxxxxxxx-xxxx-4xxx-8xxx-xxxxxxxxxxxx'.replace(/x/g, () => Math.floor(Math.random() * 16).toString(16));
+  }
+
+  // Is this server row the waiting comment q? The current server keeps the id the browser made;
+  // the first version made its own, so the same text on the same spot counts too.
+  function sameComment(row, q) {
+    if (row.id === q.localId) return true;
+    return row.selector === q.selector && Number(row.ox) === q.ox && Number(row.oy) === q.oy
+      && Number(row.x) === q.x && String(row.comment) === q.comment.slice(0, 5000);
+  }
+
+  // One sender at a time across tabs, so two tabs never send the same waiting comment together.
+  const alone = (work) => (navigator.locks ? navigator.locks.request('volan-yorum-gonder', work) : work());
+  const sleep = (ms) => new Promise((done) => setTimeout(done, ms));
+
+  async function send(q) {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        const saved = await alone(async () => {
+          // After a failed try or a reload the comment may already be saved: look before sending again.
+          if (attempt > 0 || q.resumed) {
+            const found = (await list(q.page)).find((row) => sameComment(row, q));
+            if (found) return found;
+          }
+          const payload = { action: 'create', id: q.localId, page: q.page, comment: q.comment };
+          for (const f of FIELDS) payload[f] = q[f];
+          return api(payload);
+        });
+        settle(q, saved);
+        if (q.pin) toast('Yorumunuz kaydedildi.');
+        return;
+      } catch (err) {
+        console.error('[yorum] send', attempt + 1, err);
+        if (attempt >= RETRY_AFTER.length) { q.state = 'failed'; paint(q); showAlert(); return; }
+        await sleep(RETRY_AFTER[attempt]);
+      }
+    }
+  }
+
+  let pumping = false;
+  async function pump() {
+    if (pumping) return;
+    pumping = true;
+    try {
+      for (let q; (q = queue.find((x) => x.state === 'pending'));) await send(q);
+    } finally { pumping = false; }
+  }
+
+  // The server has the comment: drop the local copy and make the pin a normal one.
+  function settle(q, saved) {
+    q.id = saved.id;
+    q.time = saved.time || q.time;
+    delete q.state;
+    queue.splice(queue.indexOf(q), 1);
+    store(q, false);
+    paint(q);
+    showAlert();
+    if (box && box.c === q) openBox(q, 'view');
+  }
+
+  function discard(q) {
+    queue.splice(queue.indexOf(q), 1);
+    store(q, false);
+    showAlert();
+  }
+
+  function retryFailed() {
+    for (const q of queue) if (q.state === 'failed') { q.state = 'pending'; paint(q); }
+    showAlert();
+    if (box && box.c.state) openBox(box.c, 'view');
+    pump();
+  }
+
+  function paint(q) {
+    if (!q.pin) return;
+    q.pin.classList.toggle('pending', q.state === 'pending');
+    q.pin.classList.toggle('failed', q.state === 'failed');
+    q.pin.title = q.state === 'pending' ? 'Kaydediliyor…' : q.state === 'failed' ? 'Kaydedilemedi, tekrar dene' : '';
+  }
+
+  function showAlert() {
+    const n = queue.filter((q) => q.state === 'failed').length;
+    alertEl.hidden = !n;
+    if (!n) return;
+    const elsewhere = queue.some((q) => q.state === 'failed' && q.page !== PAGE);
+    alertEl.firstElementChild.textContent = (n === 1 ? 'Yorum' : n + ' yorum') + ' kaydedilemedi'
+      + (elsewhere ? ' (başka sayfada bırakılanlar dahil)' : '') + '. Yorumunuz bu tarayıcıda saklanıyor.';
+  }
+
+  alertEl.querySelector('button').addEventListener('click', retryFailed);
+  addEventListener('online', retryFailed);
+  addEventListener('beforeunload', (e) => { if (unstored && queue.length) e.preventDefault(); });
+
+  // Comments left waiting by an earlier visit: show this page's pins and send them all again.
+  function resume() {
+    for (const s of stored()) {
+      const q = { ...s, localId: s.id, state: 'pending', resumed: true };
+      queue.push(q);
+      if (q.page === PAGE) { addSaved(q); paint(q); }
+    }
+    renumber();
+    placeAll();
   }
 
   // ---- positions ----------------------------------------------------------------------------
@@ -216,6 +397,8 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
 
   function stamp(c) {
     const fmt = (t) => new Date(t).toLocaleString('tr-TR', { dateStyle: 'short', timeStyle: 'short' });
+    if (c.state === 'pending') return fmt(c.time) + ' · kaydediliyor…';
+    if (c.state === 'failed') return fmt(c.time) + ' · kaydedilmedi';
     return fmt(c.time) + (c.updated ? ' · düzenlendi ' + fmt(c.updated) : '');
   }
 
@@ -254,29 +437,30 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
       const save = button(mode === 'new' ? 'Gönder' : 'Kaydet', 'main', () => {
         const text = ta.value.trim();
         if (!text) { ta.focus(); return; }
-        save.textContent = mode === 'new' ? 'Gönderiliyor…' : 'Kaydediliyor…';
+        if (mode === 'new') {
+          // Shown at once; the copy in localStorage stays until the server confirms the save.
+          Object.assign(c, { localId: newId(), page: PAGE, comment: text, time: new Date().toISOString(), state: 'pending' });
+          c.pin.remove();
+          draft = null;
+          box = null;
+          el.remove();
+          addSaved(c);
+          paint(c);
+          queue.push(c);
+          store(c, true);
+          renumber();
+          placePin(c);
+          pump();
+          return;
+        }
+        save.textContent = 'Kaydediliyor…';
         busy(el, [save, cancel], async () => {
-          if (mode === 'new') {
-            const { draft: data } = c;
-            const out = await api({ action: 'create', page: PAGE, comment: text, ...data });
-            Object.assign(c, data, { id: out.id, time: out.time, comment: text });
-            delete c.draft;
-            c.pin.remove();
-            draft = null;
-            box = null;
-            el.remove();
-            addSaved(c);
-            renumber();
-            placePin(c);
-            toast('Yorumunuz kaydedildi.');
-          } else {
-            const out = await api({ action: 'update', id: c.id, comment: text });
-            c.comment = text;
-            c.updated = out.updated;
-            openBox(c, 'view');
-            toast('Yorum güncellendi.');
-          }
-        }).finally(() => { save.textContent = mode === 'new' ? 'Gönder' : 'Kaydet'; });
+          const out = await api({ action: 'update', id: c.id, comment: text });
+          c.comment = text;
+          c.updated = out.updated;
+          openBox(c, 'view');
+          toast('Yorum güncellendi.');
+        }).finally(() => { save.textContent = 'Kaydet'; });
       });
       const cancel = button('Vazgeç', 'plain', () => (mode === 'new' ? closeBox() : openBox(c, 'view')));
       ta.addEventListener('keydown', (k) => {
@@ -293,7 +477,16 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
       text.className = 'text';
       text.textContent = c.comment;
       el.append(meta, text);
-      if (mode === 'view') {
+      if (mode === 'view' && c.state === 'pending') {
+        row.append(button('Kapat', 'main', closeBox));
+      } else if (mode === 'view' && c.state === 'failed') {
+        msg.textContent = 'Kaydedilemedi. Yorumunuz bu tarayıcıda saklanıyor; bağlantınızı kontrol edip tekrar deneyin.';
+        msg.hidden = false;
+        row.append(
+          button('Sil', 'plain', () => openBox(c, 'delete')),
+          button('Tekrar dene', 'main', retryFailed),
+        );
+      } else if (mode === 'view') {
         row.append(
           button('Sil', 'plain', () => openBox(c, 'delete')),
           button('Düzenle', 'plain', () => openBox(c, 'edit')),
@@ -307,7 +500,8 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
         const del = button('Sil', 'danger', () => {
           del.textContent = 'Siliniyor…';
           busy(el, [del, keep], async () => {
-            await api({ action: 'delete', id: c.id });
+            if (c.state) discard(c); // never reached the server: only the local copy goes
+            else await api({ action: 'delete', id: c.id });
             closeBox();
             c.pin.remove();
             comments.splice(comments.indexOf(c), 1);
@@ -369,7 +563,7 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
       xPct: Math.round((e.pageX / document.documentElement.scrollWidth) * 1000) / 10,
       viewport: innerWidth + '×' + innerHeight,
     };
-    draft = { ...data, draft: data };
+    draft = { ...data };
     makePin(draft, true);
     openBox(draft, 'new');
   }, true);
@@ -381,5 +575,6 @@ const ENDPOINT = 'https://script.google.com/macros/s/AKfycby7PTVPKz8B07NAuSEJUCp
   });
 
   document.body.append(host);
-  load();
+  resume();
+  load().then(pump);
 })();

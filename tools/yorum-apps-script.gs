@@ -9,7 +9,9 @@
 //
 // API (all answers are JSON with ok: true|false):
 //   GET  ?page=<page>                          → { comments: [...] } for that page, oldest first
-//   POST { action: "create", page, comment, … } → { id, time }
+//   POST { action: "create", id, page, comment, … } → { id, time }
+//        id is made by the browser. Sending the same id again writes nothing and answers with the
+//        first save, so a retry after a lost answer cannot make a second row.
 //   POST { action: "update", id, comment }      → { updated }
 //   POST { action: "delete", id }               → {}
 
@@ -53,7 +55,10 @@ function doPost(e) {
     const now = new Date();
 
     if (d.action === 'create') {
-      const id = Utilities.getUuid();
+      const given = String(d.id || '');
+      const id = /^[0-9a-f-]{36}$/i.test(given) ? given : Utilities.getUuid();
+      const had = id === given ? findRow(sheet, id) : 0;
+      if (had) return json({ ok: true, id, time: iso(sheet.getRange(had, COL['Zaman']).getValue()) });
       const row = [];
       row[COL['ID'] - 1] = id;
       row[COL['Zaman'] - 1] = now;
